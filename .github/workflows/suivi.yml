@@ -1,0 +1,27 @@
+name: Suivi hebdomadaire
+on:
+  schedule:
+    - cron: "23 4 * * 1"   # lundi, 04:23 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: suivi
+jobs:
+  suivi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python -u suivi.py nouveautes
+      - run: python -u suivi.py liens
+        if: always()
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add etat nouveautes.json
+          git diff --cached --quiet || (git commit -m "Suivi $(date -u +%F)" && git push)
