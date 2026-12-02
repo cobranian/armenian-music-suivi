@@ -1,0 +1,29 @@
+name: Odesli en continu
+on:
+  schedule:
+    - cron: "11 */6 * * *"   # toutes les 6 h ; chaque passage dure environ 5 h 20
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: odesli
+jobs:
+  odesli:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python -u odesli.py 320
+        env:
+          ODESLI_API_KEY: ${{ secrets.ODESLI_API_KEY }}
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add etat/odesli.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Odesli $(date -u +'%F %H:%M')"
+          git pull --rebase -q && git push
