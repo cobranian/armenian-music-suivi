@@ -66,7 +66,7 @@ def main(minutes=320):
             else:
                 print(f"  {k} : HTTP {e.code}")
         except Exception as e:
-            print(f"  {k} : {str(e)[:120]}")
+            print(f"  {k} : {type(e).__name__}")  # jamais le message : il pourrait contenir l'adresse, donc la clé
             time.sleep(20)
         n += 1
         if n % 100 == 0:
