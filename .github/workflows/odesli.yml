@@ -11,7 +11,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 345
     steps:
+      # main tel qu'il est au démarrage, pas au déclenchement : un passage mis en attente
+      # derrière un autre doit partir de ses résultats (le 2026-12-04, sans cela, le passage
+      # suivant a redemandé les mêmes pistes puis échoué à l'enregistrement)
       - uses: actions/checkout@v7
+        with:
+          ref: main
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
@@ -23,7 +28,23 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add etat/odesli.json
-          git diff --cached --quiet && exit 0
-          git commit -m "Odesli $(date -u +'%F %H:%M')"
-          git pull --rebase -q && git push
+          cp etat/odesli.json /tmp/mine.json
+          # fusion avec ce qui est sur GitHub (les deux côtés gardés), jamais de conflit de rebase
+          for i in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python - <<'EOF'
+          import json, os
+          p = os.path.join("etat", "odesli.json")
+          done = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+          done.update(json.load(open("/tmp/mine.json", encoding="utf-8")))
+          with open(p, "w", encoding="utf-8", newline="\n") as f:
+              json.dump(done, f, ensure_ascii=False, indent=0, sort_keys=True)
+          EOF
+            git add etat/odesli.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Odesli $(date -u +'%F %H:%M')"
+            git push -q && exit 0
+            sleep 20
+          done
+          exit 1
