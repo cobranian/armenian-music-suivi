@@ -1,10 +1,14 @@
 name: Odesli en continu
 on:
+  # Chaque passage dure environ 5 h 20 et relance le suivant lui-même tant qu'il reste des
+  # pistes (étape « Relancer ») : le cron seul laissait des heures creuses (démarrages en retard
+  # ou sautés). Le cron reste en filet de sécurité et reprend les nouvelles listes du PC.
   schedule:
-    - cron: "11 */6 * * *"   # toutes les 6 h ; chaque passage dure environ 5 h 20
+    - cron: "11 */6 * * *"
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write   # pour relancer le workflow (gh workflow run)
 concurrency: odesli
 jobs:
   odesli:
@@ -20,7 +24,8 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
-      - run: python -u odesli.py 320
+      - id: odesli
+        run: python -u odesli.py 320
         env:
           ODESLI_API_KEY: ${{ secrets.ODESLI_API_KEY }}
       - name: Enregistrer
@@ -48,3 +53,12 @@ jobs:
             sleep 20
           done
           exit 1
+      # Relance du passage suivant (un workflow_dispatch fait avec le jeton du dépôt crée bien
+      # un nouveau passage). Seulement si tout s'est bien passé, s'il reste des pistes et si ce
+      # passage a avancé : pas de boucle si la clé est refusée ou si Odesli ne répond plus.
+      - name: Relancer
+        if: success() && steps.odesli.outputs.restantes != '0' && steps.odesli.outputs.gagnees != '0'
+        run: gh workflow run odesli.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

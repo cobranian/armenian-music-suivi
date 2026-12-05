@@ -45,6 +45,7 @@ def main(minutes=320):
     end = time.time() + minutes * 60
     done = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
     todo = [(k, u) for k, u in json.load(open("odesli-a-faire.json", encoding="utf-8")) if k not in done]
+    before = len(done)
     print(f"odesli : {len(done)} faites, {len(todo)} à faire")
     n = 0
     for k, url in todo:
@@ -74,7 +75,12 @@ def main(minutes=320):
             print(f"  {n} : {sum(1 for v in done.values() if v)} trouvées sur {len(done)}", flush=True)
         time.sleep(max(0.0, DELAY - (time.time() - t0)))
     save(done)
-    print(f"odesli : {n} demandées dans ce passage, {len(todo) - n} restantes")
+    rest = sum(1 for k, _ in todo if k not in done)
+    print(f"odesli : {n} demandées dans ce passage, {len(done) - before} enregistrées, {rest} restantes")
+    # pour le workflow : relancer un passage tout de suite s'il reste des pistes et que celui-ci a avancé
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+            f.write(f"restantes={rest}\ngagnees={len(done) - before}\n")
 
 
 if __name__ == "__main__":
