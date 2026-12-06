@@ -10730,6 +10730,12 @@
 "youtube": "eN_GFp5Cays",
 "ytmusic": "eN_GFp5Cays"
 },
+"apple:382716784": {
+"spotify": "5YWDVqX7uw1ZIryTY3ynRX",
+"tidal": "28891666",
+"youtube": "F8zJ3JMfOjM",
+"ytmusic": "F8zJ3JMfOjM"
+},
 "apple:382716789": {
 "spotify": "6xOWkGi9s2omACEVM8xIM4",
 "tidal": "28891667"
@@ -117045,6 +117051,11 @@
 "tidal": "495435587",
 "youtube": "MYjaHAXilQI",
 "ytmusic": "MYjaHAXilQI"
+},
+"deezer:3819213051": {
+"amazon": "B0GL72P36N",
+"spotify": "0JodANtuj15SXmTKkVRzEw",
+"tidal": "495435588"
 },
 "deezer:3819213061": {
 "amazon": "B0GL6S8RWT",
