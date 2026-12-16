@@ -276561,6 +276561,11 @@
 "youtube": "FJcPKCuoLaE",
 "ytmusic": "FJcPKCuoLaE"
 },
+"spotify:1q8FjTc3ldc5KF5ExA8HvT": {
+"amazon": "B00PJI68T0",
+"spotify": "1q8FjTc3ldc5KF5ExA8HvT",
+"tidal": "37876207"
+},
 "spotify:1rEJDViNFK8cJUfL1mrLmx": {
 "amazon": "B00YW973XC",
 "spotify": "1rEJDViNFK8cJUfL1mrLmx",
@@ -277471,6 +277476,13 @@
 "tidal": "41428735",
 "youtube": "9O0awdaRafo",
 "ytmusic": "9O0awdaRafo"
+},
+"spotify:2xYF8I12V2quYmWcUGnEWV": {
+"amazon": "B0B1998PR6",
+"spotify": "2xYF8I12V2quYmWcUGnEWV",
+"tidal": "229120988",
+"youtube": "HO7WXr0_eUI",
+"ytmusic": "HO7WXr0_eUI"
 },
 "spotify:30vpUhC7wVwpFALzeelK8E": {
 "amazon": "B0HKGNVCSS",
@@ -279299,6 +279311,13 @@
 "youtube": "UPIpu7uDVh4",
 "ytmusic": "UPIpu7uDVh4"
 },
+"spotify:5KwVMO9k3E7R8SlnaApvqN": {
+"amazon": "B0B199QKBT",
+"spotify": "5KwVMO9k3E7R8SlnaApvqN",
+"tidal": "229120991",
+"youtube": "kS91hFpCM_g",
+"ytmusic": "kS91hFpCM_g"
+},
 "spotify:5LPF3Q8V4ZnkndZ63UjLfe": {
 "amazon": "B0BX4TN2RH",
 "spotify": "5LPF3Q8V4ZnkndZ63UjLfe",
@@ -279356,6 +279375,11 @@
 "tidal": "68748078",
 "youtube": "HnqYlPWIK9A",
 "ytmusic": "HnqYlPWIK9A"
+},
+"spotify:5PCFmaPuvWUksdyyQfmWyy": {
+"amazon": "B09WW6NKJ4",
+"spotify": "5PCFmaPuvWUksdyyQfmWyy",
+"tidal": "223178072"
 },
 "spotify:5RcSTukmsow672CjkWCsOu": {
 "amazon": "B0H9SL1BNN",
@@ -280044,6 +280068,13 @@
 "youtube": "HbfxEfPBSlk",
 "ytmusic": "HbfxEfPBSlk"
 },
+"spotify:6Dl6WcZ2KSkyQBj8SEVxdZ": {
+"amazon": "B0B199WNYV",
+"spotify": "6Dl6WcZ2KSkyQBj8SEVxdZ",
+"tidal": "229121001",
+"youtube": "FdxUdwI3j4E",
+"ytmusic": "FdxUdwI3j4E"
+},
 "spotify:6DokK7vJcFHx2wJHnr71bY": {
 "amazon": "B01JZOB48S",
 "spotify": "6DokK7vJcFHx2wJHnr71bY",
@@ -280076,6 +280107,13 @@
 "tidal": "341180117",
 "youtube": "QxfjLfJXXSw",
 "ytmusic": "QxfjLfJXXSw"
+},
+"spotify:6GSm8EXePjZLZ6cuhm7j2K": {
+"amazon": "B0B19997QZ",
+"spotify": "6GSm8EXePjZLZ6cuhm7j2K",
+"tidal": "229120994",
+"youtube": "4P6fmKGjCZg",
+"ytmusic": "4P6fmKGjCZg"
 },
 "spotify:6HG5MFydepB9F8DAP0ejDD": {
 "amazon": "B01HIY7LFM",
@@ -281179,6 +281217,13 @@
 "youtube": "VjsKPU5gbBc",
 "ytmusic": "VjsKPU5gbBc"
 },
+"spotify:7hSbCQEUoFwv8SsSME83JB": {
+"amazon": "B01N7OWDKS",
+"spotify": "7hSbCQEUoFwv8SsSME83JB",
+"tidal": "68960768",
+"youtube": "vh2CxOqN9eg",
+"ytmusic": "vh2CxOqN9eg"
+},
 "spotify:7hkFjDfJ7Th7xzHV7mZ6x4": {
 "amazon": "B0BFP8J1FZ",
 "spotify": "7hkFjDfJ7Th7xzHV7mZ6x4",
@@ -281223,6 +281268,13 @@
 "tidal": "49214206",
 "youtube": "V1vOmbyTkgg",
 "ytmusic": "V1vOmbyTkgg"
+},
+"spotify:7jfD8LObukpWD0rFg46F7E": {
+"amazon": "B011RA3ZZS",
+"spotify": "7jfD8LObukpWD0rFg46F7E",
+"tidal": "49324852",
+"youtube": "6R7Lg23boTg",
+"ytmusic": "6R7Lg23boTg"
 },
 "spotify:7k9WPRqPynaCkEqjlkCklG": {
 "amazon": "B09739DP9B",
@@ -281470,6 +281522,13 @@
 "tidal": "385345050",
 "youtube": "7LuYFSeCJfA",
 "ytmusic": "7LuYFSeCJfA"
+},
+"spotify:7zjpeb0SQYfP6h9jPXOFdv": {
+"amazon": "B0B19C8T6H",
+"spotify": "7zjpeb0SQYfP6h9jPXOFdv",
+"tidal": "229120997",
+"youtube": "Grw5t2XwdGc",
+"ytmusic": "Grw5t2XwdGc"
 },
 "spotify:7zsL0QeIBu3P6HWwI4nvKU": {
 "amazon": "B00YW96IME",
@@ -282436,6 +282495,10 @@
 "youtube:6CTxKjBpGuU": {
 "youtube": "6CTxKjBpGuU",
 "ytmusic": "6CTxKjBpGuU"
+},
+"youtube:6CiI0VLowK0": {
+"youtube": "6CiI0VLowK0",
+"ytmusic": "6CiI0VLowK0"
 },
 "youtube:6CrKiAGbO40": {
 "youtube": "6CrKiAGbO40",
@@ -289344,6 +289407,10 @@
 "youtube:yuVFbXzK8_M": {
 "youtube": "yuVFbXzK8_M",
 "ytmusic": "yuVFbXzK8_M"
+},
+"youtube:ywRdJKdyJ8Q": {
+"youtube": "ywRdJKdyJ8Q",
+"ytmusic": "ywRdJKdyJ8Q"
 },
 "youtube:z4iYWQnNEYA": {
 "youtube": "z4iYWQnNEYA",
