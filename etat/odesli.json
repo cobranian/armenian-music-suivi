@@ -22627,6 +22627,11 @@
 "spotify": "20wpezFojQbo4in376OdgX",
 "tidal": "272758686"
 },
+"apple:1667091684": {
+"amazon": "B0BSS48GCP",
+"spotify": "4rNPRnpO8ANRejtYUKGSeX",
+"tidal": "272773046"
+},
 "apple:1667275163": {
 "spotify": "2uUffoEnmTxySXEPKZMDA9",
 "tidal": "272944074",
@@ -36372,6 +36377,11 @@
 "spotify": "5M4vhFCtUZjG6MeSYxrVO2",
 "tidal": "36675920"
 },
+"apple:411976768": {
+"amazon": "B004H6QUH0",
+"spotify": "5znsmfv6bkUS8GwafVQgyS",
+"tidal": "36675924"
+},
 "apple:411976774": {
 "amazon": "B004H6QUJ8",
 "spotify": "2uiIxgwEh5chVoQENR4wYr",
@@ -39049,6 +39059,11 @@
 "youtube": "zBggNbcxo1M",
 "ytmusic": "zBggNbcxo1M"
 },
+"apple:570013702": {
+"amazon": "B09GJ45JT1",
+"spotify": "617JJN3UEARjJfsNKRgmCn",
+"tidal": "197919352"
+},
 "apple:570013720": {
 "amazon": "B09GJ3RQJ2",
 "spotify": "3PxfNSkZFUQtfiLKC6WSMV",
@@ -40422,6 +40437,7 @@
 "tidal": "182440046"
 },
 "apple:581451413": {},
+"apple:581628098": {},
 "apple:581693560": {},
 "apple:581693561": {},
 "apple:581693591": {},
@@ -40563,6 +40579,7 @@
 "youtube": "pJ8Vs2fuA00",
 "ytmusic": "pJ8Vs2fuA00"
 },
+"apple:583088169": {},
 "apple:583088171": {},
 "apple:583665014": {
 "spotify": "32v2eVWJXr4haoNbtxxMTM",
@@ -44007,6 +44024,10 @@
 "tidal": "549580368",
 "youtube": "9WRr-rEo_68",
 "ytmusic": "9WRr-rEo_68"
+},
+"apple:6798716068": {
+"amazon": "B0HD85XR6M",
+"spotify": "7cxB7dGe72EisaUjhGIuFD"
 },
 "apple:6799416552": {
 "amazon": "B0HDJ9HTNB",
@@ -47907,6 +47928,11 @@
 "tidal": "33017698",
 "youtube": "8DKW00LHkxo",
 "ytmusic": "8DKW00LHkxo"
+},
+"apple:909179920": {
+"amazon": "B00MQK3YQ4",
+"spotify": "4w5ow2uRfizNydByvVCH2s",
+"tidal": "33508301"
 },
 "apple:920433970": {
 "spotify": "15yNxgOsdMnUktyxqh3PPB",
@@ -284439,8 +284465,978 @@
 "spotify": "4vVqvWuZ3nXgEdNR9heTxN",
 "tidal": "379855284"
 },
+"soundcloud:rafsperfume/akhtamar-live-concert": {
+"spotify": "5OTmxb29izdKpQ4xSkomOG",
+"tidal": "546744539"
+},
+"soundcloud:rafsperfume/anavart-ser": {
+"spotify": "69RQ6guOnMRI54yKMaR2xU",
+"tidal": "549797086"
+},
+"soundcloud:rafsperfume/aranc-indz": {
+"amazon": "B0H2F3HVXM",
+"spotify": "005psAVsrfrxcShE2lJMdg",
+"tidal": "526494243",
+"youtube": "NafE4LAmeKM",
+"ytmusic": "NafE4LAmeKM"
+},
+"soundcloud:rafsperfume/ari-ari-ari": {
+"spotify": "4e6PmvRyD6wxaMcspW96rh",
+"tidal": "570496001"
+},
+"soundcloud:rafsperfume/ari-sirelis": {
+"spotify": "5f2BLM96FI1vJ0M4ICtUkQ",
+"tidal": "549793298"
+},
+"soundcloud:rafsperfume/astvac-indz-mi-chanpa-tur": {
+"amazon": "B0HD8BDF32",
+"spotify": "68Uly9MewZqRFkmZmkUTVQ",
+"tidal": "549798191"
+},
+"soundcloud:rafsperfume/ax-more-more": {
+"spotify": "18dtDD0QdlCeWlihfL6OT5"
+},
+"soundcloud:rafsperfume/axtamar-russkaya-versiya": {
+"spotify": "2oWBHVS0TUmLKb9K7tjw6y",
+"tidal": "544274900"
+},
+"soundcloud:rafsperfume/ays-meghqi-ashkharhum": {
+"spotify": "2UWN4umiiydFwxLsai6Sfm",
+"tidal": "549795459"
+},
+"soundcloud:rafsperfume/ber-ber-ber": {
+"tidal": "568267437"
+},
+"soundcloud:rafsperfume/beregite-lyubov": {
+"spotify": "2ctd7e1h9uEgJ5PSv0zCmC",
+"tidal": "549796127"
+},
+"soundcloud:rafsperfume/bez-menya": {
+"spotify": "4MeiD0BJpR3NmM67P6eRep",
+"tidal": "547208396"
+},
+"soundcloud:rafsperfume/bez-tebya": {
+"spotify": "47MUBHlHmdEDV3TpiSBBR4",
+"tidal": "547208644"
+},
+"soundcloud:rafsperfume/bolshe-ne-vernis": {
+"spotify": "0IAVeIP8cVYN7EchtYF05a",
+"tidal": "549113953"
+},
+"soundcloud:rafsperfume/brat": {
+"spotify": "6D16YtH6ja8wqh8flE7Dni",
+"tidal": "549113417"
+},
+"soundcloud:rafsperfume/brat-vozvrashhajsya-domoj": {
+"spotify": "0hF88Wi05qdkvqN5XUKog9",
+"tidal": "581255808"
+},
+"soundcloud:rafsperfume/brigada": {
+"spotify": "4QgQIh6RQrXKE3K8CV8Vi2",
+"tidal": "549511867"
+},
+"soundcloud:rafsperfume/brigada-razluka": {
+"spotify": "1dzOLhTdNvX3qVqlplTk4A",
+"tidal": "572309643"
+},
+"soundcloud:rafsperfume/brodyaga": {
+"spotify": "6sOdRVhlJzgbQExDTeH36d"
+},
+"soundcloud:rafsperfume/bujnyj-nrav": {
+"spotify": "2HlkrUy4CdwUMETgrevKTO",
+"tidal": "549797610"
+},
+"soundcloud:rafsperfume/buona-sera": {
+"spotify": "4GVXOxteLTBFdICGREY3OK",
+"tidal": "509036579"
+},
+"soundcloud:rafsperfume/chanaparh-indz-tveq": {
+"amazon": "B0HGVWPQKP",
+"spotify": "7gOUt8CHY7nDe6hwWfNu8M"
+},
+"soundcloud:rafsperfume/che-che-chem-karogh": {
+"spotify": "62unAwi75L9jw0pwv1YVKe",
+"tidal": "549794055"
+},
+"soundcloud:rafsperfume/chem-sirum": {
+"amazon": "B0H2F26HXD",
+"spotify": "3xI5zMBn3VG2cCapzd16z4",
+"tidal": "526494218"
+},
+"soundcloud:rafsperfume/chemi-gulis-angelozo": {
+"amazon": "B0HD897WLH",
+"spotify": "3uHCOh0iAvsAH34HkFz1mg",
+"tidal": "549793311"
+},
+"soundcloud:rafsperfume/cherno-beloe-kino": {
+"amazon": "B0HD89TVK8",
+"spotify": "0NK9whAsW09fAinmf4oaVk",
+"tidal": "549797676"
+},
+"soundcloud:rafsperfume/chudnoe-mgnovene": {
+"spotify": "1A56ICrn6s5DC8zkBHFnsr",
+"tidal": "578278442"
+},
+"soundcloud:rafsperfume/chyornaya-dama": {
+"spotify": "07vmlBr6PjZnOtuLFgh67G",
+"tidal": "570496979"
+},
+"soundcloud:rafsperfume/chyornaya-roza": {
+"spotify": "63MMsvoyrDUm4IeqwzOdCr",
+"tidal": "549797466"
+},
+"soundcloud:rafsperfume/chyornaya-zima": {
+"spotify": "3hKg7SKRyqBbJv3wBszw7b",
+"tidal": "576834451"
+},
+"soundcloud:rafsperfume/chyornye-pticzy": {
+"spotify": "5ODdx1FRPGFPVLjVZE1ZJd",
+"tidal": "549798367"
+},
+"soundcloud:rafsperfume/chyornye-vorony": null,
+"soundcloud:rafsperfume/chyornye-vorony-s-nami-peli": {
+"spotify": "6IJWGBK6Qc0cPhCztydm0R",
+"tidal": "572318451"
+},
+"soundcloud:rafsperfume/chyornyj-put": {
+"spotify": "1XA8069a2xWkaKXJrLfm7L",
+"tidal": "572318369"
+},
+"soundcloud:rafsperfume/dalnobojshhik": {
+"spotify": "7lQbcfmWLlchUsXbL4KslA"
+},
+"soundcloud:rafsperfume/dare-gini": {
+"spotify": "4lN8JonBVWFpuv6IIrmloR"
+},
+"soundcloud:rafsperfume/de-ari": {
+"spotify": "61JPAzR16o2l2jZ53skkSm",
+"tidal": "572309147"
+},
+"soundcloud:rafsperfume/dle-yaman-1": {
+"spotify": "1axydpics8Jl1xcN31yI82",
+"tidal": "549791140"
+},
+"soundcloud:rafsperfume/dlya-menya": {
+"spotify": "1vzFmjIqYJAj7BBly2Dwb7",
+"tidal": "572318846"
+},
+"soundcloud:rafsperfume/dolya-moya": {
+"spotify": "2W2hAk5YRJrbicq0TrxaH6",
+"tidal": "547208197"
+},
+"soundcloud:rafsperfume/dolya-vorovskaya-na-raznyx": {},
+"soundcloud:rafsperfume/dolya-vorovskaya-novaya": {
+"amazon": "B0H2FF7WJ9",
+"spotify": "3K3VWjax3uNSQvMxK4QTvb",
+"tidal": "526520825"
+},
+"soundcloud:rafsperfume/dolya-vorovskaya-pyat": {
+"spotify": "0C0BCNEJVn4hPTj2Te8nnc",
+"tidal": "545775344"
+},
+"soundcloud:rafsperfume/dozhd": {
+"spotify": "4CwJepdDhmDfvz9zQh8enp",
+"tidal": "544274789"
+},
+"soundcloud:rafsperfume/druzya": {
+"spotify": "5uAYq5uJIOsg0qllKXuwJf"
+},
+"soundcloud:rafsperfume/du-mi-molorak-es": {
+"spotify": "4bmwu1FOjJydhEBZ0nP9Ir",
+"tidal": "549797500"
+},
+"soundcloud:rafsperfume/dyavol-govorit": {
+"amazon": "B0HD7ZLZHQ",
+"spotify": "5230TPeb76oKzW1it11yDO",
+"tidal": "549793467"
+},
+"soundcloud:rafsperfume/ej-bylo-pyatnadczat-let": {
+"spotify": "6F2ercLlTqrsZjltgLf44I",
+"tidal": "549795653"
+},
+"soundcloud:rafsperfume/ej-nalivaj": {
+"spotify": "57SsoFHGWfb851Mum9fH8G",
+"tidal": "549113870"
+},
+"soundcloud:rafsperfume/eto-prosto-dolya-vorovskaya": {
+"spotify": "5Ad215ddukNJiCbH3yPNQx",
+"tidal": "546745257"
+},
+"soundcloud:rafsperfume/eto-zhizn-moya": {
+"amazon": "B0HD888GH7",
+"spotify": "1Vf6Q9Up4ZOOcvcYzhhgY6",
+"tidal": "549793672"
+},
+"soundcloud:rafsperfume/eyo-mechty-ne-o-tebe": {
+"spotify": "0hUv9tXHIDaIYvGgYhKwYe",
+"tidal": "549793976"
+},
+"soundcloud:rafsperfume/fontany": {
+"spotify": "4Hm5wUv3pDszL6Lf6QgSrM",
+"tidal": "549797192"
+},
+"soundcloud:rafsperfume/gde-to-na-kavkaze": {
+"spotify": "7AfMNCA7oCiJf7OoxjO9h8",
+"tidal": "570496681"
+},
+"soundcloud:rafsperfume/gde-to-za-stenoj": {
+"spotify": "1vjBVwKzEv7pIcSEwLvPTU",
+"tidal": "548680650"
+},
+"soundcloud:rafsperfume/gde-zhe-ty-teper": {
+"amazon": "B0HBZK8SXR",
+"spotify": "16WRZsrQg0v4E32QmA3FNk",
+"tidal": "547208392"
+},
+"soundcloud:rafsperfume/goda-projdut": {
+"spotify": "23zsSxJUMXbGO2lXMSSlRX",
+"tidal": "579223799"
+},
+"soundcloud:rafsperfume/gorod-gde-tebya-net": {
+"spotify": "5dIB21dh4QskyQ9H9WnYx1",
+"tidal": "570495610"
+},
+"soundcloud:rafsperfume/gorod-ne-spit": {
+"spotify": "11tEXd5PTnX1kBSKPloxXc",
+"tidal": "549792866"
+},
+"soundcloud:rafsperfume/havata": {
+"spotify": "7eppOQ1pPwYoubTQqUuWmU",
+"tidal": "549793267"
+},
+"soundcloud:rafsperfume/hayastan": {
+"spotify": "29Rwe7jbVTcT3oLA7MrWr2",
+"tidal": "544274743"
+},
+"soundcloud:rafsperfume/im-sirte-chi-heracel": {
+"amazon": "B0H2F4ZX9J",
+"spotify": "7bedZUsm3WmSMm7BCd0uEc",
+"tidal": "526494202"
+},
+"soundcloud:rafsperfume/imn-es": {
+"spotify": "500xoR46R1VifEFH755pnE"
+},
+"soundcloud:rafsperfume/ispoved": {
+"spotify": "002S2uw17LyDd9XsWcak3J",
+"tidal": "549796983"
+},
+"soundcloud:rafsperfume/istina-v-vine": {
+"spotify": "3VRC2GrMLtDAjr796Wmqgh"
+},
+"soundcloud:rafsperfume/istoriya-tyuremnoj-sistemy-v": {
+"spotify": "3lvHuFJZKPooid4UtTX1VW"
+},
+"soundcloud:rafsperfume/it-is-said-that": {
+"spotify": "4MGFdOeFwUqB5SngyUF2uW",
+"tidal": "549795294"
+},
+"soundcloud:rafsperfume/izvini-ya-zanyat": {
+"spotify": "6EJTOzEt38Ike0ddCdg8oP",
+"tidal": "549793269"
+},
+"soundcloud:rafsperfume/jamanake": {
+"spotify": "7GuKIkogomgQtxTjj8JLhH",
+"tidal": "549512109"
+},
+"soundcloud:rafsperfume/jan-asem": {
+"amazon": "B0H6PHH4R8",
+"spotify": "5KMImFeVbonkYqmY4KEtQY",
+"tidal": "536964888"
+},
+"soundcloud:rafsperfume/je-se-souviens": {
+"spotify": "5mXK0M6i4oFFCiSZX9N4nJ",
+"tidal": "549113900"
+},
+"soundcloud:rafsperfume/karot": {
+"spotify": "4C04AmoSPW9ZZpq9QhFnBN",
+"tidal": "549797468"
+},
+"soundcloud:rafsperfume/kazarma-dikaya": {
+"spotify": "4wCRDkVkoyzR6Y3cFb0BoY",
+"tidal": "549795411"
+},
+"soundcloud:rafsperfume/kele-lao": {
+"spotify": "7lmEHFGG0zaEZzAGr1dxZ2",
+"tidal": "549791707"
+},
+"soundcloud:rafsperfume/kgnam-heru": {
+"amazon": "B0HN8TX6Z4",
+"spotify": "6XOzQTDgAZSEGoyNszuicM",
+"tidal": "570628765",
+"youtube": "-ss3u54ZrhE",
+"ytmusic": "-ss3u54ZrhE"
+},
+"soundcloud:rafsperfume/kisat-ser": {
+"spotify": "20YmqKWS1DSp77sw4bdL44",
+"tidal": "539674984"
+},
+"soundcloud:rafsperfume/kokon-varder-live": {
+"amazon": "B0HD88H4S3",
+"spotify": "4yZISp1GrCNyblbD67qGqs",
+"tidal": "549797450",
+"youtube": "roUa8jMCCq4",
+"ytmusic": "roUa8jMCCq4"
+},
+"soundcloud:rafsperfume/kolshhik": {
+"spotify": "00f3m3rhTbMc6NmDIW8ZxY"
+},
+"soundcloud:rafsperfume/korac-ser": {
+"amazon": "B0HD89RDWF",
+"spotify": "1yq5UeXEs02MAt2YwHbSox",
+"tidal": "549796071"
+},
+"soundcloud:rafsperfume/koroleva": {
+"spotify": "6jRr7vqHamH6BW22phaXgs",
+"tidal": "572309167"
+},
+"soundcloud:rafsperfume/krasnyj-sneg": {
+"spotify": "7Dn1IUmdHEebW5z9BQC7PV",
+"tidal": "535639887"
+},
+"soundcloud:rafsperfume/krik-v-pustotu": {
+"spotify": "54rsiW7MB4xuu7MU2TvCKv",
+"tidal": "547208021"
+},
+"soundcloud:rafsperfume/kto-ne-byl-zdes-tot-ne-pojmyot": {
+"spotify": "1IGzzCCBXvzNmsUYzWeyI0",
+"tidal": "549794392"
+},
+"soundcloud:rafsperfume/kuyr-vordin": {
+"spotify": "2l8OO9C1dC9NVM010gMi7v",
+"tidal": "549796698"
+},
+"soundcloud:rafsperfume/lebedi": {
+"spotify": "7Cc4xRZPWIvWuFDfi6iIEq",
+"tidal": "549795834"
+},
+"soundcloud:rafsperfume/love-night-club-mix": {
+"amazon": "B0H62DWNXL",
+"spotify": "4RAlaymFhGAPA7RnRggwwJ"
+},
+"soundcloud:rafsperfume/luna": {
+"spotify": "1qaenQ6GyXcOhUCxX8eos4",
+"tidal": "526494210"
+},
+"soundcloud:rafsperfume/lur-gna": {
+"spotify": "1gBeA9hAJQsp42An2Iu5Kj",
+"tidal": "549795007"
+},
+"soundcloud:rafsperfume/lusademin-kgnam": {
+"spotify": "5kBIi1KVKqqt18IQH58Nfl",
+"tidal": "549796327"
+},
+"soundcloud:rafsperfume/lusin": {
+"spotify": "7A7bpFz4nJSB8v4nbQ3GZC"
+},
+"soundcloud:rafsperfume/lyubov-ne-kupish": {
+"spotify": "6czvVGTNcaN50bRTewwhcC",
+"tidal": "547208868"
+},
+"soundcloud:rafsperfume/lyudej-neinteresnyx-v-mire-net": {
+"amazon": "B0HD8BGF6C",
+"spotify": "0kwXTa5JX38KuUKs67ij6Y",
+"tidal": "549797373"
+},
+"soundcloud:rafsperfume/malenkij-paczan": {
+"spotify": "5I7HsSqB17umBrP8z7Bx7M",
+"tidal": "549795375"
+},
+"soundcloud:rafsperfume/mama": {
+"tidal": "549796644"
+},
+"soundcloud:rafsperfume/mama-dzhan": {
+"amazon": "B0H75VXRR3",
+"spotify": "2NVA3glc4IwKV0jVxQjYWH",
+"tidal": "539129597"
+},
+"soundcloud:rafsperfume/mama-prosti": {
+"spotify": "1HksXfVMxQeKl0fBym8f9l",
+"tidal": "547208636"
+},
+"soundcloud:rafsperfume/mama-tolko-derzhis": {
+"spotify": "4IdQ2m3dTSC3RJqIXtj1bo",
+"tidal": "549793765"
+},
+"soundcloud:rafsperfume/march-8": {
+"spotify": "7tIvSI9QLHFmd79MDGNhJp",
+"tidal": "544274764"
+},
+"soundcloud:rafsperfume/mard-mna": {
+"amazon": "B0HD892V5Q",
+"spotify": "1TmTpUsfDgFwlALprJvcES",
+"tidal": "549796416"
+},
+"soundcloud:rafsperfume/mat-starushka-na-armyanskom": {
+"spotify": "1v8MBhGLv5VGEV0zT81Pof",
+"tidal": "568103502"
+},
+"soundcloud:rafsperfume/matani": {
+"spotify": "60Ip2clPnez5K0fGv1Ntxh",
+"tidal": "549798160"
+},
+"soundcloud:rafsperfume/memento-mori": {
+"spotify": "7FaFQvPnOqNZGr76NrwIva"
+},
+"soundcloud:rafsperfume/mer-srtere-khachvecin": {
+"spotify": "1enSGLLQhHRcnsdTnD8eOY",
+"tidal": "549795162"
+},
+"soundcloud:rafsperfume/mi-bar-asa": {
+"spotify": "14jw5CBGrXhQYjiWVyyr4p",
+"tidal": "526494354"
+},
+"soundcloud:rafsperfume/mi-bar-mnac": {
+"spotify": "2LEYS68ywPwoIY77gcfTwr",
+"tidal": "583383108"
+},
+"soundcloud:rafsperfume/moim-podpischikam": {
+"spotify": "7zVkdPLJUMjUqFk3SJoEmi"
+},
+"soundcloud:rafsperfume/moj-brat": {
+"spotify": "2YxE17WC5opmLOdKaZU7GU",
+"tidal": "572309651"
+},
+"soundcloud:rafsperfume/moj-drug": {
+"spotify": "3x7KdTz7f4AFQuBINnLSJI",
+"tidal": "544274784"
+},
+"soundcloud:rafsperfume/molodoj-i-starshij": {
+"spotify": "7A2r7XaSwPsfaZki9hzfkn",
+"tidal": "549795647"
+},
+"soundcloud:rafsperfume/molodoj-vor": {
+"spotify": "5Pds1hzHO5Rsudswvvzyqk"
+},
+"soundcloud:rafsperfume/molodost-gorit": {
+"spotify": "1lsEbL3jhsrjSXFlSHPLDb",
+"tidal": "547208460"
+},
+"soundcloud:rafsperfume/motd-gam": {
+"amazon": "B0HD8BWRST",
+"spotify": "6AGjsNkGhtDDRUVvHmUOwg"
+},
+"soundcloud:rafsperfume/moyo-slovo": {
+"spotify": "67gbVGBHnjJ4WPVLO7glN8",
+"tidal": "547208394"
+},
+"soundcloud:rafsperfume/my-chuzhimi-stali-vdrug": {
+"amazon": "B0HD823MS9",
+"spotify": "4eFgRzm5Fr4ouxG6JZG6j0"
+},
+"soundcloud:rafsperfume/my-life-my-rules": {
+"amazon": "B0HD84WRXM",
+"spotify": "3NjcItgyKBf26pgFpJLNVs",
+"tidal": "549794685"
+},
+"soundcloud:rafsperfume/namak": {
+"spotify": "7eboCaEgksiQIXcjnQV1wt",
+"tidal": "549792676"
+},
+"soundcloud:rafsperfume/napishi-mne-sms": {
+"spotify": "1t47rHrgpixeor1vg9eMJA",
+"tidal": "549794639"
+},
+"soundcloud:rafsperfume/nasha-dolya-vorovskaya": {
+"amazon": "B0HD2X45QY",
+"spotify": "1pE1qZolr8rTjkuNo0hfFn",
+"tidal": "549511846"
+},
+"soundcloud:rafsperfume/nashi-sledy": {
+"spotify": "1LllJkdlTqIrVNwc9V8tee",
+"tidal": "570496435"
+},
+"soundcloud:rafsperfume/nayum-em-astgherin-1": {
+"spotify": "5wVifcuK8XdGQ5l1V4nH70",
+"tidal": "570495555"
+},
+"soundcloud:rafsperfume/nazad-v-sssr": {
+"spotify": "1cHtDpaB9RzahbQShaCxy6",
+"tidal": "549511810"
+},
+"soundcloud:rafsperfume/ne-grusti": {
+"spotify": "5SC46KKJfFgIIwjOFi64D6",
+"tidal": "574761048"
+},
+"soundcloud:rafsperfume/ne-konchitsya-doroga": {
+"spotify": "4IG91xpQas4xwUgIAtDamn",
+"tidal": "570496325"
+},
+"soundcloud:rafsperfume/ne-revnuj-menya-rodnaya": {
+"spotify": "6qrMDoHY9BSh4gfOIcLZhn",
+"tidal": "549793085"
+},
+"soundcloud:rafsperfume/ne-zhalej": {
+"spotify": "3E1pvn1ZWDEu1g18lziztk",
+"tidal": "569983974"
+},
+"soundcloud:rafsperfume/neba-oskolki": {
+"spotify": "3POGaWOt3JdYDSN2zm7tIp",
+"tidal": "507115446"
+},
+"soundcloud:rafsperfume/nebo-vidit": {
+"amazon": "B0HD8BR6D5",
+"spotify": "7eysVP9uQ1dqtoPVxcOhUC",
+"tidal": "549792897"
+},
+"soundcloud:rafsperfume/nerir": {
+"amazon": "B0HD9QDWMG",
+"spotify": "0I1uUh2KyTFyr5DnqmlrmW",
+"tidal": "549921034"
+},
+"soundcloud:rafsperfume/nerir-sirelis": {
+"spotify": "1vO9nHCk2L25c4LwYVQfyT",
+"tidal": "549792852"
+},
+"soundcloud:rafsperfume/nevidimaya-vojna": {
+"amazon": "B0HNXTDQPC",
+"spotify": "2Fdh74wCn4EeNFa0YcBFCe",
+"tidal": "572318666"
+},
+"soundcloud:rafsperfume/neznakomka": {
+"spotify": "4Y3KjEo0cdaCmYX8cVUsCg",
+"tidal": "544274892"
+},
+"soundcloud:rafsperfume/noch-za-spinoj": {
+"spotify": "0V5Lm9INRNJB5sPhS7QwbG",
+"tidal": "570523866"
+},
+"soundcloud:rafsperfume/nubarashen-za-stenami": {
+"amazon": "B0HC1MKJX8",
+"spotify": "6rSbcVearhIwwXNTeUMBwp",
+"tidal": "547292110"
+},
+"soundcloud:rafsperfume/odinokyj-volk": {
+"spotify": "4jB2LuBNHE69WGkBFj5hUQ",
+"tidal": "549792561"
+},
+"soundcloud:rafsperfume/odna-krov": {
+"amazon": "B0H9BTNXQZ",
+"spotify": "2gC7c8qYqSR5ucqXi6QUg2",
+"tidal": "544274822"
+},
+"soundcloud:rafsperfume/ona-tanczuet": {
+"spotify": "3VeQe0OZCL1u8qIBicHZiI",
+"tidal": "572318597"
+},
+"soundcloud:rafsperfume/oryol": {
+"spotify": "6xprhTnp9XQGxUgSY6JhEO",
+"tidal": "506483315"
+},
+"soundcloud:rafsperfume/otecz-prokuror": {
+"spotify": "3OUFF5xQT854SeqVwuwN8q",
+"tidal": "572318570"
+},
+"soundcloud:rafsperfume/ov-giti": {
+"amazon": "B0HD7SXWJP",
+"spotify": "52j9VWBTj8MxWjeMcQJhi4",
+"tidal": "549794129"
+},
+"soundcloud:rafsperfume/pak-drnere-bac": {
+"spotify": "1iznqfmLnD360k3Co3ucxJ",
+"tidal": "551080062"
+},
+"soundcloud:rafsperfume/patara": {
+"spotify": "2WUau81QKLOcCIvRZIOI9U",
+"tidal": "544274749"
+},
+"soundcloud:rafsperfume/perfume": {},
+"soundcloud:rafsperfume/peterburgskie-kresty": {
+"spotify": "5Rwdn8nKqfTtFxU7h03BSP"
+},
+"soundcloud:rafsperfume/pismo-brata": {
+"spotify": "3WE0KadZZc3D0n8RsbseBB",
+"tidal": "554229866"
+},
+"soundcloud:rafsperfume/pismo-iz-tyurmi": {
+"spotify": "3Pp3eU4mLF73viek4n5QjW",
+"tidal": "549795053"
+},
+"soundcloud:rafsperfume/po-svoim-zakonam": {
+"spotify": "1viCwOKsWCLIJFx0K7XwFo",
+"tidal": "568266883"
+},
+"soundcloud:rafsperfume/pod-xolodnym-dozhdyom": {
+"spotify": "7kIRJKrZwzMCNs3BUA5On2",
+"tidal": "570495723"
+},
+"soundcloud:rafsperfume/posle-tyomnoj-nochi": {
+"spotify": "2Ed4zu1YdeYdNFWCweUtKu",
+"tidal": "568267430"
+},
+"soundcloud:rafsperfume/poslednee-pismo": {
+"amazon": "B08F7ZCG4M",
+"spotify": "1CnRt2R29lqzLsbRnMM4Qd",
+"tidal": "505002259"
+},
+"soundcloud:rafsperfume/poslednee-pismo-armenian": {
+"spotify": "1MJx27bx8pYrS603w6yZ2o",
+"tidal": "506521831"
+},
+"soundcloud:rafsperfume/poslednij-prigovor": {
+"spotify": "4CSMBQMfkTcj5R1CRyJ8PX",
+"tidal": "572318791"
+},
+"soundcloud:rafsperfume/poslednyaya-lyubov": {
+"spotify": "4p2LrUDOcUljgIkgiuNNiL",
+"tidal": "549113204"
+},
+"soundcloud:rafsperfume/postareli": {
+"spotify": "1Y81PzgyUJgAbECOaTnsQX",
+"tidal": "549798082"
+},
+"soundcloud:rafsperfume/princz": {
+"spotify": "0sHHtuu0QXaQadYhRWbap3",
+"tidal": "549796483"
+},
+"soundcloud:rafsperfume/projdut-goda-i-ya-vernus": {
+"spotify": "4ycRug9zGLmgTYrETjC5uI",
+"tidal": "552202828"
+},
+"soundcloud:rafsperfume/pyatnadczat-dorog-sssr": {
+"spotify": "2Vh3wdpCbCMW2VbEzzBLNJ"
+},
+"soundcloud:rafsperfume/qanqaravor-enker": {
+"spotify": "33YXEWhXsYinjtTdUqTiJU",
+"tidal": "541823428"
+},
+"soundcloud:rafsperfume/qo-gal-gnalov": {
+"amazon": "B0HD7ZXBXB",
+"spotify": "1BAd3daIOs4a71dntRXu7F",
+"tidal": "549793834"
+},
+"soundcloud:rafsperfume/revnost": {
+"spotify": "3ScSzfyzlT7deMzZMeb6hl",
+"tidal": "507097908"
+},
+"soundcloud:rafsperfume/s-dnyom-rozhdeniya": {
+"spotify": "5Pn7OrYF0CEOJo4qaf8QRG",
+"tidal": "582918312"
+},
+"soundcloud:rafsperfume/s-pesnej-po-zhizni": {
+"spotify": "3bHHsAOfXTNZatj61tSXMe",
+"tidal": "570496125"
+},
+"soundcloud:rafsperfume/serdcze-vora-tozhe-lyubit": {
+"spotify": "7mTU3ChhopRjE97n8tLnuu"
+},
+"soundcloud:rafsperfume/sere-ches-gni": {
+"spotify": "2r0Zq6e9JojllCXeVbwyyH",
+"tidal": "549791086"
+},
+"soundcloud:rafsperfume/sh-izo-shtrafnoj-izolyator": {
+"spotify": "4fblymY0W114kVHuQz2AUf",
+"tidal": "572492264"
+},
+"soundcloud:rafsperfume/shatakhos-andzreve": {
+"amazon": "B0H96VQTPZ",
+"spotify": "7MdrZziucb7JMkHSI57uSw",
+"tidal": "543983874"
+},
+"soundcloud:rafsperfume/sinorita": {
+"spotify": "48K8KzSU6G5bQCk2hW0Kgz",
+"tidal": "547208742"
+},
+"soundcloud:rafsperfume/sirts-viravor": {
+"amazon": "B0HKG65C66",
+"spotify": "0gLAUI7nWrE7SE3sPze9jz",
+"youtube": "iYQPDPO2oUw",
+"ytmusic": "iYQPDPO2oUw"
+},
+"soundcloud:rafsperfume/skazhi-xot-slovo": {
+"spotify": "1H1bbH7NWNxsmjyE8P0uSM",
+"tidal": "545435807"
+},
 "soundcloud:rafsperfume/skoro-novyj-god": {
 "spotify": "5uO76WVY7G1zeMqG3GaVSw"
+},
+"soundcloud:rafsperfume/skripach": {
+"spotify": "7dkpXgKUt5C4YH4zIgq2vF",
+"tidal": "564633061"
+},
+"soundcloud:rafsperfume/sluchajnyj-vecher": {
+"amazon": "B0HD85GRYT",
+"spotify": "208epC3h7qNwcnrLBphpui",
+"tidal": "549792864"
+},
+"soundcloud:rafsperfume/spasibo-sudbe": {
+"spotify": "2fJA5KbuNKZmtx0gyBHji0",
+"tidal": "568267140"
+},
+"soundcloud:rafsperfume/spasir-indz": {
+"amazon": "B0HD7S799X",
+"spotify": "1lTf5kmTMwidzQWRRPPcnX",
+"tidal": "549792868",
+"youtube": "YKdPIT0j0zI",
+"ytmusic": "YKdPIT0j0zI"
+},
+"soundcloud:rafsperfume/spitak-aghavni": {
+"spotify": "77mvwY5VXV2TJ29D7vcCiw",
+"youtube": "LwDeOm5GIw4",
+"ytmusic": "LwDeOm5GIw4"
+},
+"soundcloud:rafsperfume/srtis-ktor": {
+"amazon": "B0H2F7YN7H",
+"spotify": "4RAsTkG4lm5gWU38eRHH38",
+"tidal": "526520958"
+},
+"soundcloud:rafsperfume/staraya-tyurma": {
+"spotify": "77tNIqQh8FBjsi0PHcrjBm"
+},
+"soundcloud:rafsperfume/strana-tyurma": {
+"spotify": "2SOJWMIsehVOnhHK41i5bZ",
+"tidal": "549795432"
+},
+"soundcloud:rafsperfume/sudba": {
+"spotify": "4KCPRdCmMNtZktQgzog07X",
+"tidal": "505477603"
+},
+"soundcloud:rafsperfume/syn-prokurora": {
+"spotify": "10PO5Sg7RmIKgu16lcQbc8",
+"tidal": "549793543"
+},
+"soundcloud:rafsperfume/takaya-zhizn": {
+"amazon": "B0HHB8PMRJ",
+"spotify": "1mrpKbmU5NPLI9eREEebzW",
+"tidal": "557206618"
+},
+"soundcloud:rafsperfume/tam-gde-xolodnye-steny-stoyat": {
+"spotify": "3ViitDp7KoQEcZFDCG0Z60",
+"tidal": "568266805"
+},
+"soundcloud:rafsperfume/tariner": {
+"spotify": "7a0lDmn6AgUd52Y3cQ1QIT",
+"tidal": "526494224"
+},
+"soundcloud:rafsperfume/temnaya-noch": {
+"spotify": "1vEDVhTrqS9ctNoFiE41wk",
+"tidal": "544274896"
+},
+"soundcloud:rafsperfume/tishina": {
+"spotify": "03BH9ybRv1Rk67m2KCVXVv",
+"tidal": "572318620"
+},
+"soundcloud:rafsperfume/tixaya-lyubov": {
+"tidal": "582088392"
+},
+"soundcloud:rafsperfume/tixie-nochi": {
+"spotify": "6OnZ6QowP0pKzTk7WQuoov",
+"tidal": "553222177"
+},
+"soundcloud:rafsperfume/tixij-dvor": {
+"amazon": "B0HC9485HQ",
+"spotify": "5eDEom4kM5u0kjkg5GCrA6",
+"tidal": "547988181"
+},
+"soundcloud:rafsperfume/tsovi-aliqneri-mej": {
+"amazon": "B0HD86LCTR",
+"spotify": "6tyeIIy4h9Vw016JyaflAJ",
+"tidal": "549793940"
+},
+"soundcloud:rafsperfume/tuman-tuman": {
+"spotify": "1icVgi5pUnJOApbhDXKbmu",
+"tidal": "549795066"
+},
+"soundcloud:rafsperfume/tux-achqer": {
+"spotify": "3OsXZhHGct3zF8wu812BdL",
+"tidal": "544274739"
+},
+"soundcloud:rafsperfume/ty-daleko": {
+"spotify": "6Dug6TAFb7DXQ5ccbDWbaj"
+},
+"soundcloud:rafsperfume/ty-moj-vrag": {
+"spotify": "60ncV87sNmXAgrYVRejrOq",
+"tidal": "549797671"
+},
+"soundcloud:rafsperfume/ty-moj-yad": {
+"spotify": "7IG2w3qq1DFY1xu7nfMhdg",
+"tidal": "547208181"
+},
+"soundcloud:rafsperfume/ty-moya-mechta": {
+"spotify": "14seeVJyLnFcVZeltVL9QE",
+"tidal": "547208479"
+},
+"soundcloud:rafsperfume/ty-pozhaleesh": {
+"spotify": "6BY5KHXnlHV6R6khfJETYa",
+"tidal": "577000852"
+},
+"soundcloud:rafsperfume/ty-tolko-zhdi": {
+"spotify": "2BF9htiXy5kxKpY0BR1uSn"
+},
+"soundcloud:rafsperfume/ty-zhdi-menya": {
+"spotify": "0hvVM8hvihtDNeY6uYklup",
+"tidal": "508353575"
+},
+"soundcloud:rafsperfume/ty-znaesh-chto-takoe-bol": {
+"spotify": "3700VtTC7oFvehFylnXvp9",
+"tidal": "549114008"
+},
+"soundcloud:rafsperfume/tyurma-menyaet-mnogix": {
+"spotify": "6QOmbaKb4KBp2hHH8vm4pw",
+"tidal": "549795469"
+},
+"soundcloud:rafsperfume/ush-e": {
+"spotify": "4O6u4nn4NDVhvtZmbPqBvX",
+"tidal": "547208093"
+},
+"soundcloud:rafsperfume/ushaczacz-ekar": {
+"spotify": "6xZnE9mQ4iyy2oxtD9AfIh",
+"tidal": "549793805"
+},
+"soundcloud:rafsperfume/v-gorode-starom": {
+"spotify": "3Issrn6HI9vvZbLXNj5gZQ",
+"tidal": "549797033"
+},
+"soundcloud:rafsperfume/vasha-karta-bita": {
+"spotify": "15M8yZ8SfaNKx9cLzGFkCC",
+"tidal": "549798014"
+},
+"soundcloud:rafsperfume/velvet-suit": {
+"spotify": "3FRHrFMSDZFg1Y8hyP5Jyg"
+},
+"soundcloud:rafsperfume/veradarc": {
+"amazon": "B0HD8DGX8C",
+"tidal": "549797802"
+},
+"soundcloud:rafsperfume/veradarcz-depi-tun": {
+"spotify": "5gsxb4zkFEwgXA7sYwJcAj",
+"tidal": "549113497"
+},
+"soundcloud:rafsperfume/verjin-angam": {
+"amazon": "B0HTN48XND",
+"spotify": "4YNoNfkYwSn3CjxQtecZVF"
+},
+"soundcloud:rafsperfume/vojna-i-mat": {
+"spotify": "1CjGe0EVcmIlryFHaP2HiY",
+"tidal": "549796605"
+},
+"soundcloud:rafsperfume/volk": {
+"spotify": "2Yet4cgWM5Fmv7sUdbwWiw",
+"tidal": "549794061"
+},
+"soundcloud:rafsperfume/vorony": {
+"spotify": "13bIKRbCjYjg53H82FrIK9",
+"tidal": "549797394"
+},
+"soundcloud:rafsperfume/vorovskoj-zakon": {
+"spotify": "2yaXZJ89aeDzZsTMxzVn1d",
+"tidal": "549797642"
+},
+"soundcloud:rafsperfume/vot-kakaya-dolya-vorovskaya": {
+"amazon": "B0HBQVQ9BM",
+"spotify": "4kqP23W2HWfFopKn8uDSUu",
+"tidal": "546745197"
+},
+"soundcloud:rafsperfume/vremya-molchit": {
+"spotify": "5slmqDvfv79mSk9jDC4Qkp",
+"tidal": "526494534"
+},
+"soundcloud:rafsperfume/vremya-ne-vernut": {
+"spotify": "1DwUMlAMxC9jR6Lzhi23It",
+"tidal": "549113506"
+},
+"soundcloud:rafsperfume/we-armenians-in-america": {
+"spotify": "74fTxkfZ8TjtJQG4OXTG5S",
+"tidal": "549793938"
+},
+"soundcloud:rafsperfume/why-z-music": {
+"tidal": "575007785"
+},
+"soundcloud:rafsperfume/xolodnyj-metall": {
+"spotify": "3cFAIwSJrsPpCsPtZqzlGB"
+},
+"soundcloud:rafsperfume/ya-bolshe-ne-lyublyu": {
+"spotify": "6bNQeGVzUw0T7WM3T6VPjT",
+"tidal": "549792644"
+},
+"soundcloud:rafsperfume/ya-budu-zhdat": {
+"spotify": "6PS4ChmjsGy7BbVoFB7dmY",
+"tidal": "547208531"
+},
+"soundcloud:rafsperfume/ya-pishu-poslednee-poslanie": {
+"spotify": "5XrdxSkNWjp3uQIdJExylt",
+"tidal": "544274889"
+},
+"soundcloud:rafsperfume/ya-poyu-dlya-vas": {
+"spotify": "5YVoqEf6u3T5vgGwP1p1MJ",
+"tidal": "569297769"
+},
+"soundcloud:rafsperfume/ya-pridu": {
+"spotify": "0whVJ51KlTA2w54ACICn1V",
+"tidal": "549795503"
+},
+"soundcloud:rafsperfume/ya-tebya-najdu": {
+"spotify": "5TP6gquAjV6INAgSIQmFin"
+},
+"soundcloud:rafsperfume/ya-ustal-ot-vsex": {
+"spotify": "7vfQoDIm4RwfmBY7SraDMQ",
+"tidal": "544274747"
+},
+"soundcloud:rafsperfume/ya-v-avtoritete": {
+"amazon": "B0H9BWSQPX",
+"spotify": "2z35wDOMVatGkEWukEz1uK",
+"tidal": "544274745"
+},
+"soundcloud:rafsperfume/yeghbayr": {
+"spotify": "3ALCIqHrR22GIk3lz0WkEQ",
+"tidal": "526494302"
+},
+"soundcloud:rafsperfume/yerazner-yerazner": {
+"amazon": "B0HJL8FHBB",
+"spotify": "4YEAbiNUglN5w54gFR61A7"
+},
+"soundcloud:rafsperfume/yerb-dzyune-ga": {
+"amazon": "B0HD8B4HXD",
+"spotify": "1XgOyk9XJuL4FeL3SS2u4r",
+"tidal": "549795866"
+},
+"soundcloud:rafsperfume/yergs-dzez-hamar": {
+"spotify": "4hkgclTWF82dMMeP6KQ91c",
+"tidal": "571005715"
+},
+"soundcloud:rafsperfume/yes-gnum-em-ginetun": {
+"amazon": "B0HBQTQFCB",
+"spotify": "6Tap551X4RSg8JuE57n1Fm",
+"tidal": "546744506"
+},
+"soundcloud:rafsperfume/yes-uzum-ei": {
+"spotify": "0Qmftx0vu2n3tPESXufmOC",
+"tidal": "549793168"
+},
+"soundcloud:rafsperfume/yete-du-indz-chsires": {
+"amazon": "B0HN7NPZ26",
+"spotify": "4Rtc6wgasbtBzrQMKstrB2",
+"tidal": "570496174"
+},
+"soundcloud:rafsperfume/za-reshyotkoj": {
+"spotify": "0YO9pKFyEbjEvmJ4xm82Rn"
+},
+"soundcloud:rafsperfume/zachem-tebe-on": {
+"amazon": "B0H2JMFWLK",
+"spotify": "4BXs0dzDeZ8k7VPIAjxGOM",
+"tidal": "526850456"
+},
+"soundcloud:rafsperfume/zamyorzla-dusha": {
+"spotify": "5JDYuU2J7mgFGJeQ9qiZFN"
+},
+"soundcloud:rafsperfume/zelyonaya-trava": {
+"spotify": "1zCS4nnndFxYH8EdikytKc",
+"tidal": "571714150"
+},
+"soundcloud:rafsperfume/zhdat-uzhe-nekogo": {
+"spotify": "06o7vBgoqaYEVwCePf5eIq",
+"tidal": "526212413"
+},
+"soundcloud:rafsperfume/zhdi-menya": {
+"spotify": "6k9vPNaSUlaDUasLHTHA9S",
+"tidal": "544274813"
+},
+"soundcloud:rafsperfume/zheleznaya-reshyotka": {
+"spotify": "4G0bEd8AYP6H43ptFnjOwF",
+"tidal": "549795828"
+},
+"soundcloud:rafsperfume/zhivaya-legenda": {
+"spotify": "7erM93eLDDwIhSJAecCjX2",
+"tidal": "555261760"
 },
 "soundcloud:rahvira/symphony-of-death-2-nothing": {
 "spotify": "31PvIIM17XAHyLDAaSyosx",
@@ -284823,6 +285819,10 @@
 "tidal": "173834892",
 "youtube": "ajjdY070VU4",
 "ytmusic": "ajjdY070VU4"
+},
+"soundcloud:sergeychaldranian/moldevian-dance": {
+"spotify": "0dJbmA5otBRmes7QyrbuWp",
+"tidal": "527025983"
 },
 "soundcloud:serjtankian/action": {
 "amazon": "B0BKTSFZCB",
@@ -287476,6 +288476,10 @@
 "youtube": "ga9REPdqM-8",
 "ytmusic": "ga9REPdqM-8"
 },
+"spotify:0ODQMUl5ZYDNHPG8kasiZx": {
+"spotify": "0ODQMUl5ZYDNHPG8kasiZx",
+"tidal": "126472417"
+},
 "spotify:0OIi3ekXb5E8OGRRnhMGmj": {
 "amazon": "B004H6VVLU",
 "spotify": "0OIi3ekXb5E8OGRRnhMGmj",
@@ -289274,6 +290278,11 @@
 "spotify": "2QBO5pKQIY2r4aKrodqzJU",
 "youtube": "rIK5NCg4cTk",
 "ytmusic": "rIK5NCg4cTk"
+},
+"spotify:2R5BzL9EEcuspOPzhbTL2m": {
+"amazon": "B00WNTMP0E",
+"spotify": "2R5BzL9EEcuspOPzhbTL2m",
+"tidal": "46197896"
 },
 "spotify:2S57ZfTaR6IValej9PXqkK": {
 "amazon": "B07YNX7M39",
@@ -294381,6 +295390,10 @@
 "youtube": "1dT7BbD0m-c",
 "ytmusic": "1dT7BbD0m-c"
 },
+"youtube:1erIvTU10hM": {
+"youtube": "1erIvTU10hM",
+"ytmusic": "1erIvTU10hM"
+},
 "youtube:1h19kc7n254": {
 "youtube": "1h19kc7n254",
 "ytmusic": "1h19kc7n254"
@@ -294511,6 +295524,10 @@
 "youtube:2Kw0ZEt1lzI": {
 "youtube": "2Kw0ZEt1lzI",
 "ytmusic": "2Kw0ZEt1lzI"
+},
+"youtube:2Kxi_r1HA0I": {
+"youtube": "2Kxi_r1HA0I",
+"ytmusic": "2Kxi_r1HA0I"
 },
 "youtube:2LmLnCHEKxA": {
 "youtube": "2LmLnCHEKxA",
@@ -297446,6 +298463,13 @@
 "youtube": "MpcayPSWnrI",
 "ytmusic": "MpcayPSWnrI"
 },
+"youtube:MpnGMM7G-dk": {
+"amazon": "B07WN5YLXD",
+"spotify": "5kREyTRpEXthNciHGLD6X5",
+"tidal": "115681551",
+"youtube": "MpnGMM7G-dk",
+"ytmusic": "MpnGMM7G-dk"
+},
 "youtube:MrUY-M02Wbk": {
 "youtube": "MrUY-M02Wbk",
 "ytmusic": "MrUY-M02Wbk"
@@ -299380,6 +300404,10 @@
 "youtube": "ZpzecwdMV7E",
 "ytmusic": "ZpzecwdMV7E"
 },
+"youtube:ZqNJwJWHwVQ": {
+"youtube": "ZqNJwJWHwVQ",
+"ytmusic": "ZqNJwJWHwVQ"
+},
 "youtube:ZqiiwIH3oLw": {
 "youtube": "ZqiiwIH3oLw",
 "ytmusic": "ZqiiwIH3oLw"
@@ -299988,6 +301016,10 @@
 "tidal": "429320266",
 "youtube": "dhYduHrW0YU",
 "ytmusic": "dhYduHrW0YU"
+},
+"youtube:diAdRaHtxUU": {
+"youtube": "diAdRaHtxUU",
+"ytmusic": "diAdRaHtxUU"
 },
 "youtube:dq9ii_JDF8U": {
 "youtube": "dq9ii_JDF8U",
@@ -300928,6 +301960,10 @@
 "youtube": "kM26qkk14Ss",
 "ytmusic": "kM26qkk14Ss"
 },
+"youtube:kOoi151t4N8": {
+"youtube": "kOoi151t4N8",
+"ytmusic": "kOoi151t4N8"
+},
 "youtube:kPvsUISBhe4": {
 "youtube": "kPvsUISBhe4",
 "ytmusic": "kPvsUISBhe4"
@@ -301555,6 +302591,10 @@
 "tidal": "243453215",
 "youtube": "oUcnZL2US5o",
 "ytmusic": "oUcnZL2US5o"
+},
+"youtube:oaor4UJPKgU": {
+"youtube": "oaor4UJPKgU",
+"ytmusic": "oaor4UJPKgU"
 },
 "youtube:ob8cAig_DUw": {
 "youtube": "ob8cAig_DUw",
