@@ -1775,6 +1775,69 @@
 "amazon": "B01BBIP8R4",
 "spotify": "3m9FshEywRKToCReiNLLSy"
 },
+"apple:1082126248": {
+"amazon": "B01BIUTD12",
+"spotify": "0TAwhPmJo2LSKauxnqGOOc",
+"tidal": "57728165"
+},
+"apple:1082126362": {
+"spotify": "1HxBuxQyzuiW6YQy2VpjNl",
+"tidal": "57728166"
+},
+"apple:1082126363": {
+"amazon": "B01BIUTEGQ",
+"spotify": "13eCarrjBMdV7RL0m4RLXu",
+"tidal": "57728167"
+},
+"apple:1082126364": {
+"amazon": "B01BIUTF1A",
+"spotify": "7M5NuizLmGMGqfpI8gu5Ah",
+"tidal": "57728168"
+},
+"apple:1082126365": {
+"amazon": "B01BIUTFIS",
+"spotify": "2koYqrzEBr8OYUPNgcPw6m",
+"tidal": "57728169"
+},
+"apple:1082126370": {
+"amazon": "B01BIUTG0U",
+"spotify": "3NZrEZCUO9Qm0iHuj5O0qW",
+"tidal": "57728170"
+},
+"apple:1082126371": {
+"amazon": "B01BIUTH90",
+"spotify": "6xiJvYo0hJOXhy3td7Yhhm",
+"tidal": "57728171"
+},
+"apple:1082126372": {
+"amazon": "B01BIUTHXG",
+"spotify": "7oezPN2rD7cBHmwzJJijj0",
+"tidal": "57728172"
+},
+"apple:1082126373": {
+"spotify": "28AjOuYAb3LfPoZDBnae8y",
+"tidal": "57728173"
+},
+"apple:1082126374": {
+"amazon": "B01BIUTIUI",
+"spotify": "61IF4Hv4xaHF3uAis1uKgR",
+"tidal": "57728174"
+},
+"apple:1082126375": {
+"amazon": "B01BIUTJG6",
+"spotify": "0fJG4JofgcoWIeEkFIvPm1",
+"tidal": "57728175"
+},
+"apple:1082126376": {
+"amazon": "B01BIUTJVQ",
+"spotify": "5lzOWv5COFsRU807B7wU3H",
+"tidal": "57728176"
+},
+"apple:1082126378": {
+"amazon": "B01BIUTKCY",
+"spotify": "02CuPi9rzJwidEHjdNdPd1",
+"tidal": "57728177"
+},
 "apple:1082288138": {
 "spotify": "3RByOfwaIZBn2uNeLIXGY6"
 },
@@ -1897,6 +1960,65 @@
 "tidal": "57812682",
 "youtube": "L24dSPv5rpo",
 "ytmusic": "L24dSPv5rpo"
+},
+"apple:1090786259": {
+"amazon": "B01CKY4KEU",
+"spotify": "3xXwmizLhVyvvfngrybqIA",
+"tidal": "58025426"
+},
+"apple:1090786260": {
+"amazon": "B01CKU1POM",
+"spotify": "2NpwMk4B1qqq6H0iMj9DUP",
+"tidal": "58025427"
+},
+"apple:1090786261": {
+"amazon": "B01CKU1QUA",
+"spotify": "4BtcyWsKjgG5CS3ObibyJb",
+"tidal": "58025428"
+},
+"apple:1090786262": {
+"amazon": "B01CKU1RY0",
+"spotify": "3dm7xUyLwaHdSOnNPkgCDS",
+"tidal": "58025429"
+},
+"apple:1090786263": {
+"amazon": "B01CKU1T02",
+"spotify": "6Lspkbf4vfWRS7WlkedGFX",
+"tidal": "58025430"
+},
+"apple:1090786265": {
+"amazon": "B01CKU1TWU",
+"spotify": "28KvpwXzMouyApeBKZXpvh",
+"tidal": "58025431"
+},
+"apple:1090786266": {
+"amazon": "B01CKU1UXI",
+"spotify": "5ABohhAKm1LwxO747MnjfJ",
+"tidal": "58025432"
+},
+"apple:1090786267": {
+"amazon": "B01CKU1W0Y",
+"spotify": "49BafTp37ZsyKneh8QQUpf",
+"tidal": "58025433"
+},
+"apple:1090786268": {
+"amazon": "B01CKU1808",
+"spotify": "1o7gLoBxEtmAmanlZCoaRD",
+"tidal": "58025434"
+},
+"apple:1090786269": {
+"spotify": "1cIlJQu6DDupQp6IMCsbW5",
+"tidal": "58025435"
+},
+"apple:1090786270": {
+"amazon": "B01CKY4PH2",
+"spotify": "2aWwVaAOSXfmUPfIfUYZpT",
+"tidal": "58025436"
+},
+"apple:1090786511": {
+"amazon": "B01CKY4Q5I",
+"spotify": "1Iv78aYCx9752XCxuECeEn",
+"tidal": "58025437"
 },
 "apple:1093004177": {
 "youtube": "sxvvOTcBb08",
@@ -7025,6 +7147,11 @@
 "youtube": "6IKAqKqeLVU",
 "ytmusic": "6IKAqKqeLVU"
 },
+"apple:1294861285": {
+"amazon": "B076CGLWX8",
+"spotify": "2nvX11SSnUdiNnplwOFmnA",
+"tidal": "79813128"
+},
 "apple:1294861294": {
 "amazon": "B076BY3H32",
 "spotify": "25MR1E8jEhkvhgu8X4v5lf",
@@ -7567,6 +7694,11 @@
 "tidal": "80918859",
 "youtube": "gVEiEuhojGY",
 "ytmusic": "gVEiEuhojGY"
+},
+"apple:1309203839": {
+"amazon": "B0777SNRWB",
+"spotify": "56Szh1xzRKEyaLZPAnmisQ",
+"tidal": "80963329"
 },
 "apple:1310672929": {
 "spotify": "7is5GHIVUqKMtGEGdoTWPV",
@@ -16710,6 +16842,11 @@
 },
 "apple:1556125178": {},
 "apple:1556125179": {},
+"apple:1556280156": {
+"amazon": "B08XW92966",
+"spotify": "0FySZXiwXd7UNiP8QvcByS",
+"tidal": "175596185"
+},
 "apple:1556435479": {
 "amazon": "B08XY2RF42",
 "spotify": "06QWhiqaUD3X09V27YlUfy",
@@ -19492,6 +19629,11 @@
 "spotify": "2020yRAaAtP7G0samHuZEE",
 "tidal": "217240452"
 },
+"apple:1610686255": {
+"amazon": "B09SBPSZ43",
+"spotify": "2YCueBbz5yTiLF8rT25lkJ",
+"tidal": "217237763"
+},
 "apple:1610769730": {
 "amazon": "B09SVF2L1X",
 "spotify": "3pwnoSOFvS1KM63zW5b2AL",
@@ -20134,6 +20276,11 @@
 "youtube": "J2zTnoBr66k",
 "ytmusic": "J2zTnoBr66k"
 },
+"apple:1619344511": {
+"amazon": "B09XY3YZG5",
+"spotify": "525b8w8Yhw0ZaYCAlGQXOH",
+"tidal": "225008348"
+},
 "apple:161935403": {
 "youtube": "XhXFuECtgSA",
 "ytmusic": "XhXFuECtgSA"
@@ -20370,6 +20517,10 @@
 "youtube": "DdwmU--ztxI",
 "ytmusic": "DdwmU--ztxI"
 },
+"apple:1626317818": {
+"spotify": "2Savgli74F0JUrpECqR1EQ",
+"tidal": "230999165"
+},
 "apple:1626932131": {
 "amazon": "B0B2PHSG4H",
 "spotify": "6NtjAwkhhyBU6wAKNruDlp",
@@ -20541,6 +20692,10 @@
 "amazon": "B0BLCZ432G",
 "spotify": "3bYxsbtlimkhKQMLgl1hRS",
 "tidal": "237450891"
+},
+"apple:1632726370": {
+"spotify": "4w380djRFjGOU6cqRDNw7y",
+"tidal": "236270671"
 },
 "apple:1633122322": {
 "amazon": "B0B5VPP84R",
@@ -21354,6 +21509,10 @@
 "apple:1648460124": {
 "spotify": "3XBsls5pt5DsKjYpf7mlxx",
 "tidal": "365061236"
+},
+"apple:1648687628": {
+"spotify": "6cYjpj87C60fI28q2zj7en",
+"tidal": "252630574"
 },
 "apple:1648989611": {
 "amazon": "B0BHSLLHJR",
@@ -25084,6 +25243,11 @@
 "tidal": "341986007",
 "youtube": "rGAdFUhQfn4",
 "ytmusic": "rGAdFUhQfn4"
+},
+"apple:1726001619": {
+"amazon": "B0CSD3CGG1",
+"spotify": "3L8jLop3ZZ6IAYLbJqIYIA",
+"tidal": "340017495"
 },
 "apple:1726025130": {
 "amazon": "B0CR3PXGX8",
@@ -29830,6 +29994,10 @@
 "youtube": "ADa0M2ODq4A",
 "ytmusic": "ADa0M2ODq4A"
 },
+"apple:1828867202": {
+"spotify": "6eIlbrKu4dfw1Sw74JhEzu",
+"tidal": "449898168"
+},
 "apple:1829553124": {
 "amazon": "B0FK83KW7V",
 "spotify": "0Rscrzchijt88ghVIKnn3A",
@@ -30166,6 +30334,11 @@
 "spotify": "6xPc1wi6gQMvlUjmrQcy8M",
 "tidal": "454899798"
 },
+"apple:1834070350": {
+"amazon": "B0FMT11D9V",
+"spotify": "4SB6DAGrMePvn5h7fI2DPi",
+"tidal": "454852329"
+},
 "apple:1834079831": {
 "amazon": "B0FMXJHBX2",
 "spotify": "5KyT49xgy5IQEQze6LXlwS",
@@ -30228,6 +30401,11 @@
 "tidal": "461190315",
 "youtube": "FNSCnko0jb8",
 "ytmusic": "FNSCnko0jb8"
+},
+"apple:1835078239": {
+"amazon": "B0FNC2V76S",
+"spotify": "1DCFFRz5QmmeMbbBOaIiTU",
+"tidal": "455625210"
 },
 "apple:1835385145": {
 "amazon": "B0FNN15G6Q",
@@ -31042,6 +31220,11 @@
 "amazon": "B0G4DXHY5J",
 "spotify": "5rZUAUwqJuj6yJoY9fxnhi",
 "tidal": "477551544"
+},
+"apple:1857833684": {
+"amazon": "B0G4P3KDV5",
+"spotify": "0ZrgdGykmJNF9nCSULmX54",
+"tidal": "590082841"
 },
 "apple:1858070404": {
 "amazon": "B0G4SR44RP",
@@ -34775,6 +34958,10 @@
 "youtube": "U1eKweDwt2E",
 "ytmusic": "U1eKweDwt2E"
 },
+"apple:319013102": {
+"amazon": "B002C88YG0",
+"spotify": "564sSjAWrrBAeSpl8ZLBtP"
+},
 "apple:319167538": {
 "amazon": "B002C8LU2K",
 "spotify": "1nHTFOKCm2JmDQqnr8xDPt",
@@ -36581,6 +36768,11 @@
 "tidal": "5732112",
 "youtube": "Vaqxbm51Kyw",
 "ytmusic": "Vaqxbm51Kyw"
+},
+"apple:418404784": {
+"amazon": "B004LQ5H0M",
+"youtube": "o0dyfNyI9AM",
+"ytmusic": "o0dyfNyI9AM"
 },
 "apple:419189168": {
 "amazon": "B07547M24H",
@@ -41522,6 +41714,7 @@
 "apple:593983703": {},
 "apple:593983733": {},
 "apple:594009057": {},
+"apple:594009061": {},
 "apple:594009062": {},
 "apple:594009067": {},
 "apple:594491690": {},
@@ -42283,12 +42476,43 @@
 "apple:611595320": {},
 "apple:611595323": {},
 "apple:611595324": {},
+"apple:612602165": {},
+"apple:612602166": {
+"tidal": "524463608"
+},
+"apple:612602167": {},
+"apple:612602168": {},
+"apple:612602349": {},
+"apple:612602350": {},
+"apple:612602351": {},
+"apple:612602352": {},
+"apple:612602353": {},
+"apple:612602354": {},
+"apple:612602355": {},
+"apple:616211519": {},
+"apple:616211520": {},
+"apple:616211521": {
+"amazon": "B0DVBFS683",
+"tidal": "126733202"
+},
+"apple:616211522": {},
+"apple:616211523": {
+"amazon": "B01MZ3XMCG"
+},
+"apple:616211524": {},
+"apple:616211525": {
+"tidal": "126733208"
+},
+"apple:616211526": {},
+"apple:616211527": {},
+"apple:616211528": {},
 "apple:616271784": {},
 "apple:616271817": {},
 "apple:616271896": {},
 "apple:616271907": {},
 "apple:616315852": {},
 "apple:616315870": {},
+"apple:616315873": {},
 "apple:616315885": {
 "amazon": "B011NRORUW",
 "spotify": "1u7V8pw6qzMx18o8Il7zPR",
@@ -43302,6 +43526,61 @@
 "tidal": "524398071",
 "youtube": "O2vskd_ZBYA",
 "ytmusic": "O2vskd_ZBYA"
+},
+"apple:6769202421": {
+"amazon": "B0H1P9KCH3",
+"spotify": "41yLXeyoURWBa6Gv6tQpGO",
+"tidal": "524463605"
+},
+"apple:6769202424": {
+"amazon": "B0H1P8GM9N",
+"spotify": "1raNoWhmLUbH2Pv8YU8Z6k",
+"tidal": "524463606"
+},
+"apple:6769202430": {
+"amazon": "B0H1P8GM9M",
+"spotify": "6v2i1Mrbig9b0v2j2j9f3r",
+"tidal": "524463608"
+},
+"apple:6769202511": {
+"amazon": "B0H1P4YV32",
+"spotify": "6rqngiYRFQ1aV6DLRm93xU",
+"tidal": "524463609"
+},
+"apple:6769202514": {
+"amazon": "B0H1PH9DNC",
+"spotify": "3wmyCNmyeRC5vNKHx6MEEi",
+"tidal": "524463610"
+},
+"apple:6769202516": {
+"amazon": "B0H1NQBY38",
+"spotify": "3BRn7w4Qq1LRfCYtjN1oKs",
+"tidal": "524463611"
+},
+"apple:6769202519": {
+"spotify": "4QQ6IfAC49iovsUXFPkn2E",
+"tidal": "524463612",
+"youtube": "plOcN7cdI7c",
+"ytmusic": "plOcN7cdI7c"
+},
+"apple:6769202521": {
+"amazon": "B0H1P4FY5V",
+"spotify": "0swabLBYANWuidTgtgCxsI",
+"tidal": "524463614"
+},
+"apple:6769202525": {
+"amazon": "B0H1P4VG51",
+"spotify": "2AcGSr6tnB67AUXyX9MpJD",
+"tidal": "524463615"
+},
+"apple:6769202528": {
+"amazon": "B0H1PBNM8V",
+"spotify": "3dYkdMjpogyq9hO1gVOvkG"
+},
+"apple:6769202530": {
+"amazon": "B0H1PH7767",
+"spotify": "3RTtBwhhbis14j7S0RVs9q",
+"tidal": "524463618"
 },
 "apple:6770382907": {
 "amazon": "B0H1X95H2V",
@@ -44877,6 +45156,11 @@
 "youtube": "cijIUp_cPxE",
 "ytmusic": "cijIUp_cPxE"
 },
+"apple:6825055208": {
+"amazon": "B0HNRTHHZ2",
+"spotify": "4zy7XT8thphkmlWSlXz5zr",
+"tidal": "571703128"
+},
 "apple:682550340": {
 "amazon": "B00EE3X7CC",
 "spotify": "3p47DVlKMTZ0IhKnVws6cy",
@@ -45221,6 +45505,39 @@
 "amazon": "B0HW83HZJZ",
 "spotify": "6lv7jww6VNU5ZSV1HuzFoV",
 "tidal": "587953967"
+},
+"apple:6851005900": {
+"amazon": "B0HXDJKPK9",
+"spotify": "11hM1kHYgpZTjMSAB3g0Yp"
+},
+"apple:6851005902": {
+"amazon": "B0HXDKLW3C",
+"spotify": "39KNMbY7iZjspn68eYO3Rw",
+"tidal": "590082834"
+},
+"apple:6851005905": {
+"amazon": "B0HXD9QMSX",
+"spotify": "0cTNgFbFAQRLiINVi3PDiP",
+"tidal": "590082836"
+},
+"apple:6851005907": {
+"amazon": "B0HXDP6636",
+"spotify": "1ww2r5hWfrPPAHsF7eL0ec"
+},
+"apple:6851005969": {
+"amazon": "B0HXDLLWTC",
+"spotify": "3xJyHX88RlTfJss2lemM0N",
+"tidal": "590082838"
+},
+"apple:6851005971": {
+"amazon": "B0HXDHHKLS",
+"spotify": "4Xioi6W9ZtUSDCL5cuSjzy",
+"tidal": "452623039"
+},
+"apple:6851005972": {
+"amazon": "B0HXDBBVYS",
+"spotify": "3FhsFO7rmkMpSL8cW7seBg",
+"tidal": "590082840"
 },
 "apple:686960740": {
 "amazon": "B00EHM6V4Q",
@@ -45900,6 +46217,11 @@
 "apple:706186770": {},
 "apple:706186771": {},
 "apple:706186772": {},
+"apple:709841158": {
+"amazon": "B00FXSB87S",
+"spotify": "7tJ2m9SpPRnbWQH0SLww4w",
+"tidal": "24171533"
+},
 "apple:710278204": {
 "amazon": "B00IRF2FC6",
 "spotify": "6isqcSC4pnWQyoaOWh4Nux",
@@ -56640,6 +56962,56 @@
 "youtube": "LE0V_G4OxgE",
 "ytmusic": "LE0V_G4OxgE"
 },
+"deezer:107287280": {
+"amazon": "B00NCNNMSY",
+"spotify": "09n4dejXkhk75em7GaUXej",
+"tidal": "51029431"
+},
+"deezer:107287282": {
+"amazon": "B00NCNNOKU",
+"spotify": "6hsj8gWQN59rLe98Zz33CW",
+"tidal": "51029432"
+},
+"deezer:107287284": {
+"amazon": "B00NCNNPCW",
+"spotify": "1GP88fZlI4O1eyf7xLa0X9",
+"tidal": "51029433"
+},
+"deezer:107287286": {
+"amazon": "B00NCNNQ2Q",
+"spotify": "5JLczOuVpnzJLEVwMx3xmv",
+"tidal": "51029434"
+},
+"deezer:107287288": {
+"amazon": "B00NCNNR2K",
+"spotify": "6gfFi6Y7OH6yIliRdqGZe5",
+"tidal": "51029435"
+},
+"deezer:107287290": {
+"amazon": "B00NCNNS1K",
+"spotify": "6BoYiJJtRYyZ2YCuSTA9ZZ",
+"tidal": "51029436"
+},
+"deezer:107287292": {
+"amazon": "B00NCNNT0U",
+"spotify": "1bezjSPKRwbaXKcBOpWSLo",
+"tidal": "51029437"
+},
+"deezer:107287294": {
+"amazon": "B00NCNNTZA",
+"spotify": "5pzeiS1JEuOvjn2STcVdmo",
+"tidal": "51029438"
+},
+"deezer:107287296": {
+"amazon": "B00NCNNV4Y",
+"spotify": "7nhHjThGCm9nLWqHw2YEeH",
+"tidal": "51029439"
+},
+"deezer:107287298": {
+"amazon": "B00NCNNW1Q",
+"spotify": "54MApeokKtj6tuUdQgShAg",
+"tidal": "51029440"
+},
 "deezer:1073076032": {
 "amazon": "B08HJ2Z174",
 "spotify": "3qb9ZvGtgDn7mW1wCWnOiu",
@@ -58313,6 +58685,39 @@
 "tidal": "156571127",
 "youtube": "xSowru67klM",
 "ytmusic": "xSowru67klM"
+},
+"deezer:109116240": {
+"amazon": "B016DJCOH8",
+"spotify": "4ydWLKe1FuAGHdu1FfcVU3",
+"tidal": "52276152"
+},
+"deezer:109116242": {
+"amazon": "B016DJCPKE",
+"tidal": "52276153"
+},
+"deezer:109116244": {
+"amazon": "B016DJCQOO",
+"spotify": "1whuzaYovMMyiLGiJfIAtw",
+"tidal": "52276154"
+},
+"deezer:109116246": {
+"amazon": "B016DJCRN4",
+"spotify": "63Jb0Jsx7S866BwN8utbKS",
+"tidal": "52276155"
+},
+"deezer:109116248": {
+"amazon": "B016DJCSKG",
+"spotify": "65fuPtgszKf1E5CDIxuYD4",
+"tidal": "52276156"
+},
+"deezer:109116250": {
+"amazon": "B016DJCTPK",
+"spotify": "28c6Ddwg1T5ZGN1uHGQRH9",
+"tidal": "52276157"
+},
+"deezer:109116252": {
+"amazon": "B016DJCUTA",
+"tidal": "52276158"
 },
 "deezer:109116538": {
 "amazon": "B011NRORUW",
@@ -62807,6 +63212,20 @@
 "spotify": "013xitR8kpDQL0q9nEgDX5",
 "tidal": "54518091"
 },
+"deezer:1141573742": {
+"amazon": "B08NHC3B3Q",
+"tidal": "366140355"
+},
+"deezer:1141573752": {
+"amazon": "B08NH9495H",
+"spotify": "1MENsE4cXrDy4aolB97aju",
+"tidal": "366140356"
+},
+"deezer:1141573762": {
+"amazon": "B08NHBJXYG",
+"spotify": "5RJinkC3NyDSeiKvQv9Fut",
+"tidal": "366140357"
+},
 "deezer:114445458": {
 "amazon": "B018WT92RW",
 "spotify": "792qUcsOroGlJkfWjZxihw",
@@ -64550,6 +64969,11 @@
 "youtube": "Ah3yI24ZNyk",
 "ytmusic": "Ah3yI24ZNyk"
 },
+"deezer:1155914712": {
+"amazon": "B08P8BT52Z",
+"spotify": "2KBlOpDtKgt086eqG866Dx",
+"tidal": "163659153"
+},
 "deezer:115651222": {
 "amazon": "B00UNY6HSM",
 "spotify": "6OOZTnqNj0e3CYHdOtg8rC",
@@ -64877,6 +65301,106 @@
 "amazon": "B00UMIE2IG",
 "spotify": "5BvcGYAB3wUY9y0oa9nvVW",
 "tidal": "43706648"
+},
+"deezer:1162574032": {
+"amazon": "B08PKW1B1X",
+"spotify": "6LNK0I8iQsDBfdd2LXUbeG",
+"tidal": "164439710"
+},
+"deezer:1162574042": {
+"amazon": "B08PL3VM71",
+"spotify": "7Ct8ctnpbiWccazkKxPxvX",
+"tidal": "164439711"
+},
+"deezer:1162574052": {
+"amazon": "B08PKYJ81L",
+"spotify": "2dFeYrhpdCtjhzX3pZtswe",
+"tidal": "164439712"
+},
+"deezer:1162574062": {
+"amazon": "B0DTBMXCPM",
+"spotify": "74CPvEkbuhyxHN3MUS8Zk1",
+"tidal": "164439713"
+},
+"deezer:1162574072": {
+"amazon": "B0DKGBX3LT",
+"spotify": "3a9M4Ts1sRT9GnxaujO7uB",
+"tidal": "164439714"
+},
+"deezer:1162574082": {
+"amazon": "B0DCZ6SGTF",
+"spotify": "3U0GTDDPrrAUCmgIVJQd1Y",
+"tidal": "164439715"
+},
+"deezer:1162574092": {
+"amazon": "B08PL2BW4L",
+"spotify": "4QXxULuiRpJOvzun7h46P9",
+"tidal": "164439716"
+},
+"deezer:1162574102": {
+"amazon": "B08PL3693M",
+"spotify": "1Bb39ejqlNkj4a9L8PfQNz",
+"tidal": "164439717"
+},
+"deezer:1162574112": {
+"amazon": "B08PKZR4T1",
+"spotify": "3pAB8NTLO19VpK1G5A8el9",
+"tidal": "164439718"
+},
+"deezer:1162574122": {
+"amazon": "B0DTBZDR9R",
+"spotify": "1jAZxfXVijXxSqpBSy85x1",
+"tidal": "164439719"
+},
+"deezer:1162574132": {
+"amazon": "B08PKW5946",
+"spotify": "1fDqwo4QDLonJbisoyMXEn",
+"tidal": "164439720"
+},
+"deezer:1162574142": {
+"amazon": "B08PKYH5J3",
+"spotify": "1OZLDkL9N13jTxrtCQ6VBR",
+"tidal": "164439721"
+},
+"deezer:1162574152": {
+"amazon": "B0DTBRS137",
+"spotify": "23HnLnTbn6Kpt7fFcwbv1z",
+"tidal": "164439722"
+},
+"deezer:1162574162": {
+"amazon": "B08PL3S8V8",
+"spotify": "1xiOTpSdtRkjEHOEzSGItB",
+"tidal": "164439723"
+},
+"deezer:1162574172": {
+"amazon": "B08PKXZ17K",
+"spotify": "315W11qlqu36pv5SIZ2QFw",
+"tidal": "164439724"
+},
+"deezer:1162574182": {
+"amazon": "B08PKYB9RB",
+"spotify": "40Lh4gJk6a1z9tndYTanXJ",
+"tidal": "164439725"
+},
+"deezer:1162574192": {
+"amazon": "B08PKW94RW",
+"spotify": "0bwe8lygs2CfHStXkWBx2D",
+"tidal": "164439726"
+},
+"deezer:1162574202": {
+"amazon": "B08PKXS43Q",
+"spotify": "2SrBYONxOZmavmliuro3KB",
+"tidal": "164439727"
+},
+"deezer:1162574212": {
+"amazon": "B0DTBSKTPZ",
+"spotify": "15ZNyymAK5ZZRjLwbEhwoJ",
+"tidal": "164439728"
+},
+"deezer:1162574222": {
+"amazon": "B08PKYHH5L",
+"spotify": "0HjULCWzu7KelLgRhNhmnj",
+"tidal": "164439729"
 },
 "deezer:116403332": {
 "amazon": "B00V3C9SF2",
@@ -65395,12 +65919,107 @@
 "spotify": "5K0orhQaYx5MpVYyyPM6Mu",
 "tidal": "164628870"
 },
+"deezer:1164849942": {
+"amazon": "B08PNYSJL3",
+"spotify": "07aIurFoLIIAkaM5vdCRZl",
+"tidal": "164631013"
+},
+"deezer:1164849952": {
+"amazon": "B08PP12ST7",
+"spotify": "7kcZuit8m8YVE0q1OU5MOK",
+"tidal": "164631015"
+},
+"deezer:1164849962": {
+"amazon": "B08PP73KRG",
+"spotify": "5M7Cb3KuL3Loh6wPH6zzAT",
+"tidal": "164631017"
+},
+"deezer:1164849972": {
+"amazon": "B08PNZ7TY8",
+"spotify": "4XQJdW02nTP3hNcskPjfcY",
+"tidal": "164631019"
+},
+"deezer:1164849982": {
+"amazon": "B0DTBJ53D8",
+"spotify": "27n8yJL6inneOpRci6x6LO",
+"tidal": "164631021"
+},
+"deezer:1164849992": {
+"amazon": "B08PP3F64Q",
+"spotify": "0uoZEBLRTUcnwplssAS593",
+"tidal": "164631023"
+},
+"deezer:1164850002": {
+"amazon": "B08PNNGCLC",
+"spotify": "6aVJFxTcGB5BGIlNLMqlPc",
+"tidal": "164631025"
+},
+"deezer:1164850012": {
+"amazon": "B0DTC1GPTR",
+"spotify": "6pefjSTu2f9W9KrStmMwLl",
+"tidal": "164631026"
+},
+"deezer:1164850022": {
+"amazon": "B08PP7DQWM",
+"spotify": "4hDpINxbfSpJoDwqKM7nuk",
+"tidal": "164631028"
+},
+"deezer:1164850032": {
+"amazon": "B08PNWMRBJ",
+"spotify": "2UhF438XQj2vIMiBu6vtb2",
+"tidal": "164631030"
+},
+"deezer:1164850042": {
+"amazon": "B0CN8X5MQN",
+"spotify": "2PjPHLQIZWXE4nBenxWuyB",
+"tidal": "164631032"
+},
+"deezer:1164850052": {
+"amazon": "B08PNHHZTM",
+"spotify": "37mgbsnvumNJI84toii0Qc",
+"tidal": "164631034"
+},
+"deezer:1164850062": {
+"amazon": "B0DTBV6JHX",
+"spotify": "3fsxZ83eox6au4ZwZwzEs1",
+"tidal": "164631036"
+},
 "deezer:1164850072": {
 "amazon": "B08PPJB49H",
 "spotify": "2nzUC1AQezhQaKhxep2ZCq",
 "tidal": "164631038",
 "youtube": "ZctRoDW9JBY",
 "ytmusic": "ZctRoDW9JBY"
+},
+"deezer:1164850082": {
+"amazon": "B08PP3BXSJ",
+"spotify": "698Zy1RguMcg2v6H6Fgz6d",
+"tidal": "164631040"
+},
+"deezer:1164850092": {
+"amazon": "B08PNW5YKL",
+"spotify": "1lFvuL37VUXCnbZcZ0G5o3",
+"tidal": "164631042"
+},
+"deezer:1164850102": {
+"amazon": "B0DTBTX57D",
+"spotify": "6AOmeuvx4VBilNxR0ZOF7j",
+"tidal": "164631044"
+},
+"deezer:1164850112": {
+"amazon": "B08PNMVQML",
+"spotify": "2LhN5EpxwO0JGLmbwf06Zl",
+"tidal": "164631046"
+},
+"deezer:1164850122": {
+"amazon": "B08PP8HZ5T",
+"spotify": "68HmZwHy5AiYY7cKvImbpG",
+"tidal": "164631048"
+},
+"deezer:1164850132": {
+"amazon": "B08PPGLDY3",
+"spotify": "7c5gnfBbGHpR9e3JciaGdn",
+"tidal": "164631050"
 },
 "deezer:1164912432": {
 "amazon": "B08PNKRCX8",
@@ -69391,6 +70010,26 @@
 "youtube": "iB1ihfEoM_A",
 "ytmusic": "iB1ihfEoM_A"
 },
+"deezer:1226306902": {
+"amazon": "B08VDY16HZ",
+"spotify": "7uMYIvyf2OqhIjIp8t8Ke6",
+"tidal": "171635029"
+},
+"deezer:1226306912": {
+"amazon": "B08VF1N161",
+"spotify": "2Bd4l4aerg7mQ4ChIMeqW5",
+"tidal": "171635122"
+},
+"deezer:1226306922": {
+"amazon": "B08VF4R4ZM",
+"spotify": "1QTpt4IQ6s9KnZHAmYTvhf",
+"tidal": "171635123"
+},
+"deezer:1226306932": {
+"amazon": "B08VF1CBCP",
+"spotify": "1OE4B8FrROIWwjQedbQGEy",
+"tidal": "171635124"
+},
 "deezer:1226518862": {
 "amazon": "B08VDZJBSS",
 "tidal": "251578414",
@@ -70586,6 +71225,68 @@
 "youtube": "7Q4mcVkvXEw",
 "ytmusic": "7Q4mcVkvXEw"
 },
+"deezer:1255279602": {
+"amazon": "B08XHTMDH8",
+"spotify": "5iZpta2XzKoDzq0KJpmssb",
+"tidal": "331555759"
+},
+"deezer:1255279612": {
+"amazon": "B08XJ49PVC",
+"spotify": "1mk0M10QkTit6PmdOxBxFE",
+"tidal": "331555760"
+},
+"deezer:1255279622": {
+"amazon": "B08XH1QH2J",
+"spotify": "3NstBpe9RO52UE1BjQ4WGJ",
+"tidal": "331555761"
+},
+"deezer:1255279632": {
+"amazon": "B08XGDTNTW",
+"spotify": "6qbpPOfT5vQ9157YL42Hvv",
+"tidal": "331555762"
+},
+"deezer:1255279642": {
+"amazon": "B08XJ1THSD",
+"spotify": "2fp40vFz7L1cO0zekZwGqj",
+"tidal": "331555763"
+},
+"deezer:1255279652": {
+"amazon": "B08XGDSGGS",
+"spotify": "6lOhcBWgdIru7K5AQWXaRW",
+"tidal": "331555764",
+"youtube": "sGY6oisxvJI",
+"ytmusic": "sGY6oisxvJI"
+},
+"deezer:1255279662": {
+"amazon": "B08XHTV7LG",
+"spotify": "3U6rJ2RKx7csYvk83CxT8B",
+"tidal": "331555765"
+},
+"deezer:1255279672": {
+"amazon": "B08XHQ91KS",
+"spotify": "0KfsN8uY1tZLru4oSZVw4n",
+"tidal": "331555766"
+},
+"deezer:1255279692": {
+"amazon": "B08XHP5X12",
+"spotify": "3kQHao94SCFDRdgVz10JPS",
+"tidal": "331555768"
+},
+"deezer:1255279702": {
+"amazon": "B08XJ1VP91",
+"spotify": "7txoEvo0plNvio7fJvGxNt",
+"tidal": "331555769"
+},
+"deezer:1255279712": {
+"amazon": "B08XHZCK93",
+"spotify": "71LWdTJ2evZONL6AOrtTK4",
+"tidal": "331555770"
+},
+"deezer:1255279722": {
+"amazon": "B08XHQ7KJ3",
+"spotify": "2YbOHbknFdKIuYv9Fl9OzK",
+"tidal": "331555771"
+},
 "deezer:1255747992": {
 "amazon": "B08WZBNLWZ",
 "spotify": "4gCXT0xPA8wYY3X14Gd0h6",
@@ -70898,6 +71599,11 @@
 "youtube": "gCHNHcW-SwM",
 "ytmusic": "gCHNHcW-SwM"
 },
+"deezer:1267793142": {
+"amazon": "B08Y83HL5Q",
+"spotify": "465THXDIuMULm5GAL3v4Ls",
+"tidal": "176242885"
+},
 "deezer:1268179952": {
 "amazon": "B08Z8FZWXM",
 "spotify": "3FilFhQFHalGjxA1GsoOqD",
@@ -70911,12 +71617,22 @@
 "youtube": "6gYEjwKvlxg",
 "ytmusic": "6gYEjwKvlxg"
 },
+"deezer:1268307232": {
+"amazon": "B08R6CDDSV",
+"spotify": "0Q2jgG0cYadvw3KlHm7tiQ",
+"tidal": "167184974"
+},
 "deezer:1268307242": {
 "amazon": "B08Y984Z33",
 "spotify": "0ZL3W8vyyEzQyjPFOsVDQz",
 "tidal": "167184975",
 "youtube": "tuUuCXO8RhI",
 "ytmusic": "tuUuCXO8RhI"
+},
+"deezer:1268307322": {
+"amazon": "B08Y9974Y6",
+"spotify": "4wxyVRBq4pf27zM2YHOGRP",
+"tidal": "167184983"
 },
 "deezer:1268479042": {
 "amazon": "B08ZCVQXVH",
@@ -75466,6 +76182,48 @@
 "spotify": "7nJ4BvLtzhu8iF2CR6a1Kh",
 "tidal": "179629320"
 },
+"deezer:1322135692": {
+"amazon": "B08HGVX5BM",
+"spotify": "5zTwaW9CAzzXO01o7GnWQw",
+"tidal": "179631052"
+},
+"deezer:1322135702": {
+"amazon": "B08HGP8PJ2",
+"spotify": "28khg5THxCvF6UVfTiyc68",
+"tidal": "179631053"
+},
+"deezer:1322135732": {
+"amazon": "B08HGHVXBC",
+"spotify": "5neNeW092sqzJAFhjiJuGy",
+"tidal": "179631057"
+},
+"deezer:1322135742": {
+"amazon": "B08HH1VJ6Y",
+"spotify": "1YhIyayB4bJVhf7qKFjZ1T",
+"tidal": "179631058"
+},
+"deezer:1322135752": {
+"amazon": "B08HGL5WND",
+"spotify": "4DAATxObw4xkvQMH66vNkA",
+"tidal": "179631059"
+},
+"deezer:1322135762": {
+"amazon": "B08HGZ4GPB",
+"spotify": "6CKjDmEM5q68zYxwOr1Ehc",
+"tidal": "179631060"
+},
+"deezer:1322135772": {
+"amazon": "B08HGZZZ5P",
+"spotify": "5YWBtK8YoPynFCwN1Hxy8Z",
+"tidal": "179631061"
+},
+"deezer:1322135782": {
+"amazon": "B08HH2LHWF",
+"spotify": "046DjFPw9p0pBkjMfdD6Yz",
+"tidal": "179631062",
+"youtube": "rXrY6Eoj8w0",
+"ytmusic": "rXrY6Eoj8w0"
+},
 "deezer:132235094": {
 "spotify": "2xexEb3t9tHoihjm1lU7lr",
 "tidal": "115548256",
@@ -76185,6 +76943,10 @@
 "amazon": "B092RDHYT5",
 "spotify": "4i86N7suaJfEaiRtH2AF63",
 "tidal": "180979316"
+},
+"deezer:1346574632": {
+"spotify": "1Ps2Dg8eB4mZyi3IRwq4Ln",
+"tidal": "181022533"
 },
 "deezer:134662118": {
 "amazon": "B01M3T4WRQ",
@@ -76929,6 +77691,10 @@
 "tidal": "181695405",
 "youtube": "QuUQ7o7KdjE",
 "ytmusic": "QuUQ7o7KdjE"
+},
+"deezer:1353454032": {
+"spotify": "0JxUTS32tQLVeqNH69qqrI",
+"tidal": "181714629"
 },
 "deezer:1353517412": {
 "amazon": "B00VQYKTBY",
@@ -78868,6 +79634,11 @@
 "ytmusic": "vpN5wRcrERM"
 },
 "deezer:13716043": null,
+"deezer:1373085832": {
+"amazon": "B094YYBD27",
+"spotify": "26rZLj5VUbMdM1wg2BJbM5",
+"tidal": "184202036"
+},
 "deezer:1373360632": {
 "amazon": "B094YHSMMD",
 "spotify": "3ZB2tdCjANx6jhuurKbFK6",
@@ -79788,6 +80559,79 @@
 "tidal": "68553752",
 "youtube": "4INZkXEDlGM",
 "ytmusic": "4INZkXEDlGM"
+},
+"deezer:138672987": {
+"amazon": "B01MT1DK50",
+"spotify": "43BOQu8tlTF3KrSR586Flr",
+"tidal": "68554038"
+},
+"deezer:138672989": {
+"amazon": "B01N5HPVIP",
+"spotify": "0XDxxZgZT4lluz32JGsIV3",
+"tidal": "68554039"
+},
+"deezer:138672991": {
+"amazon": "B01N6J5MOB",
+"spotify": "3eAj5PvPcNJQQWtvHf7rD5",
+"tidal": "68554040"
+},
+"deezer:138672993": {
+"amazon": "B01N0T5W83",
+"spotify": "0AszDvAFfi1B2K6l4R0suk",
+"tidal": "68554041",
+"youtube": "hrgU69KSuWU",
+"ytmusic": "hrgU69KSuWU"
+},
+"deezer:138672995": {
+"amazon": "B01N0T5T3I",
+"spotify": "2vLSUhFEfk0dTYCuTz7SAM",
+"tidal": "68554042"
+},
+"deezer:138672997": {
+"amazon": "B01NCOA3GZ",
+"spotify": "7etHO3Iwmh5fP7vbg2x4RG",
+"tidal": "68554043"
+},
+"deezer:138672999": {
+"amazon": "B01NCOD8JH",
+"spotify": "06vHfHIlIEOCWzLpjhQTO1",
+"tidal": "68554044"
+},
+"deezer:138673001": {
+"amazon": "B01N0T5VTU",
+"spotify": "6KXzhitsgXHa7qCKuLn3CA",
+"tidal": "68554045",
+"youtube": "Cvlr3RjUPME",
+"ytmusic": "Cvlr3RjUPME"
+},
+"deezer:138673003": {
+"amazon": "B01MU2YI05",
+"spotify": "3G9spn3d6HHiox7wSv6kha",
+"tidal": "68554046"
+},
+"deezer:138673005": {
+"amazon": "B01MQYC3T1",
+"spotify": "5Dl6Iud7KcH7PgtzsuLq0Y",
+"tidal": "68554047",
+"youtube": "oom8wG_bQUQ",
+"ytmusic": "oom8wG_bQUQ"
+},
+"deezer:138673007": {
+"amazon": "B01NCO8KSS",
+"spotify": "3WbnGFeXwumYYmcFSPNdOM",
+"tidal": "68554048",
+"youtube": "3whhqwG5ufM",
+"ytmusic": "3whhqwG5ufM"
+},
+"deezer:138673009": {
+"amazon": "B01MZ23AND",
+"spotify": "1d41W9dnfJnSWDDDyT0lf5",
+"tidal": "68554049"
+},
+"deezer:138673011": {
+"amazon": "B01NBMXNFV",
+"spotify": "0uVdpn3NTdj1cWwWqSLt2Y",
+"tidal": "68554050"
 },
 "deezer:138673075": {
 "amazon": "B01NCODU9E",
@@ -82975,6 +83819,46 @@
 "youtube": "kQdHVjbOZuM",
 "ytmusic": "kQdHVjbOZuM"
 },
+"deezer:140503669": {
+"amazon": "B01NBWMDND",
+"spotify": "28Bj7lm2E8GcmdGBFuIlPx",
+"tidal": "69615671"
+},
+"deezer:140503671": {
+"amazon": "B01N4QAFRN",
+"spotify": "2J8C2m4nssxHpyUZsZd1f5",
+"tidal": "69615672"
+},
+"deezer:140503673": {
+"amazon": "B01MUCXH6J",
+"spotify": "3uunRcyyU1pdRkOOsLosFH",
+"tidal": "69615673"
+},
+"deezer:140503675": null,
+"deezer:140503677": {
+"amazon": "B01NBWXHKH",
+"spotify": "0SPIXCNA4wimNX1nxgwhtU",
+"tidal": "69615675",
+"youtube": "96bz648tqWk",
+"ytmusic": "96bz648tqWk"
+},
+"deezer:140503679": {
+"amazon": "B01N1374KT",
+"tidal": "69615676"
+},
+"deezer:140503681": {
+"amazon": "B01NBWI1IH",
+"tidal": "69615677"
+},
+"deezer:140503683": {
+"amazon": "B01N5QYEPN",
+"tidal": "69615678"
+},
+"deezer:140503685": {
+"amazon": "B01N5RKPXD",
+"spotify": "4oBAQzKe4ziwHbii0kERKu",
+"tidal": "69615679"
+},
 "deezer:140503755": {
 "amazon": "B01N7UH71T",
 "spotify": "1IiPiua5US773oRFUMFAUw",
@@ -84707,11 +85591,97 @@
 "youtube": "cO2s1GwicRE",
 "ytmusic": "cO2s1GwicRE"
 },
+"deezer:1416566252": {
+"amazon": "B097Q6FF9X",
+"spotify": "3hMBt3dSzT4nphfIsmCblF",
+"tidal": "188626408"
+},
+"deezer:1416566262": {
+"amazon": "B097Q3TPHG",
+"spotify": "5iVAeL34CRnSjVGFWRN5Wn",
+"tidal": "188626409"
+},
+"deezer:1416566272": {
+"amazon": "B097Q556PM",
+"spotify": "20N5lHUIZBW1M9YqhbxJie",
+"tidal": "188626410"
+},
+"deezer:1416566282": {
+"amazon": "B097Q38HY5",
+"spotify": "1ihLEB6EsFqzfx12slXL5f",
+"tidal": "188626411"
+},
+"deezer:1416566292": null,
+"deezer:1416566302": {
+"amazon": "B097Q4QRSW",
+"spotify": "1XT4879gYuXWQyUMCM2l3g",
+"tidal": "188626413"
+},
+"deezer:1416566312": {
+"amazon": "B097Q3F5QG",
+"spotify": "5HYqQA2s0Ba2WGNhaEXyuA",
+"tidal": "188626414"
+},
+"deezer:1416566322": {
+"amazon": "B097Q3HWJD",
+"spotify": "2OlUhfZcVnk4NxJuwuYZ7i",
+"tidal": "188626415"
+},
+"deezer:1416566332": {
+"amazon": "B097Q4PKNJ",
+"spotify": "7aBOMaitUIqa9ielaAduNn",
+"tidal": "188626416"
+},
+"deezer:1416566342": {
+"amazon": "B097Q2G1LB",
+"spotify": "0kWqljUVcmyu32Kw8Lwbah",
+"tidal": "188626417"
+},
+"deezer:1416566352": {
+"amazon": "B097Q3DWQQ",
+"spotify": "0EkghxcjHYrLibQpJCv6cD",
+"tidal": "188626418"
+},
+"deezer:1416566362": {
+"amazon": "B097Q3PYC7",
+"spotify": "6mo6Ua7KMlPu5tkrTDXzyP",
+"tidal": "188626419"
+},
+"deezer:1416566372": {
+"amazon": "B097Q5PMHQ",
+"spotify": "0qMwOONfgluwLDrb4l9cCw",
+"tidal": "188626420"
+},
+"deezer:1416566382": {
+"amazon": "B097Q463M3",
+"spotify": "4UfzbKo05zETMD12WTohka",
+"tidal": "188626421"
+},
+"deezer:1416566392": {
+"amazon": "B097Q373HP",
+"spotify": "2zW2v63a4XC1ekkH2q8ALP",
+"tidal": "188626422"
+},
+"deezer:1416566402": {
+"amazon": "B097Q689XD",
+"spotify": "2eKprIG9GiStREhisgJ7L4",
+"tidal": "188626423"
+},
 "deezer:1416566412": {
 "spotify": "5rtjsw2MGnYVYDwpTVTo1B",
 "tidal": "188626424",
 "youtube": "jkKdKr4-y8I",
 "ytmusic": "jkKdKr4-y8I"
+},
+"deezer:1416566422": {
+"amazon": "B097Q4GVKX",
+"spotify": "46m5gTKxD0Yxd2mO0uZ3CY",
+"tidal": "188626425"
+},
+"deezer:1416566432": {
+"amazon": "B097Q2H3TL",
+"spotify": "1bgL5dfQUHbp9eucJh46TL",
+"tidal": "188626426"
 },
 "deezer:1416790762": {
 "amazon": "B097Z6BMN6",
@@ -88353,11 +89323,65 @@
 "youtube": "aASrt8l9nvM",
 "ytmusic": "aASrt8l9nvM"
 },
+"deezer:1462335802": {
+"youtube": "8kthv-2FA9c",
+"ytmusic": "8kthv-2FA9c"
+},
+"deezer:1462335812": {
+"spotify": "7Jvs3y9KUq8LslST3jEtIg"
+},
+"deezer:1462335822": {
+"spotify": "7bHQ3t4vbzivdMugDYUD7r"
+},
+"deezer:1462335832": {
+"youtube": "-QcXWx5UpIY",
+"ytmusic": "-QcXWx5UpIY"
+},
+"deezer:1462335842": {
+"spotify": "4XpNkcsbcFI49qkcNfy4G2",
+"youtube": "uXuaRbVnjeI",
+"ytmusic": "uXuaRbVnjeI"
+},
+"deezer:1462335852": {
+"spotify": "0TdevWsIqtg2dRFaUNGc3a",
+"youtube": "KCqQZjkrowE",
+"ytmusic": "KCqQZjkrowE"
+},
 "deezer:1462335862": {
 "amazon": "B09CD7DS1L",
 "spotify": "7s3cc5h2fauU3nDc2Znqbd",
 "youtube": "Rqg6JXpU8pc",
 "ytmusic": "Rqg6JXpU8pc"
+},
+"deezer:1462335872": {
+"spotify": "4bCGiLVXzyGaUJW6KfQ9b5"
+},
+"deezer:1462335882": {
+"spotify": "0TxTABqHuo764RfgtlzqpD",
+"youtube": "KbZB5G4JFA4",
+"ytmusic": "KbZB5G4JFA4"
+},
+"deezer:1462335892": {
+"spotify": "6ZmKZq2l1Oq5zBBLZwufTV"
+},
+"deezer:1462335902": {
+"spotify": "1EOJntjhBF39ANqVnNzd7b"
+},
+"deezer:1462335912": {
+"spotify": "2JiZrPlKSqTkE7g7Qcvb5y"
+},
+"deezer:1462335922": {
+"spotify": "4Oxq0EX5FSZiayY9ErXU1F",
+"youtube": "OOVz4tAKmBQ",
+"ytmusic": "OOVz4tAKmBQ"
+},
+"deezer:1462335932": {
+"amazon": "B09CD7T2JL",
+"spotify": "6PBgBwGrSwHOs5fAgu7E7I"
+},
+"deezer:1462335942": null,
+"deezer:1462335952": {
+"spotify": "6RtkMAwziZiGqRPITMGIjK"
 },
 "deezer:1462483362": {
 "amazon": "B09CLGCYSR",
@@ -94193,6 +95217,11 @@
 "youtube": "-xDaltLFbGE",
 "ytmusic": "-xDaltLFbGE"
 },
+"deezer:1571349032": {
+"amazon": "B09MSN3C52",
+"spotify": "1lZAI2kEIYxgLVRQmRuX1F",
+"tidal": "207201742"
+},
 "deezer:1572173342": {
 "amazon": "B09MTTHYBC",
 "spotify": "3eOhEvKEsR9MZh3WxZoNFY",
@@ -95743,6 +96772,11 @@
 "youtube": "k0bUlxf7H-M",
 "ytmusic": "k0bUlxf7H-M"
 },
+"deezer:1608018342": {
+"amazon": "B09PJT24NS",
+"spotify": "45kBNs9FI8gELQSL3HShTT",
+"tidal": "210854643"
+},
 "deezer:1608116562": {
 "amazon": "B09PJBP9P9",
 "spotify": "3T3xTVWrZ5hQOutvRPg3zi",
@@ -95959,6 +96993,13 @@
 "spotify": "5nWVmLGaADRM6sxdyehcH8",
 "tidal": "212148228"
 },
+"deezer:1618651942": {
+"amazon": "B09Q7KL4CC",
+"spotify": "7no5UkKymKrNwudIR4RleF",
+"tidal": "212092154",
+"youtube": "15JKkr55vIc",
+"ytmusic": "15JKkr55vIc"
+},
 "deezer:1619123672": {
 "amazon": "B09Q911TJX",
 "spotify": "6FHbr6XdCF2Jt7rgQ344O9",
@@ -96029,6 +97070,11 @@
 "tidal": "212390273",
 "youtube": "EKT1Gp96o0M",
 "ytmusic": "EKT1Gp96o0M"
+},
+"deezer:1623804912": {
+"amazon": "B09QJJKTG6",
+"spotify": "4CToXe31JAOR4nKTdonEiu",
+"tidal": "212728800"
 },
 "deezer:1623967892": {
 "amazon": "B09QPGR417",
@@ -96181,6 +97227,12 @@
 "tidal": "213619293",
 "youtube": "kedyFk1Xlbw",
 "ytmusic": "kedyFk1Xlbw"
+},
+"deezer:1631854812": {
+"spotify": "0Ktebhqjx8C0nCgv4Phf0L",
+"tidal": "213720806",
+"youtube": "S2HPklhm7V8",
+"ytmusic": "S2HPklhm7V8"
 },
 "deezer:1631929192": {
 "amazon": "B09R21KH8C",
@@ -97267,6 +98319,11 @@
 "deezer:1646035612": {
 "spotify": "5dRL3QfaFrfuFPekF0rsNX",
 "tidal": "215345340"
+},
+"deezer:1647157492": {
+"amazon": "B09RVL3GYN",
+"spotify": "51GTMNMpApLt6WBUZxXII0",
+"tidal": "215439369"
 },
 "deezer:1647496932": {
 "spotify": "2020S08IpoQpCkytS5AWmf",
@@ -99495,6 +100552,11 @@
 "spotify": "5bRzj7IXYRtpIpa8n1ZgbV",
 "tidal": "223449672"
 },
+"deezer:1706649447": {
+"amazon": "B09X25RNSQ",
+"spotify": "2fqkSfjpXFX7p27gmhz2yj",
+"tidal": "223476461"
+},
 "deezer:1707008477": {
 "spotify": "2y6aJwFJJaRokZ28cb9RLJ",
 "tidal": "223520099",
@@ -99709,6 +100771,11 @@
 "youtube": "F0HYjJOLutM",
 "ytmusic": "F0HYjJOLutM"
 },
+"deezer:1708919007": {
+"amazon": "B09X6VFX73",
+"spotify": "1JOnfAFeT45GlgJakWLTIb",
+"tidal": "223759149"
+},
 "deezer:1709339767": {
 "amazon": "B09X79GD4M",
 "spotify": "4SBDRzcCX4n80UEhPBZAnm",
@@ -99735,6 +100802,12 @@
 "amazon": "B09X7C7SRR",
 "spotify": "1H6fVCkYdmS8io2gUVl6bM",
 "tidal": "223784683"
+},
+"deezer:1710243427": {
+"spotify": "2407s7M63yjlxyih9HaUTA",
+"tidal": "223904933",
+"youtube": "8eNMQ4j55K8",
+"ytmusic": "8eNMQ4j55K8"
 },
 "deezer:1710637777": {
 "amazon": "B09XBGXZ5N",
@@ -101136,6 +102209,15 @@
 "tidal": "230641038",
 "youtube": "swAVOmsQhEs",
 "ytmusic": "swAVOmsQhEs"
+},
+"deezer:1765152607": {
+"amazon": "B0B25LKK1T",
+"spotify": "5czo1qy1lDp4BY1mYBrm7t",
+"tidal": "230665436"
+},
+"deezer:1765152617": {
+"amazon": "B0B25NL53M",
+"tidal": "230665332"
 },
 "deezer:1765212027": {
 "amazon": "B0B25QRKVW",
@@ -106949,10 +108031,74 @@
 "spotify": "0HCdGqsrkFNeemAFACAFmD",
 "tidal": "243579147"
 },
+"deezer:1871168647": {
+"amazon": "B0B9WR4SLV",
+"spotify": "0mQpBjDCddyFTOtNmA4bjG",
+"tidal": "243398234"
+},
+"deezer:1871168657": {
+"amazon": "B0B9WM55Y3",
+"spotify": "5qdkX75DmUukRZtLIW7XTq",
+"tidal": "243398235"
+},
+"deezer:1871168667": {
+"amazon": "B0B9WCYW1Q",
+"spotify": "0Mfh43ZTDXPisnYXlgYLnO",
+"tidal": "243398236"
+},
+"deezer:1871168677": {
+"amazon": "B0B9WMNTM7",
+"spotify": "4l3ZrI6GuoHvqFQq1pZtE1",
+"tidal": "243398237"
+},
+"deezer:1871168687": {
+"amazon": "B0B9WRH5QB",
+"spotify": "4EbNJUUJkbM2bI8wgxUzdC",
+"tidal": "243398238"
+},
+"deezer:1871168697": {
+"amazon": "B0B9W8FFQ1",
+"spotify": "4Q880liJXMZAOJiLFt8uGa",
+"tidal": "243398239"
+},
+"deezer:1871168707": {
+"amazon": "B0B9W5LBVL",
+"spotify": "625CUtGoNslIz3QidbuQgl",
+"tidal": "243398240"
+},
+"deezer:1871168717": {
+"amazon": "B0B9WMNTM6",
+"spotify": "1e4wLBlWo2FX3GWLD7zgCO",
+"tidal": "243398241"
+},
+"deezer:1871168727": {
+"amazon": "B0B9WG6HSW",
+"spotify": "5vrOl7rPmLGxN3iaurjRXs",
+"tidal": "243398242"
+},
 "deezer:1871168737": {
 "amazon": "B0B9WJV2X3",
 "spotify": "0no9CyaDMtApRBCtaybnb9",
 "tidal": "243398243"
+},
+"deezer:1871168747": {
+"amazon": "B0B9WTB3VK",
+"tidal": "243398244"
+},
+"deezer:1871168757": {
+"amazon": "B0B9WBC3RJ",
+"spotify": "2IsiLGbYhRpD0UZc3h6AaT",
+"tidal": "243398245"
+},
+"deezer:1871168767": {
+"amazon": "B0B9W97JQ9",
+"spotify": "1UAsA0Rgssy1ce3OC7OmgB",
+"tidal": "243398246"
+},
+"deezer:1871168777": {
+"amazon": "B0B9WB1ZNL",
+"spotify": "3A5lC1gRcskp3xTuVRcawX",
+"tidal": "243398247"
 },
 "deezer:1873219777": {
 "amazon": "B0BB5VBKZD",
@@ -107739,6 +108885,17 @@
 "tidal": "247818631",
 "youtube": "L043yBDNXh4",
 "ytmusic": "L043yBDNXh4"
+},
+"deezer:1907999117": {
+"amazon": "B0BDWFQ9HP",
+"tidal": "247890652",
+"youtube": "443V1xIl3So",
+"ytmusic": "443V1xIl3So"
+},
+"deezer:1908290897": {
+"amazon": "B0BDW1FYKK",
+"spotify": "4meey3BJvb1YULpzqdxWDH",
+"tidal": "247873805"
 },
 "deezer:1908497347": {
 "amazon": "B0BDXNXGNJ",
@@ -109162,6 +110319,11 @@
 "youtube": "Bn_judmn84Q",
 "ytmusic": "Bn_judmn84Q"
 },
+"deezer:1974260277": {
+"amazon": "B0BJSNJ9QN",
+"spotify": "7IG9BLdKfMLqxnZrIEEb0S",
+"tidal": "255139379"
+},
 "deezer:1975793187": {
 "amazon": "B0BJW41Y7Y",
 "spotify": "6JjIInnWJzshe68aTBiSYx",
@@ -109259,6 +110421,12 @@
 "tidal": "255413192",
 "youtube": "37ameKdDafA",
 "ytmusic": "37ameKdDafA"
+},
+"deezer:1979571057": {
+"spotify": "7mvyv040jx1DelgbFrULjB",
+"tidal": "255784824",
+"youtube": "xmJOt47DY4I",
+"ytmusic": "xmJOt47DY4I"
 },
 "deezer:1979820747": {
 "amazon": "B0BK6K46JV",
@@ -110670,6 +111838,11 @@
 "tidal": "261117495",
 "youtube": "HR1SGFkPCVI",
 "ytmusic": "HR1SGFkPCVI"
+},
+"deezer:2020566467": {
+"amazon": "B0BMQ1RNJ8",
+"spotify": "3yIFy6LLaMmx3FGSFsAX7S",
+"tidal": "261138652"
 },
 "deezer:2020726817": {
 "amazon": "B0BMSPR3KJ",
@@ -113590,6 +114763,10 @@
 "spotify": "543OuknVT26qVW3zaLK4M5",
 "tidal": "266687142"
 },
+"deezer:2070103457": {
+"spotify": "4zgHYPVyDKS3D9zBqAXFPa",
+"tidal": "266707275"
+},
 "deezer:2070505297": {
 "spotify": "3YKrAEPCqXAVZ1J9I3eEi1",
 "tidal": "266757287"
@@ -113600,6 +114777,11 @@
 "tidal": "266855072",
 "youtube": "FiEs07QZLQA",
 "ytmusic": "FiEs07QZLQA"
+},
+"deezer:2071812357": {
+"amazon": "B0BQ7PH3PW",
+"spotify": "2w8PxZe7uL2xNOyqcAzbEn",
+"tidal": "266923173"
 },
 "deezer:2072823137": {
 "amazon": "B0BQ5GYMD5",
@@ -113643,10 +114825,86 @@
 "spotify": "736QvY7nil7mhejuyF2Eww",
 "tidal": "267031723"
 },
+"deezer:2073962947": {
+"amazon": "B0BQCL9F72",
+"spotify": "0dy0CadqUrOsVlWb1VYqlj",
+"tidal": "267133323"
+},
+"deezer:2073962957": {
+"amazon": "B07MPCXFZT",
+"spotify": "3PctZM7MZPy9ecEP25XkIY",
+"tidal": "101785234"
+},
+"deezer:2073962967": {
+"amazon": "B0BQCLKPSQ",
+"tidal": "267133326"
+},
+"deezer:2073962977": {
+"amazon": "B07MRZFFRQ",
+"spotify": "1r4bE5GBajlCGLN0ovFGTD",
+"tidal": "101791709"
+},
+"deezer:2073962987": {
+"amazon": "B0DJV4KJND",
+"spotify": "16C8dfnMsr3TOwgBrEPrXs",
+"tidal": "267133329"
+},
+"deezer:2073962997": {
+"amazon": "B0BQCLLPM4",
+"spotify": "4cBMgfD9QYZC5edgT2QgYS",
+"tidal": "267133331"
+},
+"deezer:2073963007": {
+"amazon": "B0BQCNTJXF",
+"spotify": "42cyAPH33TYHLkkYcjaoyU",
+"tidal": "267133332"
+},
+"deezer:2073963017": {
+"amazon": "B099DSKBKH",
+"spotify": "0FCgmzfpJFLZAc3kPYbt6A",
+"tidal": "267133334"
+},
+"deezer:2073963027": {
+"amazon": "B0BQCLCS8P",
+"spotify": "7pGXlYEng13phQTfKD9D3x",
+"tidal": "267133336"
+},
+"deezer:2073963037": {
+"amazon": "B0BQCKXNQW",
+"spotify": "24kxCB6ql9y4ObaulDiq6Y",
+"tidal": "267133337"
+},
+"deezer:2073963057": {
+"amazon": "B0BQCMLXDG",
+"spotify": "45yzjgQ3Ax3r9bQDeicShf",
+"tidal": "267133179"
+},
+"deezer:2073963067": {
+"spotify": "6Vi9wZNCvIFMyHOXVg27ll",
+"tidal": "267140174"
+},
+"deezer:2073963077": {
+"spotify": "1KVXDP1eGr1pEtJp6KhDya",
+"tidal": "267140175"
+},
 "deezer:2073963087": {
 "amazon": "B0BQCMFYXP",
 "spotify": "2NrqHdusHuUajkFBO9cdTz",
 "tidal": "267133184"
+},
+"deezer:2073963097": {
+"amazon": "B0BQCMRBMD",
+"spotify": "0LPFI01M73HSlXunORhzTE",
+"tidal": "267133181"
+},
+"deezer:2073963107": {
+"spotify": "3AnTAIAN7nAxlAIieUvX7X",
+"tidal": "267133182"
+},
+"deezer:2073963117": {
+"amazon": "B0BQCMXFFR",
+"spotify": "7dk23v0zlSyU4I2b4cvPHC",
+"tidal": "267133186"
 },
 "deezer:2074159937": {
 "amazon": "B0BQ3LLNTK",
@@ -113782,6 +115040,10 @@
 "tidal": "268409371",
 "youtube": "9QqF7pQTcfA",
 "ytmusic": "9QqF7pQTcfA"
+},
+"deezer:2084446667": {
+"spotify": "4iAFL5ZJl9HW6arPveoujJ",
+"tidal": "268477634"
 },
 "deezer:2086196": {
 "amazon": "B000QORL34",
@@ -114060,6 +115322,11 @@
 "youtube": "1W90fqh438g",
 "ytmusic": "1W90fqh438g"
 },
+"deezer:2101422877": {
+"amazon": "B0BRYHJG4C",
+"spotify": "0gTEDgrCUravkF2CrIKpS7",
+"tidal": "270541471"
+},
 "deezer:2102382957": {
 "amazon": "B0BRYRNDMC",
 "spotify": "1FuS5JQ5k2tf6ZAAmOOdnm",
@@ -114076,6 +115343,50 @@
 "amazon": "B0BS1Y5GYM",
 "spotify": "76sOCJBFTf3YHOnFQfP5YO",
 "tidal": "270796298"
+},
+"deezer:2104705687": {
+"spotify": "7nPUcPrkIcujGZ779uMZQ2",
+"tidal": "270936301"
+},
+"deezer:2104705697": {
+"amazon": "B0BS49S8Z4",
+"spotify": "283p5j2rT27YlftZ1nAFTI",
+"tidal": "270936302"
+},
+"deezer:2104705707": {
+"spotify": "1X6p5D5O65OeqCPYaahNAR",
+"tidal": "270936303"
+},
+"deezer:2104705717": {
+"amazon": "B0BS4BFGMY",
+"spotify": "6Uf6TJ96ZRYoVatkWRnLdJ",
+"tidal": "270936304"
+},
+"deezer:2104705727": {
+"spotify": "7L0Ci9M3ZHYEgyEY8n0Ys2",
+"tidal": "270936305"
+},
+"deezer:2104705737": {
+"spotify": "0WwhVTS62C8Vjc2vWVEI4n",
+"tidal": "270936306"
+},
+"deezer:2104705747": {
+"amazon": "B0BS47VKPK",
+"spotify": "2NgsTinSKI0Mg6piS0ymoj",
+"tidal": "270936307"
+},
+"deezer:2104705757": {
+"amazon": "B0BS49D75P",
+"spotify": "4c2GVZ03kbrutVhieE7RDi",
+"tidal": "270936308"
+},
+"deezer:2104705767": {
+"spotify": "6PqHuJGip3F7kJoss6J7yO",
+"tidal": "270936309"
+},
+"deezer:2104705777": {
+"spotify": "5O1vnto0lCyT1nSurYEblW",
+"tidal": "270936310"
 },
 "deezer:2107050587": {
 "amazon": "B0BS95M81V",
@@ -115076,6 +116387,26 @@
 "spotify": "0v9YTsVc5Kjc7QPEaegPTp",
 "tidal": "539791796"
 },
+"deezer:2142571687": {
+"spotify": "4DqeQUBvT4fiZfEfANkzNl",
+"tidal": "275829705"
+},
+"deezer:2142571697": {
+"spotify": "4KRg2wmBYmXb0MYKazA1am",
+"tidal": "275829706"
+},
+"deezer:2142571707": {
+"spotify": "0FyBO2L6tqY8FZJDfcs44T",
+"tidal": "275829707"
+},
+"deezer:2142571717": {
+"spotify": "36EVTmxNUN6SfxAnKUIslD",
+"tidal": "275829708"
+},
+"deezer:2142571727": {
+"spotify": "09VXwIdePFDL6RHAn0anoG",
+"tidal": "275829709"
+},
 "deezer:2143441467": {
 "amazon": "B0BVBMC729",
 "spotify": "1cjLWi4d1UDZ74FRSeR8gf",
@@ -115757,6 +117088,10 @@
 "tidal": "277779695",
 "youtube": "k5baP7ea1Xs",
 "ytmusic": "k5baP7ea1Xs"
+},
+"deezer:2157609617": {
+"spotify": "1h0C8vzF4e8ysc8VvIuQ0O",
+"tidal": "277807247"
 },
 "deezer:2157773397": {
 "amazon": "B0BW9CYN1X",
@@ -117894,6 +119229,11 @@
 "youtube": "pgych1uwYL8",
 "ytmusic": "pgych1uwYL8"
 },
+"deezer:2200721867": {
+"amazon": "B0BZ2HVFD6",
+"spotify": "5QBBRMkiHhW8C8UaJAR23U",
+"tidal": "283700120"
+},
 "deezer:2200728867": {
 "amazon": "B01LE1KJM2",
 "spotify": "2g5RpNDbMV8c873uK9gKwW",
@@ -118509,6 +119849,10 @@
 "youtube": "i2cVQh6pXr4",
 "ytmusic": "i2cVQh6pXr4"
 },
+"deezer:2206493747": {
+"spotify": "30i6EC7hJzbfiIa9JM1vCO",
+"tidal": "284581167"
+},
 "deezer:2207095627": {
 "amazon": "B0BZK1FNXF",
 "spotify": "1VoDw0GYe8fnfMwTJ8cQOG",
@@ -118888,6 +120232,11 @@
 "youtube": "k9wzBDy3z4w",
 "ytmusic": "k9wzBDy3z4w"
 },
+"deezer:2218866977": {
+"amazon": "B0C16GQX5S",
+"spotify": "5kCqItUjgVzvQYObaQq0V6",
+"tidal": "286642730"
+},
 "deezer:2218866987": {
 "amazon": "B0C16LF6P9",
 "spotify": "67iCOVXwCOEihwg9bY0Mba",
@@ -118940,6 +120289,11 @@
 "amazon": "B0C15XHMNW",
 "spotify": "7MFXWkMOiDouqhS0rplAV6",
 "tidal": "286556674"
+},
+"deezer:2219796487": {
+"amazon": "B0C18YTJVG",
+"spotify": "5YbIr4vvTpWlH6Q0UNyiRP",
+"tidal": "286840878"
 },
 "deezer:2220068377": {
 "amazon": "B0C19Q8K8D",
@@ -121313,6 +122667,10 @@
 "youtube": "aJTVw4OG0zo",
 "ytmusic": "aJTVw4OG0zo"
 },
+"deezer:2277687167": {
+"spotify": "3QnI5XNSW9cIsp7FE5213C",
+"tidal": "294322376"
+},
 "deezer:2278108807": {
 "amazon": "B0C4V45QXK",
 "spotify": "4vIgbFdj4XL4Cj6gTP1J1W",
@@ -121466,6 +122824,13 @@
 "youtube": "8uL8mOfDmqQ",
 "ytmusic": "8uL8mOfDmqQ"
 },
+"deezer:2282355847": {
+"amazon": "B0C5QQCJPY",
+"spotify": "7amcTVZh72yWAlN6QRkdQ3",
+"tidal": "294631981",
+"youtube": "9w0TXAC0V64",
+"ytmusic": "9w0TXAC0V64"
+},
 "deezer:2282359207": {
 "amazon": "B0C58Z2WWD",
 "spotify": "0084y41DKDQVgeIxFJoIZ6",
@@ -121596,6 +122961,11 @@
 "youtube": "yFrqHR3HdMw",
 "ytmusic": "yFrqHR3HdMw"
 },
+"deezer:2290771575": {
+"amazon": "B0C5PCF8MB",
+"spotify": "19kCaBWkRMOvGwrbWy57Y2",
+"tidal": "295640853"
+},
 "deezer:2290975925": {
 "amazon": "B0C5Q2LNL6",
 "spotify": "3qu9FGd4peNv0bJUs7mkwv",
@@ -121673,6 +123043,28 @@
 "tidal": "296118177",
 "youtube": "I64z_6fEr_g",
 "ytmusic": "I64z_6fEr_g"
+},
+"deezer:2294953785": {
+"amazon": "B0C5Z6DD95",
+"spotify": "7848N3ZKVkDxVL2IMyN7yZ",
+"tidal": "296232058"
+},
+"deezer:2294953795": {
+"amazon": "B0C5Z7SB8D",
+"spotify": "6WCnjCsddbCELB5huJWKeU",
+"tidal": "296232059"
+},
+"deezer:2294953805": {
+"amazon": "B0C5Z5TNP3",
+"spotify": "1XJa7zTNKDxCktuqNoIpnu",
+"tidal": "255179124",
+"youtube": "HQWqmwkwffA",
+"ytmusic": "HQWqmwkwffA"
+},
+"deezer:2294953845": {
+"amazon": "B0C5Z7ZPJS",
+"spotify": "6V1Ftd7r3xLX4HjMGapo1E",
+"tidal": "296232064"
 },
 "deezer:2296549975": {
 "amazon": "B0C64C4BVQ",
@@ -122034,6 +123426,44 @@
 "amazon": "B0C6L96ZMF",
 "spotify": "4hISD7hirbJJUg5NDnjqw3",
 "tidal": "297270701"
+},
+"deezer:2303461115": {
+"amazon": "B0C6MK8BVB",
+"spotify": "7sPrqmMOhAjxdvVwSAhOgn",
+"tidal": "297344349"
+},
+"deezer:2303564425": {
+"spotify": "7e0bKQ8vKKZKN78ChZXwAG",
+"tidal": "297352114"
+},
+"deezer:2303564435": {
+"spotify": "4l4PWpTf6PmAMc3i9QGsMg",
+"tidal": "297352115"
+},
+"deezer:2303564445": {
+"spotify": "6aI58rktBlmVDjkXLL820V",
+"tidal": "297352116"
+},
+"deezer:2303564455": {
+"spotify": "5uKQWVXbSzSxYFXtrWx1FP",
+"tidal": "297352117"
+},
+"deezer:2303564465": {
+"spotify": "5sFiHGtac6oNZezFVKoOYN",
+"tidal": "297352118"
+},
+"deezer:2303564475": {
+"spotify": "0s6vuLRr0h4xQYruBUnuxJ",
+"tidal": "297352119"
+},
+"deezer:2303564485": {
+"spotify": "09F1oxv6eCbQiljQJwP4mp",
+"tidal": "297352120"
+},
+"deezer:2303600215": {
+"amazon": "B0C6MNTGV6",
+"spotify": "2hgjM29BSvtozgEPdqT8G5",
+"tidal": "297355384"
 },
 "deezer:2303949345": {
 "amazon": "B0C6NXJQHB",
@@ -122583,6 +124013,10 @@
 "tidal": "299408394",
 "youtube": "24o500nGirE",
 "ytmusic": "24o500nGirE"
+},
+"deezer:2323741435": {
+"amazon": "B0C7QBRZQ2",
+"tidal": "299405213"
 },
 "deezer:2325095115": {
 "amazon": "B0C7V6WKCL",
@@ -124326,6 +125760,11 @@
 "tidal": "308710066",
 "youtube": "yXM6HH-bUeQ",
 "ytmusic": "yXM6HH-bUeQ"
+},
+"deezer:2394244975": {
+"amazon": "B0CDJN1SJ1",
+"spotify": "4fiO1yUYxEqBoaDLfSF33o",
+"tidal": "308843491"
 },
 "deezer:2394799005": {
 "amazon": "B0CDLZ26PN",
@@ -126945,6 +128384,28 @@
 "spotify": "5lcb9d8MZ3B8mtnywgztP8",
 "tidal": "314760972"
 },
+"deezer:2441430975": {
+"amazon": "B0CH9LDSY1",
+"spotify": "5OCIZXEa4WvLnz92ZGpqVs",
+"tidal": "314559098"
+},
+"deezer:2441481655": {
+"amazon": "B0CH9LDBPW",
+"spotify": "0JblvGMv8Nk08VMc3k99U7",
+"tidal": "314563403",
+"youtube": "ewTG3atdYYE",
+"ytmusic": "ewTG3atdYYE"
+},
+"deezer:2441488285": {
+"amazon": "B0CH9NMCPZ",
+"spotify": "0SYSMXpGr2ZfMgB1sqwa7w",
+"tidal": "314563393"
+},
+"deezer:2441488315": {
+"amazon": "B0CH9MR613",
+"spotify": "6HixFJLVYnH6h5yLUvsysg",
+"tidal": "314563411"
+},
 "deezer:2441558865": {
 "amazon": "B0CHDSSG1L",
 "spotify": "7D7e21Nz4JbgWw4EOi1C10",
@@ -126998,6 +128459,10 @@
 "tidal": "315124608",
 "youtube": "QQGgntfFC94",
 "ytmusic": "QQGgntfFC94"
+},
+"deezer:2444667805": {
+"amazon": "B0CHHRDRMJ",
+"tidal": "314964538"
 },
 "deezer:2445000875": {
 "amazon": "B0CHMK2L6T",
@@ -127415,6 +128880,11 @@
 "youtube": "WALlvokq-yI",
 "ytmusic": "WALlvokq-yI"
 },
+"deezer:2459037275": {
+"amazon": "B0CJ9QCLB9",
+"spotify": "3sEcBnM3S6FlKo6m4k5RO7",
+"tidal": "316903759"
+},
 "deezer:2460424025": {
 "amazon": "B0CJC1VCJF",
 "spotify": "2IyziM1WJWCrmrK3MGeko2",
@@ -127556,6 +129026,11 @@
 "amazon": "B0CJGVKXJ8",
 "spotify": "5ouLaixGQ4uCossGYMhQI6",
 "tidal": "317390845"
+},
+"deezer:2466312355": {
+"amazon": "B0CJJXYVTP",
+"spotify": "28rjTyXSySSqQDAhK6iyeg",
+"tidal": "317571019"
 },
 "deezer:2468424005": {
 "amazon": "B0CJLZBC75",
@@ -128426,6 +129901,11 @@
 "spotify": "2jtbuL9wg7D5xPOtHbcNXg",
 "tidal": "320951509"
 },
+"deezer:2492665641": {
+"amazon": "B0CKTWR4KW",
+"spotify": "2mhd8K6sjpUZfpQc84apiz",
+"tidal": "320979218"
+},
 "deezer:2493955711": {
 "amazon": "B0CKWCHW46",
 "spotify": "52rwrWggsuq4QkPGSSdsjH",
@@ -129258,6 +130738,13 @@
 "youtube": "aGel--Grl8o",
 "ytmusic": "aGel--Grl8o"
 },
+"deezer:2511777231": {
+"amazon": "B0CLL9TF92",
+"spotify": "22wbOKXRccqyeEkziDewzE",
+"tidal": "323508840",
+"youtube": "rGjerB-YkFg",
+"ytmusic": "rGjerB-YkFg"
+},
 "deezer:2512682731": {
 "amazon": "B0CLQ5BTS9",
 "spotify": "1LIiQwfYrdePJQZnVjgS6l",
@@ -129288,6 +130775,57 @@
 "tidal": "324264679",
 "youtube": "epH7hQtnJk8",
 "ytmusic": "epH7hQtnJk8"
+},
+"deezer:2514629501": {
+"amazon": "B0CLT7BRH6",
+"spotify": "1SojVWD8up5yGOPlBIOkNn",
+"tidal": "324728896"
+},
+"deezer:2514629511": {
+"amazon": "B0CLT5ZFWY",
+"spotify": "1FG6GdJEwjvkb1TzL982Ao",
+"tidal": "324728897"
+},
+"deezer:2514629521": {
+"amazon": "B0CLSX2HCC",
+"spotify": "3Pu66TRcokL8fvpJPHs14O",
+"tidal": "324728898"
+},
+"deezer:2514629531": {
+"amazon": "B0CLTDRSKH",
+"spotify": "0LcTn5DdSgZOQprULKfRPO",
+"tidal": "324728899"
+},
+"deezer:2514629541": {
+"spotify": "17eCA0bE3Iqw9b2Td5xJrl",
+"tidal": "324728900"
+},
+"deezer:2514629551": {
+"amazon": "B0CLT5P82Y",
+"spotify": "4sZhwAH5JEJ2gcD1rC2rpa",
+"tidal": "324728901"
+},
+"deezer:2514629561": {
+"amazon": "B0CLT2MFWQ",
+"spotify": "7tJmihPq1hb5XCJLFoTeP4",
+"tidal": "324728902"
+},
+"deezer:2514629571": {
+"amazon": "B0CLTDWD5Q",
+"spotify": "6aasJtDIWHR0Vhm1I9wieE",
+"tidal": "324728903"
+},
+"deezer:2514629581": {
+"amazon": "B0CLT37Q7T",
+"spotify": "71imI4o2fNOPlqLdhZfRco",
+"tidal": "324728904"
+},
+"deezer:2514629591": {
+"amazon": "B0CLSYS1CQ",
+"spotify": "5gC68O2GEixkndKXREP9JE",
+"tidal": "324728905",
+"youtube": "uXSmWmRbNEM",
+"ytmusic": "uXSmWmRbNEM"
 },
 "deezer:2516046251": {
 "amazon": "B0CLW9NN7Z",
@@ -129757,6 +131295,11 @@
 "youtube": "8Hu1x3i0yt0",
 "ytmusic": "8Hu1x3i0yt0"
 },
+"deezer:2535832121": {
+"amazon": "B0CN19WXXW",
+"spotify": "2GwMMJDmXyuZHeqMI6I9QF",
+"tidal": "327952118"
+},
 "deezer:2536118321": {
 "amazon": "B0CN1L7NVC",
 "spotify": "171bi25AkxBNRpeEYydup1",
@@ -129936,6 +131479,11 @@
 "amazon": "B0CN7521F5",
 "spotify": "6oXAd9pP2sEjoXWmHlBcdz",
 "tidal": "328502648"
+},
+"deezer:2540209801": {
+"amazon": "B0CN75KRT8",
+"spotify": "6bD0JeLX5Ff9gkwBcjurGz",
+"tidal": "328509706"
 },
 "deezer:2540351611": {
 "spotify": "2y57syjPnWtclKSLTbGAnd",
@@ -130215,6 +131763,11 @@
 "amazon": "B0CNPT4KPD",
 "spotify": "4ORKnPdPvBF1vZZajRdLIX",
 "tidal": "329928621"
+},
+"deezer:2550266902": {
+"amazon": "B0CNPYGJBY",
+"spotify": "4pHEbu8YUIOTTbQxwiYwDV",
+"tidal": "329945281"
 },
 "deezer:2550322562": {
 "amazon": "B0CNNG2WX6",
@@ -130519,6 +132072,10 @@
 "spotify": "3CT8SJsyCO7Tk5hC1F04hK",
 "tidal": "332434613"
 },
+"deezer:2566678232": {
+"spotify": "5Ejz5w9x6iw4anm219A8ue",
+"tidal": "332434878"
+},
 "deezer:2566720702": {
 "amazon": "B0CPB1BSGT",
 "spotify": "7JiW9zgWB6AHUl1eC8UZ16",
@@ -130554,6 +132111,11 @@
 "amazon": "B0CPB4F45Y",
 "spotify": "7rDQYQ9fPdDJAhP3LniARU",
 "tidal": "332543257"
+},
+"deezer:2568956102": {
+"amazon": "B0CPD3XS6R",
+"spotify": "7moTZC4l5r7fGbNTPijeh4",
+"tidal": "332775531"
 },
 "deezer:2570213742": {
 "amazon": "B0CPFNPHY9",
@@ -130922,6 +132484,13 @@
 "spotify": "7snU17u7dqwhkOUNxwiWhW",
 "tidal": "334555767"
 },
+"deezer:2580580842": {
+"amazon": "B0CPYJ4RWP",
+"spotify": "2GNaIBBF1r98YOSdk68Q5w",
+"tidal": "334593500",
+"youtube": "QrEiEU3Zxt0",
+"ytmusic": "QrEiEU3Zxt0"
+},
 "deezer:2581022452": {
 "amazon": "B0CPYT38K2",
 "spotify": "5ssoCW3Y2PXvPB4g5j1R96",
@@ -131073,6 +132642,35 @@
 "tidal": "334831237",
 "youtube": "Zjm5IUwmkYk",
 "ytmusic": "Zjm5IUwmkYk"
+},
+"deezer:2582568472": {
+"amazon": "B0CQ3FFF5S",
+"spotify": "3nxtDHqPCO8W0ZaPuLQnwE",
+"tidal": "334830468"
+},
+"deezer:2582568482": {
+"amazon": "B0CW89CS42",
+"spotify": "5xJwMpGar3q60dF8Bgz8Zr",
+"tidal": "334830469"
+},
+"deezer:2582568492": {
+"amazon": "B0CW8C6KFG",
+"spotify": "3xaq96OS6mgxsJPR8ooaao",
+"tidal": "334830470"
+},
+"deezer:2582568512": {
+"amazon": "B0CW7L2M58",
+"spotify": "4tTAHxEULqqapi9PkV3x9O",
+"tidal": "334830472"
+},
+"deezer:2582568522": {
+"amazon": "B0CQ3RQTWY",
+"tidal": "334830473"
+},
+"deezer:2582568532": {
+"amazon": "B0CQ3VXC48",
+"spotify": "3rVbAfkRjeRSmeOSbFps6g",
+"tidal": "334830474"
 },
 "deezer:2582568822": {
 "amazon": "B0CQ3S62VH",
@@ -131813,6 +133411,11 @@
 "spotify": "4krjhDVlqsDrXQPiCrZO6L",
 "tidal": "337520969"
 },
+"deezer:2602801612": {
+"amazon": "B0CR6LQLT2",
+"spotify": "6bV9jtVpcWzgIBQJB3Xlwh",
+"tidal": "337546711"
+},
 "deezer:2602829402": {
 "amazon": "B0CR6MRGJ4",
 "spotify": "6uPnrWrXmUmOQuvmHrTf0R",
@@ -132002,6 +133605,85 @@
 "tidal": "338205340",
 "youtube": "cr8HxKrRnFE",
 "ytmusic": "cr8HxKrRnFE"
+},
+"deezer:2607482232": {
+"amazon": "B0CRH31VN1",
+"spotify": "1qPUgNUD17QCDJdm6zkVvm",
+"tidal": "338205279"
+},
+"deezer:2607482242": {
+"amazon": "B0CRGPRYJC",
+"spotify": "5lWHYPa1edOI2VjUVsESQv",
+"tidal": "338205280"
+},
+"deezer:2607482252": {
+"amazon": "B0CRGTFRYQ",
+"spotify": "3kcMfTtRyAH32rHyXI3RPs",
+"tidal": "338205281"
+},
+"deezer:2607482262": {
+"amazon": "B0CRGXKQ75",
+"tidal": "338205282",
+"youtube": "gYzqn1AAXX0",
+"ytmusic": "gYzqn1AAXX0"
+},
+"deezer:2607482272": {
+"amazon": "B0CRGYCNZ7",
+"spotify": "4AfPLog2EUNOwFsxRPoj4X",
+"tidal": "338205284",
+"youtube": "YLm2vf8IfNA",
+"ytmusic": "YLm2vf8IfNA"
+},
+"deezer:2607482282": {
+"amazon": "B0CRGQK9XZ",
+"spotify": "1c02BuDoXV8V4ndvpmBJwm",
+"tidal": "338205285"
+},
+"deezer:2607482292": {
+"amazon": "B0CRH2JPNK",
+"spotify": "0HWYfeIPK1jvkvoo11U5zI",
+"tidal": "338205286",
+"youtube": "YIAXQQCMkMc",
+"ytmusic": "YIAXQQCMkMc"
+},
+"deezer:2607482302": {
+"amazon": "B0CRGXWH97",
+"spotify": "6wIRTT0ENzcASj3jH7rBC4",
+"tidal": "338205288"
+},
+"deezer:2607482312": {
+"amazon": "B0CRGYDP22",
+"spotify": "6FSjM7sfoBTbvPnCGx8hFE",
+"tidal": "338205290",
+"youtube": "avm7h9Dax7Y",
+"ytmusic": "avm7h9Dax7Y"
+},
+"deezer:2607482322": {
+"amazon": "B0CRGPNG1D",
+"spotify": "6uTcklpxrCCpd2fTriDbSF",
+"tidal": "338205291"
+},
+"deezer:2607482332": {
+"amazon": "B0CRH33NS9",
+"spotify": "3KsEwuELYYXoCJiHkTgTy0",
+"tidal": "338205293"
+},
+"deezer:2607482342": {
+"amazon": "B0CRGRS4P5",
+"spotify": "4Be9I6ulwqvOMWFXbh4Ghl",
+"tidal": "338205295"
+},
+"deezer:2607482352": {
+"amazon": "B0CRGKF9NZ",
+"spotify": "7fsuFX6Q4J00FoNtX2bCO3",
+"tidal": "338205298",
+"youtube": "A47CrUaHUXI",
+"ytmusic": "A47CrUaHUXI"
+},
+"deezer:2607482362": {
+"amazon": "B0CRGGWNN9",
+"spotify": "7pUcF9NRRVtd7mrrLTYmkq",
+"tidal": "338205301"
 },
 "deezer:2607898982": {
 "amazon": "B0CRDRGCQH",
@@ -132815,6 +134497,21 @@
 "spotify": "6hMUmQegVF6qwvexMz44An",
 "tidal": "340062591"
 },
+"deezer:2621030612": {
+"amazon": "B0CSDWBH2W",
+"spotify": "7gZrBqliWA0OzNZP4SGGrd",
+"tidal": "340072301"
+},
+"deezer:2621030622": {
+"amazon": "B0CSDSV5HC",
+"spotify": "0qIqlwItnLQn0I84B8DBLD",
+"tidal": "340072302"
+},
+"deezer:2621030632": {
+"amazon": "B0CSDTFBJX",
+"spotify": "3FTkp6UZ21a2f31maMBqVG",
+"tidal": "340072303"
+},
 "deezer:2621036222": {
 "amazon": "B0CSDSVKVR",
 "spotify": "3VsH39oycy5uHegZYD8zV0",
@@ -132968,6 +134665,11 @@
 "tidal": "340772473",
 "youtube": "n6H8xNsNtfQ",
 "ytmusic": "n6H8xNsNtfQ"
+},
+"deezer:2628448822": {
+"amazon": "B0CSDFGD32",
+"spotify": "5ET6IvVY2iYkruPgswNO8a",
+"tidal": "340630628"
 },
 "deezer:2629181262": {
 "amazon": "B0CT8974H7",
@@ -133731,6 +135433,11 @@
 "spotify": "47OsqfvGopDXT8jIMl3Y2p",
 "tidal": "343970195"
 },
+"deezer:2651332312": {
+"amazon": "B0CV4FV3LJ",
+"spotify": "6IgrVS4PJBZEsbO0Z9Cb75",
+"tidal": "344062444"
+},
 "deezer:2652197322": {
 "amazon": "B0CV54VXQ9",
 "spotify": "4HzQcw4qFwZb7ECGBhsD5I",
@@ -133833,6 +135540,11 @@
 "tidal": "344567813",
 "youtube": "JPmrrd9F6XI",
 "ytmusic": "JPmrrd9F6XI"
+},
+"deezer:2652686382": {
+"amazon": "B0CV5TM9M1",
+"spotify": "3mcgJAQ692oa8eKnirkyVv",
+"tidal": "344205043"
 },
 "deezer:2653899162": {
 "spotify": "1GmgC7trxKTDi0tumqUMBS",
@@ -134197,6 +135909,11 @@
 "youtube": "4bPbzKhM7J4",
 "ytmusic": "4bPbzKhM7J4"
 },
+"deezer:2660390962": {
+"amazon": "B0CVKQ1XM8",
+"spotify": "4ABHjMSPE6JjTfT4TOhLzH",
+"tidal": "345203811"
+},
 "deezer:2660794672": {
 "amazon": "B0CVKZL6HJ",
 "spotify": "6ASDbn8cPHHO2CfYlNNHI3",
@@ -134304,6 +136021,11 @@
 "youtube": "FtAWZ2uk0M4",
 "ytmusic": "FtAWZ2uk0M4"
 },
+"deezer:2663227672": {
+"amazon": "B0CVNF4M9L",
+"spotify": "2aopFCWZjUrHUVMGCMdwC2",
+"tidal": "346041956"
+},
 "deezer:2663502742": {
 "tidal": "345540192",
 "youtube": "JykR0Em5Wk8",
@@ -134348,6 +136070,11 @@
 "tidal": "345635864",
 "youtube": "TkqrXZEPQBo",
 "ytmusic": "TkqrXZEPQBo"
+},
+"deezer:2664861302": {
+"amazon": "B0CVR1RL2Y",
+"spotify": "5ObRUEJSUacdVZHgN1DefJ",
+"tidal": "346193997"
 },
 "deezer:2664970372": {
 "amazon": "B0DPLKKCDQ",
@@ -134679,12 +136406,72 @@
 "spotify": "2POEKX6cj9wSWj6H7ybxZu",
 "tidal": "346549984"
 },
+"deezer:2671195012": {
+"amazon": "B0CW2KNLYS",
+"spotify": "6qwsQn12LIn1SnrXCFJ3Rf",
+"tidal": "346604505"
+},
+"deezer:2671195022": {
+"amazon": "B0CW2M525D",
+"spotify": "0zy3ub9lsPQ80O7s4ReMk6",
+"tidal": "346604506"
+},
+"deezer:2671195032": {
+"amazon": "B0CW2RFC87",
+"spotify": "7Ejb2Ou3VcVRX5PzjWoOrq",
+"tidal": "346604507"
+},
+"deezer:2671195042": {
+"amazon": "B0CW2HGFSC",
+"spotify": "64f9tLyy0Ln2wuJ3Kn1DLg",
+"tidal": "346604508"
+},
+"deezer:2671195052": {
+"amazon": "B0CW2HJ3VR",
+"spotify": "3e9lm2KoaIMo3F5zqrkYF8",
+"tidal": "346604509"
+},
+"deezer:2671195062": {
+"amazon": "B0CW2L3SC5",
+"spotify": "3IUzi7CsFi7ODpQpprPmkm",
+"tidal": "346604510"
+},
 "deezer:2671195072": {
 "amazon": "B0CW2N6CSL",
 "spotify": "5MGH4LPlFSc8rptBSCEGDp",
 "tidal": "346604511",
 "youtube": "xRB0oqrv3II",
 "ytmusic": "xRB0oqrv3II"
+},
+"deezer:2671195082": {
+"amazon": "B0CW2J9DNB",
+"spotify": "4iHqkzL44LXfeHnzAZ5ZpZ",
+"tidal": "346604512"
+},
+"deezer:2671195092": {
+"amazon": "B0CW2L4JMG",
+"spotify": "6VqANY40XaEHA1yMhgWhtC",
+"tidal": "346604513"
+},
+"deezer:2671195102": {
+"amazon": "B0CW2M1KB9",
+"spotify": "3RpDeK7L4OKtepKBJ66I2L",
+"tidal": "346604514"
+},
+"deezer:2671195112": {
+"amazon": "B0CW2LNDQK",
+"spotify": "0V912NsgWYzgNLykI0q9Lk",
+"tidal": "346604515"
+},
+"deezer:2671195122": {
+"amazon": "B0CW2QJZNJ",
+"spotify": "0DHOIi27807lCaF0MuQla8",
+"tidal": "346604516"
+},
+"deezer:2671195132": {
+"amazon": "B0CW2LTDJD",
+"spotify": "5xNPc7165yfL2Oa7RIl0bn",
+"tidal": "346604517"
 },
 "deezer:2671753722": {
 "amazon": "B0CW2NLVMK",
@@ -134860,6 +136647,10 @@
 "youtube": "B9njzGyd21U",
 "ytmusic": "B9njzGyd21U"
 },
+"deezer:2676549822": {
+"spotify": "1eqMtqN5TolNy0DD2B0jdf",
+"tidal": "347741870"
+},
 "deezer:2676768762": {
 "amazon": "B0CWD8H26V",
 "spotify": "6EZ8Zawfwjt1J8nSw6QbWV",
@@ -134897,6 +136688,11 @@
 "amazon": "B0CWHRKW4W",
 "spotify": "6xDWKrlFa8ZY2fzr8Thl4R",
 "tidal": "347614434"
+},
+"deezer:2678764262": {
+"amazon": "B0CWHJLZKF",
+"spotify": "0Pf19jNkCChwOSWbsveVvy",
+"tidal": "348227657"
 },
 "deezer:2679413432": {
 "amazon": "B0CWJL6QJ2",
@@ -135537,6 +137333,9 @@
 "amazon": "B0CXT93JSZ",
 "spotify": "5AVSneMXYqQkhi04D4Ny6i",
 "tidal": "350518027"
+},
+"deezer:2700000692": {
+"tidal": "350512784"
 },
 "deezer:2700017702": {
 "amazon": "B0CXT76D1R",
@@ -136973,6 +138772,10 @@
 "amazon": "B0CZPCZ79D",
 "spotify": "7ID2duhjoXYhsoCC6t4MrL",
 "tidal": "354936603"
+},
+"deezer:2734167921": {
+"amazon": "B0CZPH7K55",
+"tidal": "355778048"
 },
 "deezer:2734706721": {
 "amazon": "B0CZP41MMH",
@@ -138436,6 +140239,11 @@
 "youtube": "XVjR0jPsERc",
 "ytmusic": "XVjR0jPsERc"
 },
+"deezer:2758258511": {
+"amazon": "B0D1YMKKV5",
+"spotify": "6E2dIJg4JWb7qFylkeHEzG",
+"tidal": "358478165"
+},
 "deezer:2758577901": {
 "amazon": "B0D269DZHZ",
 "spotify": "3w5ItcrGyPyrpg5Or38T0G",
@@ -138472,6 +140280,10 @@
 "amazon": "B0D2D93YLP",
 "spotify": "3iSg2rtg3faDony0jyTsI1",
 "tidal": "358827332"
+},
+"deezer:2761501821": {
+"spotify": "2BsvpDSMRxVQSSkZ1PJq5l",
+"tidal": "358935652"
 },
 "deezer:2762156991": {
 "amazon": "B0D2G99QV6",
@@ -140559,6 +142371,10 @@
 "tidal": "339547606",
 "youtube": "X7JKczycqvA",
 "ytmusic": "X7JKczycqvA"
+},
+"deezer:2769596541": {
+"spotify": "6ptsYvdmbd6EcVhiBuMPlE",
+"tidal": "359744095"
 },
 "deezer:2769693901": {
 "amazon": "B0D2TZF82J",
@@ -143182,9 +144998,75 @@
 "youtube": "ow8dmcjze0s",
 "ytmusic": "ow8dmcjze0s"
 },
+"deezer:2779594461": {
+"amazon": "B0DYZWLNSN",
+"spotify": "4s95SWJNwKMTgCBVajbAeh",
+"tidal": "284581283"
+},
+"deezer:2779594471": {
+"spotify": "6UH11XnJjkpcdtL8mt0HMA",
+"tidal": "284581284"
+},
+"deezer:2779594481": {
+"amazon": "B0DYZWF5Y8",
+"spotify": "0OqskxmUIblD1tNxgdA5wv",
+"tidal": "284581288"
+},
+"deezer:2779594491": {
+"amazon": "B0DYZVWZ4F",
+"spotify": "0MJ0LZmB7xHiPvEzvOwyWn",
+"tidal": "284581281"
+},
+"deezer:2779594501": {
+"amazon": "B0DYZY18M3",
+"spotify": "4sNf2Dw3kkY0whlv3cZLcb",
+"tidal": "284581286"
+},
+"deezer:2779594511": {
+"amazon": "B0DYZXJKHT",
+"spotify": "4Pl0sAgYHVDihRim8L3Stp",
+"tidal": "284581287"
+},
+"deezer:2779594521": {
+"spotify": "2XRxSDYRZmD1AKaGxbwVLJ",
+"tidal": "284581290"
+},
+"deezer:2779594531": {
+"spotify": "4YAu1oGsKKRGfvtHWKg35M",
+"tidal": "284581291"
+},
+"deezer:2779594541": {
+"amazon": "B0DYZXF462",
+"spotify": "6qL2NSX5DMgw7jo4z4tJKm",
+"tidal": "284581293"
+},
 "deezer:2779594551": {
 "spotify": "2N0E3fn2KClnDC8gN2ZDnV",
 "tidal": "284581294"
+},
+"deezer:2779594561": {
+"spotify": "3q9V3iO1iVHx3nbhYPdnKc",
+"tidal": "284581296"
+},
+"deezer:2779594571": {
+"amazon": "B0DYZXR9D9",
+"spotify": "5kY5KXMhpCKGNWq7Q6jgrs",
+"tidal": "284581297"
+},
+"deezer:2779594581": {
+"amazon": "B0DYZYY62T",
+"spotify": "3wNkUBLYQ2KGfel0bMtcPW",
+"tidal": "284581298"
+},
+"deezer:2779594591": {
+"amazon": "B0DYZWNC2Z",
+"spotify": "6IlnNjPyyPl9GTAbyhP5gd",
+"tidal": "284581299"
+},
+"deezer:2779594601": {
+"amazon": "B0DYZXVD22",
+"spotify": "63qubCeDYPSF36PABHnLlf",
+"tidal": "284581300"
 },
 "deezer:2779649261": {
 "amazon": "B0DV5M7X93",
@@ -143868,6 +145750,10 @@
 "amazon": "B0D37ZSNQB",
 "spotify": "5nU8bRTuU5uq4yMmhTXdrC",
 "tidal": "361083062"
+},
+"deezer:2783606052": {
+"amazon": "B0D3BB2DW6",
+"tidal": "361336326"
 },
 "deezer:2783808342": {
 "spotify": "3ECGTgQ70sKkI7pGMlwrUc",
@@ -146528,10 +148414,63 @@
 "youtube": "RUrtiNV-H6o",
 "ytmusic": "RUrtiNV-H6o"
 },
+"deezer:2800363502": {
+"amazon": "B0D45NZH7K",
+"spotify": "7wdD7IK0UH5N1ReqhD4ncT",
+"tidal": "363113035"
+},
+"deezer:2800363512": {
+"amazon": "B0D45NR6ZJ",
+"spotify": "5OWFJKfnOKqm9HmGhWs9Sc",
+"tidal": "363113036"
+},
+"deezer:2800363522": {
+"amazon": "B0D45QPNRV",
+"spotify": "32P6UMH065rZqCcVJCcwWg",
+"tidal": "363113037"
+},
+"deezer:2800363532": {
+"amazon": "B0D45QTB9W",
+"spotify": "6tg3QpSN7cejvRVFwnzvat",
+"tidal": "363113038"
+},
+"deezer:2800363542": {
+"spotify": "4bFKgYpJuqC4u77X8o445c",
+"tidal": "363113039"
+},
+"deezer:2800363552": {
+"amazon": "B0D45P7TQD",
+"spotify": "3JBhHCEERaZkccav6txiof",
+"tidal": "363113040"
+},
 "deezer:2800363562": {
 "amazon": "B0D45NYTG4",
 "spotify": "1Gr6wNZlm1hzUG1XhXukrm",
 "tidal": "363113041"
+},
+"deezer:2800363572": {
+"amazon": "B0D45N531K",
+"spotify": "7E3Z4RHj4s98ecfAMTKBx8",
+"tidal": "363113042"
+},
+"deezer:2800363582": {
+"amazon": "B0D45N7VH6",
+"spotify": "4RqrXXamt0pa7sVv2jsiMV",
+"tidal": "363113043"
+},
+"deezer:2800363592": {
+"amazon": "B0D45PSX15",
+"spotify": "7D7USx7PCE7Ckfhs4jQ9u1",
+"tidal": "363113044"
+},
+"deezer:2800363602": {
+"spotify": "0kzcWKNNdnqhkOaUlA7juZ",
+"tidal": "363113045"
+},
+"deezer:2800363612": {
+"amazon": "B0D45P4733",
+"spotify": "6aKfYwGF3ejUOxGE9gfHID",
+"tidal": "363113046"
 },
 "deezer:2800552632": {
 "amazon": "B0CWF988PM",
@@ -147568,6 +149507,11 @@
 "youtube": "e1uGYSEQi04",
 "ytmusic": "e1uGYSEQi04"
 },
+"deezer:2806691172": {
+"amazon": "B0D4F4X9ZM",
+"spotify": "3WMltLksozY3WW5rYdENfh",
+"tidal": "363762063"
+},
 "deezer:2807223782": {
 "amazon": "B0D4GKJ9D6",
 "spotify": "1C6utyjCBUprqZM54lFFDv",
@@ -147779,6 +149723,11 @@
 "youtube": "m6kt4-J9jUY",
 "ytmusic": "m6kt4-J9jUY"
 },
+"deezer:2809988552": {
+"amazon": "B0D4F51YMQ",
+"spotify": "0FbptarWovcQ3jXJapFaep",
+"tidal": "363765950"
+},
 "deezer:2810966112": {
 "amazon": "B0D4MPKWMD",
 "spotify": "154XuQJ2TzQWWoWP0Hjy7c",
@@ -147908,6 +149857,10 @@
 "amazon": "B0D4QZ9CW9",
 "spotify": "05YslcvGJlDxdOjsyktQM6",
 "tidal": "364550317"
+},
+"deezer:2812369712": {
+"spotify": "5rI3whSj4lvOqlASDTgrjO",
+"tidal": "364544449"
 },
 "deezer:2812831042": {
 "amazon": "B0D4S34LHW",
@@ -148943,6 +150896,10 @@
 "spotify": "5pXuVTqwYBqmx48M7sc7sA",
 "tidal": "366862692"
 },
+"deezer:2828806642": {
+"spotify": "4WoAr6U4qfBETY2mNB8Gw5",
+"tidal": "366406318"
+},
 "deezer:2829264902": {
 "amazon": "B0D5WB49C2",
 "spotify": "4YEzuXcDc36SnsyvzzfHaZ",
@@ -149437,6 +151394,11 @@
 "youtube": "n-Ri10Btpig",
 "ytmusic": "n-Ri10Btpig"
 },
+"deezer:2836421402": {
+"amazon": "B0D66LL8H1",
+"spotify": "6gPUw7977BuQ8aeF0m4u0q",
+"tidal": "367470983"
+},
 "deezer:2836890002": {
 "amazon": "B0D6GSG4ZN",
 "spotify": "52BdtzsSiHQfkKo5byvuok",
@@ -149903,10 +151865,24 @@
 "amazon": "B0D76N4K4Q",
 "spotify": "25P3kwH6YQmI9nYyWwS1Ij"
 },
+"deezer:2848850442": {
+"spotify": "6f1dS30d5bVRV5eNz16zcf",
+"tidal": "369473520",
+"youtube": "ZJHxwF03tf0",
+"ytmusic": "ZJHxwF03tf0"
+},
 "deezer:2849346292": {
 "amazon": "B0D7564QSM",
 "spotify": "46076Q84V37gYvm9qfLQrE",
 "tidal": "369542375"
+},
+"deezer:2849378352": {
+"spotify": "4Awwta0eu8c3FUJprXWCLa",
+"tidal": "369351406"
+},
+"deezer:2849661472": {
+"spotify": "3tMXCh1SHSIwxVc1Ilw6zT",
+"tidal": "369484024"
 },
 "deezer:2850766392": {
 "tidal": "369821504"
@@ -149976,6 +151952,11 @@
 "tidal": "370111487",
 "youtube": "eErOEfU-aFc",
 "ytmusic": "eErOEfU-aFc"
+},
+"deezer:2854670792": {
+"amazon": "B0D79RS8V2",
+"spotify": "0cufb4EN0ocz9aZ1KRIy6H",
+"tidal": "369918746"
 },
 "deezer:2855407232": {
 "amazon": "B0D7K79HSP",
@@ -150181,6 +152162,56 @@
 "deezer:2862014862": {
 "amazon": "B0D7WYF56R",
 "tidal": "371224797"
+},
+"deezer:2862222812": {
+"spotify": "1w2Ur2E8kiffjp9bPBQTYo",
+"tidal": "371052539"
+},
+"deezer:2862222822": {
+"spotify": "1e6FKGS9iYtG4HFpltP2cX",
+"tidal": "371052540"
+},
+"deezer:2862222832": {
+"spotify": "5J6ec2hRgxhWRWNaYCnch1",
+"tidal": "371052541"
+},
+"deezer:2862222842": {
+"spotify": "4hSURPZ5h2c6fUllyWKwPr",
+"tidal": "371052542"
+},
+"deezer:2862222852": {
+"amazon": "B0D7TT8TMY",
+"spotify": "4YGVlxVFq6TV9dxZvVqTTR",
+"tidal": "371052543"
+},
+"deezer:2862222862": {
+"amazon": "B0D7TSTJP2",
+"spotify": "6SBj339j5aJffBJIcl6RIy",
+"tidal": "371052544"
+},
+"deezer:2862222872": {
+"spotify": "1py6y29YXkYyiWteS5OWhu",
+"tidal": "371052545"
+},
+"deezer:2862222882": {
+"amazon": "B0D7TSWGM2",
+"spotify": "1ZNMWS0b4i2IoGO73hUshv",
+"tidal": "371052546"
+},
+"deezer:2862222892": {
+"amazon": "B0D7TSQ6Y7",
+"spotify": "4nEWQlBapUf5m8AJxs4Ceo",
+"tidal": "371052547"
+},
+"deezer:2862222902": {
+"amazon": "B0D7TT15TY",
+"spotify": "6tuDD7PsFK90vE5I0KHgMD",
+"tidal": "371052548"
+},
+"deezer:2862222912": {
+"amazon": "B0D7TSQ6Y8",
+"spotify": "371c1DDZDU7tsaRPJXRjza",
+"tidal": "371052549"
 },
 "deezer:2862425672": {
 "amazon": "B0D7YHYLQZ",
@@ -150554,6 +152585,57 @@
 "spotify": "364G16gmc2cGbijatPYE4k",
 "tidal": "372551358"
 },
+"deezer:2871992912": {
+"amazon": "B0D8K3T8LR",
+"spotify": "6SaJTl1fFOpexJkPSfmuOX",
+"tidal": "373464000"
+},
+"deezer:2871992922": {
+"amazon": "B0D8K2XH62",
+"spotify": "2HtUNRjbEcaQbHfRI4OuCI",
+"tidal": "372572569"
+},
+"deezer:2871992932": {
+"amazon": "B0D8K2VW3F",
+"spotify": "77ih2dwEOrbcYnnhJnblH5",
+"tidal": "372572570"
+},
+"deezer:2871992942": {
+"amazon": "B0D8K2Q75W",
+"spotify": "4vNNUkkIpgkL9mjfMpUd4l",
+"tidal": "372572571",
+"youtube": "THV0B6oTnao",
+"ytmusic": "THV0B6oTnao"
+},
+"deezer:2871992952": {
+"amazon": "B0D8K1N5YD",
+"spotify": "4GapDGGPXe8fuXdOOIXa3Y",
+"tidal": "372572572",
+"youtube": "d-3XfjMUI5E",
+"ytmusic": "d-3XfjMUI5E"
+},
+"deezer:2871992962": {
+"amazon": "B0D8K3NCMH",
+"spotify": "7adZZQSR6GQFGSVeqq5BoL",
+"tidal": "372572573"
+},
+"deezer:2871992972": {
+"amazon": "B0D8K3T571",
+"spotify": "5bvThDXmKccB7QvPCErQs3",
+"tidal": "372572574"
+},
+"deezer:2871992982": {
+"amazon": "B0D8K2QMDW",
+"spotify": "5TIh2WvcqfR7Oyf1vKv2GD",
+"tidal": "372572575"
+},
+"deezer:2871992992": {
+"amazon": "B0D8K2DKD1",
+"spotify": "7ebhlVBiiv41g4L9wS0j1y",
+"tidal": "373203236",
+"youtube": "X8rguGI4LyI",
+"ytmusic": "X8rguGI4LyI"
+},
 "deezer:2872341142": {
 "amazon": "B0D8KHL8LN",
 "spotify": "5h1Fhn0LxVxJ06ttH92Uow",
@@ -150891,6 +152973,11 @@
 "youtube": "4Q1FNO7ZgiU",
 "ytmusic": "4Q1FNO7ZgiU"
 },
+"deezer:2880174042": {
+"amazon": "B0D916VMRS",
+"spotify": "1bez8uKb3RIFb8CeNhSW3V",
+"tidal": "373854780"
+},
 "deezer:2881147642": {
 "amazon": "B0D926H877",
 "spotify": "2Luuznoa2LhlmYsJRS66mL",
@@ -150925,6 +153012,11 @@
 "tidal": "373995456",
 "youtube": "MC7xIheJOgU",
 "ytmusic": "MC7xIheJOgU"
+},
+"deezer:2881723812": {
+"amazon": "B0D92HG5FB",
+"spotify": "5YKAffXCov8UFLkSgfuRNw",
+"tidal": "373937508"
 },
 "deezer:2881765382": {
 "amazon": "B0D9356DFY",
@@ -152031,6 +154123,10 @@
 "spotify": "2osjqoXEDS5iyxywFwO3I4",
 "tidal": "377122165"
 },
+"deezer:2911121641": {
+"spotify": "3d4SwF8L82x9KD6KODnvbT",
+"tidal": "377124247"
+},
 "deezer:2911505561": {
 "amazon": "B0DB2ZYSN1",
 "spotify": "4L1YkNfXWHdglOfgO6aaEt",
@@ -152687,11 +154783,64 @@
 "youtube": "M-zVF0XO8hk",
 "ytmusic": "M-zVF0XO8hk"
 },
+"deezer:2931480711": {
+"spotify": "5SWIzEuawfWGzrVmpkmwiK",
+"tidal": "378614647"
+},
+"deezer:2931480721": {
+"spotify": "0Tnl4faCn0NOEzbdVtllSL",
+"tidal": "378614648"
+},
 "deezer:2931480731": {
 "spotify": "4js6p1HC2RDDvAUlpvmyyK",
 "tidal": "378614649",
 "youtube": "9609pHlQQlA",
 "ytmusic": "9609pHlQQlA"
+},
+"deezer:2931480741": {
+"spotify": "5m1iSCvvxPlm1NXrug8mBk",
+"tidal": "378614650"
+},
+"deezer:2931480751": {
+"spotify": "2zGD8YBF3WbDdhximNKYcr",
+"tidal": "378614651"
+},
+"deezer:2931480761": {
+"spotify": "12zVQFTn4PXXp6NxSn5jii",
+"tidal": "378614652"
+},
+"deezer:2931480771": {
+"spotify": "6kxFXZI0o7vMJLxxxp4aVL",
+"tidal": "378614653"
+},
+"deezer:2931480781": {
+"spotify": "0RCef9lnGpgbINufm1gONR",
+"tidal": "378614654"
+},
+"deezer:2931480791": {
+"spotify": "1r5iqbgf4dakVmQh1bBMan",
+"tidal": "378614655"
+},
+"deezer:2931480801": {
+"spotify": "1J3g1tso90U7Zqg0wq2MG1",
+"tidal": "378614656"
+},
+"deezer:2931480811": {
+"spotify": "0WcEDb6PYOdytG01EkBvRp",
+"tidal": "378614657"
+},
+"deezer:2931480821": {
+"amazon": "B0DBRV6JT1",
+"spotify": "5umAxrlhY1KVjGJNhbYzJR",
+"tidal": "378614658"
+},
+"deezer:2931480831": {
+"spotify": "6iE5z3zAhQFN30MIszvLEW",
+"tidal": "378614659"
+},
+"deezer:2931480841": {
+"spotify": "7qRoPcK4shzA8FkZzh2uf3",
+"tidal": "378614660"
 },
 "deezer:2932696561": {
 "amazon": "B0DC5G7L16",
@@ -154231,6 +156380,11 @@
 "spotify": "3opJ50GQwaQzUuol94vely",
 "tidal": "383474310"
 },
+"deezer:2966712761": {
+"amazon": "B0DFCTR3HD",
+"spotify": "4WrkXXQIBNjlaiBmbB2AAy",
+"tidal": "383735151"
+},
 "deezer:2966766111": {
 "amazon": "B0DFCZKHDZ",
 "spotify": "0rSFObeCiYeZAy0SOxEx9O",
@@ -155136,6 +157290,10 @@
 "spotify": "0NPO0TCF7Ct6LRETyvKj4e",
 "tidal": "386295139"
 },
+"deezer:2987152561": {
+"spotify": "3TT4Yxp2cv4e8mhTlAf0B2",
+"tidal": "386156179"
+},
 "deezer:2987901521": {
 "amazon": "B0DGLHX2LW",
 "spotify": "3BH5BVUcjAvPx7LsZBJPSU",
@@ -155235,6 +157393,10 @@
 "tidal": "386762618",
 "youtube": "0BAAWTapW7s",
 "ytmusic": "0BAAWTapW7s"
+},
+"deezer:2991603911": {
+"spotify": "0p0KWZO2pNkg9bVobj2PzQ",
+"tidal": "386687035"
 },
 "deezer:2992836201": {
 "amazon": "B0DGXQW6CZ",
@@ -155481,6 +157643,11 @@
 "spotify": "48H6QYPdtzUR95gBvU3QA8",
 "tidal": "387133714"
 },
+"deezer:2993879931": {
+"amazon": "B0DGYZFZTQ",
+"spotify": "3ZJ4CicUkGd6coACy1IrMe",
+"tidal": "387231239"
+},
 "deezer:2993887401": {
 "amazon": "B0DGW4QZST",
 "spotify": "63rZM7UbXsuhHresxIG2LB",
@@ -155654,12 +157821,81 @@
 "spotify": "6eYYhJyF94wbb8MWXrmulp",
 "tidal": "387202436"
 },
+"deezer:2994549201": {
+"spotify": "3e587QZ1evY6z5tDh9YN8Y",
+"tidal": "387373600"
+},
+"deezer:2994549211": {
+"amazon": "B0DH21FN97",
+"spotify": "0OJYZLeYSZXv9TYtVMesoa",
+"tidal": "387373601"
+},
+"deezer:2994549221": {
+"amazon": "B0DH2237DG",
+"spotify": "2j04Air2vtPKJvNMg01Ldu",
+"tidal": "387373602"
+},
+"deezer:2994549231": {
+"amazon": "B0DH1W5ZGH",
+"tidal": "387373603"
+},
+"deezer:2994549241": {
+"amazon": "B0DH1THR9W",
+"spotify": "2Z8MslZ3hcyXx2yDwXnbyr",
+"tidal": "387373604"
+},
+"deezer:2994549251": {
+"amazon": "B0DH1WPRWY",
+"spotify": "1vwHUQD491vlkx5tdLqvTf",
+"tidal": "387373605"
+},
+"deezer:2994549261": {
+"amazon": "B0DH29FPL4",
+"spotify": "57wKjbfkN9FXMpp3OeNQoC",
+"tidal": "387373606"
+},
+"deezer:2994549271": null,
 "deezer:2994549281": {
 "amazon": "B0DH25KQX9",
 "spotify": "7zTfYYRJaxQ4RfKaAFdlGc",
 "tidal": "387373608",
 "youtube": "fj3LLHACy_U",
 "ytmusic": "fj3LLHACy_U"
+},
+"deezer:2994549291": {
+"amazon": "B0DH27NPKK",
+"spotify": "6A9S2I4pYOwwDyR7JuVGom",
+"tidal": "387373609"
+},
+"deezer:2994549301": {
+"amazon": "B0DH1KH9Y6",
+"spotify": "1UerxYk9z7kW7ECoiU64lj",
+"tidal": "387373610"
+},
+"deezer:2994549311": {
+"amazon": "B0DH23B9WS",
+"spotify": "3O9Pt1Uzl0Q3MalpPUSJGI",
+"tidal": "387373611"
+},
+"deezer:2994549321": {
+"amazon": "B0DH27SK9F",
+"spotify": "7jwGvin3aJorDFO6eDooqF",
+"tidal": "387373612"
+},
+"deezer:2994549331": {
+"amazon": "B0DH1VQ5WN",
+"spotify": "4lIRcF9W0XvIRQHiPcAxZ5",
+"tidal": "387373613"
+},
+"deezer:2994549341": {
+"amazon": "B0DH22WPDC",
+"spotify": "5rnIREAG6KURjYRJAnwKwG",
+"tidal": "387373614"
+},
+"deezer:2994549351": {
+"amazon": "B0DH227P94",
+"spotify": "0tZKGGc3Y9OCDRdvq5yAuO",
+"tidal": "387373615"
 },
 "deezer:2994925821": {
 "amazon": "B0DGVBMGSQ",
@@ -156190,6 +158426,70 @@
 "youtube": "8k07GMNCDfY",
 "ytmusic": "8k07GMNCDfY"
 },
+"deezer:3001324291": {
+"amazon": "B0DHFMJV8P",
+"spotify": "2mOo7uStEArqllkrcfAfuY",
+"tidal": "388197676"
+},
+"deezer:3001324301": {
+"amazon": "B0DHFR3X3Q",
+"spotify": "4lGhV73XsLjGkUDL48lXOw",
+"tidal": "388197677"
+},
+"deezer:3001324311": {
+"amazon": "B0DHFM9BDW",
+"spotify": "4x3vFUi2trdmgmRXcpUF46",
+"tidal": "388197678"
+},
+"deezer:3001324321": {
+"amazon": "B0DHFQYD5R",
+"spotify": "7mGXXQZ9zRIKVaUBr9Q47g",
+"tidal": "388197679"
+},
+"deezer:3001324331": {
+"amazon": "B0DHFS5GPG",
+"spotify": "0dvnxAp56wvQCaDdXRhWxH",
+"tidal": "388197680"
+},
+"deezer:3001324341": {
+"amazon": "B0DHFLP2K1",
+"spotify": "3fGSSHAPxDWvq6UhIy6j8q",
+"tidal": "388197681"
+},
+"deezer:3001324351": {
+"amazon": "B0DHFXFDY9",
+"spotify": "7gcfNvsaUwFUiyMpvmTGo5",
+"tidal": "388197682"
+},
+"deezer:3001324361": {
+"amazon": "B0DHFM9NVF",
+"spotify": "7GFRwIdzNwV46Covd93rma",
+"tidal": "388197683"
+},
+"deezer:3001324371": {
+"amazon": "B0DHFVVCCQ",
+"spotify": "4KWNfYFcZSeO3vl3gIPldI",
+"tidal": "388197684"
+},
+"deezer:3001324381": {
+"spotify": "5fHEzFttAZ9JTff9m3wKmA",
+"tidal": "388197685"
+},
+"deezer:3001324391": {
+"amazon": "B0DHFS1XW7",
+"spotify": "0poHqh5NXDzWCY9ZocyxSS",
+"tidal": "388197686"
+},
+"deezer:3001324401": {
+"amazon": "B0DHFVZ85Z",
+"spotify": "72BVDR6R2QOf6Z7B7LOsgs",
+"tidal": "388197687"
+},
+"deezer:3001324411": {
+"amazon": "B0DHFMKG4M",
+"spotify": "5VP94UKvnwxxek7RaYCU0Q",
+"tidal": "334830475"
+},
 "deezer:3001345891": {
 "amazon": "B0DHFCY74M",
 "spotify": "66gDyu7lPQL6jkkSGUdn9H",
@@ -156279,12 +158579,68 @@
 "youtube": "0sbUnNEvmIQ",
 "ytmusic": "0sbUnNEvmIQ"
 },
+"deezer:3003150401": {
+"amazon": "B0DHHWF46M",
+"spotify": "1G4MSkxPCu1cmhS4KkyFMB",
+"tidal": "388414577"
+},
+"deezer:3003150411": null,
+"deezer:3003150421": {
+"amazon": "B0DHHPWM9S",
+"spotify": "1MCczhJEy3Ka0m7eBXlI3M",
+"tidal": "388414580"
+},
+"deezer:3003150431": {
+"amazon": "B0DHJ4HYH1",
+"spotify": "0CU7MhGkhNaD5ier4wlCbV",
+"tidal": "388414581"
+},
+"deezer:3003150441": {
+"amazon": "B0DHHNTMFH",
+"spotify": "52isg0dAeUS9utorHGxY4u",
+"tidal": "388414582"
+},
+"deezer:3003150451": {
+"amazon": "B0DHJ7DP25",
+"spotify": "6JjrO6SShxjtuOwPLB3YEn",
+"tidal": "388414583"
+},
+"deezer:3003150461": {
+"amazon": "B0DHHW8HYC",
+"spotify": "1evAzrlTBbgshym8DR5Xkt",
+"tidal": "388414584"
+},
+"deezer:3003150471": {
+"amazon": "B0DHHPZGZZ",
+"spotify": "6bLXA4vQABLxX5Ctr33ku7",
+"tidal": "388414585"
+},
+"deezer:3003150481": {
+"amazon": "B0DHHW4J9Y",
+"spotify": "4ta0NtI884xmuxK86xDbcf",
+"tidal": "388414587"
+},
+"deezer:3003150491": {
+"amazon": "B0DHHQGCX2",
+"spotify": "2D5HHlUe9Lfn4vp0p0i6HW",
+"tidal": "388414588"
+},
+"deezer:3003150501": {
+"amazon": "B0DHJ2TYCB",
+"spotify": "1OHCgTuGIUQm5NXJdewm3G",
+"tidal": "388414589"
+},
 "deezer:3003150511": {
 "amazon": "B0DHHW66XN",
 "spotify": "3PKn2p16Hn9s25RSZY433x",
 "tidal": "388414590",
 "youtube": "uPOSJYL7cgk",
 "ytmusic": "uPOSJYL7cgk"
+},
+"deezer:3003150521": {
+"amazon": "B0DHJGHVHZ",
+"spotify": "5f8Qk2gtrsnULj0lkcMmpf",
+"tidal": "388414591"
 },
 "deezer:3003269731": {
 "amazon": "B0DHHWKRCQ",
@@ -156435,6 +158791,91 @@
 "youtube": "uLK6FXIQ6lY",
 "ytmusic": "uLK6FXIQ6lY"
 },
+"deezer:3012564581": {
+"amazon": "B0DHSXZ47T",
+"spotify": "0X4BKEL3XwbjWr1VfzRSTc",
+"tidal": "389024526"
+},
+"deezer:3012564591": {
+"amazon": "B0DTY5NNPD",
+"spotify": "0EDy9a9Ad9tantXuZSyK50",
+"tidal": "389024527"
+},
+"deezer:3012564601": {
+"amazon": "B07DQN8YWG",
+"spotify": "6cdrIawMp77YncKevJzLK6",
+"tidal": "389024528"
+},
+"deezer:3012564611": {
+"amazon": "B0DHSYWT4C",
+"spotify": "6hAITJTtfALagORdS3dxDV",
+"tidal": "389024529"
+},
+"deezer:3012564621": {
+"amazon": "B0848G28LK",
+"spotify": "7LfIUUAJ8epkDEjf14buk3",
+"tidal": "389024530"
+},
+"deezer:3012564631": {
+"amazon": "B0DHSXWT3W",
+"spotify": "0rgP9QlwUb3rS3vj9kPoMV",
+"tidal": "389024532"
+},
+"deezer:3012564641": {
+"amazon": "B0DHSXS3FH",
+"spotify": "2nx82KcvKlSf0zYa0Jcr0G",
+"tidal": "389024533"
+},
+"deezer:3012564651": {
+"amazon": "B0DHSYVGXJ",
+"spotify": "4rNfTYVJqFSQlEXVWh2KJu",
+"tidal": "389024534"
+},
+"deezer:3012564661": {
+"amazon": "B0DHSXDYG6",
+"spotify": "1PBaiivyopXPRwwgmM0YRj",
+"tidal": "389024535"
+},
+"deezer:3012564671": {
+"amazon": "B0DHSZ9XWF",
+"spotify": "1HIw8Gvo6u6JzwXSaCUy1D",
+"tidal": "389024536"
+},
+"deezer:3012564681": {
+"amazon": "B0DHT1HF3X",
+"spotify": "1m0A37IC9Ax3KLyZwa0zXJ",
+"tidal": "389024537"
+},
+"deezer:3012564691": {
+"amazon": "B0848HXQB8",
+"spotify": "7vIXg9fSKcwHDNjm8nDYvt",
+"tidal": "389024538"
+},
+"deezer:3012564701": {
+"amazon": "B0DHT1167T",
+"spotify": "1Yv3esjSF9wDbSpkKWyIIf",
+"tidal": "389024539"
+},
+"deezer:3012564711": {
+"amazon": "B0DHT11M91",
+"spotify": "2BLoIql70cIcDqqTDksbzv",
+"tidal": "389024540"
+},
+"deezer:3012564721": {
+"amazon": "B0DHSW478R",
+"spotify": "45D9TQIHYC9LuIfVFssxcT",
+"tidal": "389024541"
+},
+"deezer:3012564731": {
+"amazon": "B0DHSXFZPM",
+"spotify": "5gH2iFDVnXBF902W8GqIO3",
+"tidal": "389024542"
+},
+"deezer:3012564741": {
+"amazon": "B0DHSY9HRF",
+"spotify": "4j8vq4mXvXzUboHvBn9KBh",
+"tidal": "389024543"
+},
 "deezer:3012564751": {
 "amazon": "B0DHSXNVQ8",
 "spotify": "0vGozDBzxc1t491MLxwXjQ",
@@ -156545,6 +158986,76 @@
 "tidal": "389023338",
 "youtube": "gKlWGlW6Hbc",
 "ytmusic": "gKlWGlW6Hbc"
+},
+"deezer:3012604781": {
+"amazon": "B0DHSZ61WM",
+"spotify": "0RozSdk5z4z7AjCZOO8yDS",
+"tidal": "389024504"
+},
+"deezer:3012604791": {
+"amazon": "B0DHSXVYV5",
+"spotify": "3OHFs2Ci6YSjSsvj1yhAJT",
+"tidal": "389024505"
+},
+"deezer:3012604801": {
+"amazon": "B0DHT16866",
+"spotify": "2SlYQf4WATQ9zA2NW6DXkp",
+"tidal": "389024506"
+},
+"deezer:3012604811": {
+"amazon": "B0DHSXHPX9",
+"spotify": "3kDFmmU7Z1fFg3UUXYAhJ8",
+"tidal": "389024508"
+},
+"deezer:3012604821": {
+"amazon": "B0DHSZ6DHD",
+"spotify": "1y0ZoSMTfS11FYyilu1Mid",
+"tidal": "389024511"
+},
+"deezer:3012604831": {
+"amazon": "B0DHSY47F3",
+"spotify": "1zSjY5BSl04e43NgAXe6dq",
+"tidal": "389024513"
+},
+"deezer:3012604841": {
+"amazon": "B0DHSXD79N",
+"spotify": "26fA410XrPuX38g4y26r1k",
+"tidal": "389024514"
+},
+"deezer:3012604851": {
+"amazon": "B0DHSXLPS7",
+"spotify": "2PkHjknOEZCnFMRgsvR3iu",
+"tidal": "389024515"
+},
+"deezer:3012604861": {
+"amazon": "B0DHSXNG2L",
+"spotify": "2JR8nHPgOr4KuNZiylIYXT",
+"tidal": "389024516"
+},
+"deezer:3012604871": {
+"amazon": "B0DHSXRZZF",
+"spotify": "7aatfATf3SPY9PJrP3otvJ",
+"tidal": "389024517"
+},
+"deezer:3012604881": {
+"amazon": "B0DHSYWT43",
+"spotify": "2aatsK8BB9EL1ozeBuWXj3",
+"tidal": "389024518"
+},
+"deezer:3012604891": {
+"amazon": "B0DHT256TW",
+"spotify": "44IXA1OSNQYgYQWy8WMLID",
+"tidal": "389024519"
+},
+"deezer:3012604901": {
+"amazon": "B0DHSW86YJ",
+"spotify": "57R4V50J1E60TqdY2TO03A",
+"tidal": "389024520"
+},
+"deezer:3012604911": {
+"amazon": "B0DHT1H7H9",
+"spotify": "4SELBUIhrMaMWbrJtpLYXG",
+"tidal": "389024521"
 },
 "deezer:3012951231": {
 "amazon": "B0DHTBPSBW",
@@ -156861,6 +159372,10 @@
 "tidal": "390578411",
 "youtube": "RRmi3f-s7k4",
 "ytmusic": "RRmi3f-s7k4"
+},
+"deezer:3026476581": {
+"spotify": "1qdjpYUqguNxXOxmpZEvyp",
+"tidal": "390027196"
 },
 "deezer:3026692141": {
 "spotify": "4TIYdUzYf3g2fwZCd8sRWk",
@@ -157334,12 +159849,56 @@
 "spotify": "1TfP1Y8eqNazi3IcMngtpL",
 "tidal": "392051793"
 },
+"deezer:3036804221": {
+"amazon": "B0DJQ3XQ5D",
+"spotify": "5vWDTFs8zbMX2VYZnzR2Mg",
+"tidal": "392151705"
+},
+"deezer:3036804231": {
+"amazon": "B0DJQ4FPHS",
+"spotify": "0F0tgSwU7W9ZJCpLxyxt1v",
+"tidal": "392151706",
+"youtube": "1PwsJIi__mo",
+"ytmusic": "1PwsJIi__mo"
+},
+"deezer:3036804241": {
+"amazon": "B0DJQ2FRKH",
+"spotify": "20J7vJlD0iH1ndhPJOQebs",
+"tidal": "392148134",
+"youtube": "h9_orAhp6GM",
+"ytmusic": "h9_orAhp6GM"
+},
+"deezer:3036804251": {
+"amazon": "B0DJQ5164Q",
+"spotify": "1dLtnMYZ3GNbjoHb0D2wn6",
+"tidal": "392151709",
+"youtube": "TXdia4fcgR0",
+"ytmusic": "TXdia4fcgR0"
+},
 "deezer:3036804261": {
 "amazon": "B0DJQ3G8V1",
 "spotify": "3rHbnKOOUUFC3xTEPncaH0",
 "tidal": "392151712",
 "youtube": "-wHFPfnR-A4",
 "ytmusic": "-wHFPfnR-A4"
+},
+"deezer:3036804271": {
+"amazon": "B0DJQ3NCDT",
+"spotify": "3QzUyhqjafNZtnrcTLr1e5",
+"tidal": "392151714",
+"youtube": "63GS3yXjCaE",
+"ytmusic": "63GS3yXjCaE"
+},
+"deezer:3036804281": null,
+"deezer:3036804291": {
+"amazon": "B0DJQ4BC4X",
+"spotify": "5n4NtBW2oqontChtTGkhWw",
+"tidal": "392151718"
+},
+"deezer:3036804301": {
+"amazon": "B0DJQ51TJZ",
+"spotify": "6cgvucAoZDapLqzAB5KHrB",
+"tidal": "392151720"
 },
 "deezer:3037700611": {
 "spotify": "7osk931j4Jej3CA6kVY2ep",
@@ -158364,6 +160923,11 @@
 "tidal": "396983602",
 "youtube": "EaqqcJulB9g",
 "ytmusic": "EaqqcJulB9g"
+},
+"deezer:3069314371": {
+"amazon": "B0DLHXZHW8",
+"spotify": "7Kpb3CAHdEaJe6zm5utucF",
+"tidal": "396765094"
 },
 "deezer:3069617511": {
 "amazon": "B0DLNW6MFN",
@@ -159570,6 +162134,11 @@
 "spotify": "26vKyCh5B8Ca9bQAmDj2TC",
 "tidal": "400776612"
 },
+"deezer:3102037281": {
+"amazon": "B0DP3PHQJ3",
+"spotify": "4KDJrCLpCAuxcaefoEnGPg",
+"tidal": "402062879"
+},
 "deezer:3102047621": {
 "amazon": "B0DNN2KF41",
 "spotify": "6v2sgKTfTw0ygmXlIHjp08",
@@ -159817,6 +162386,45 @@
 "spotify": "4lgx8TkgzGs7YTyV9xpoIB",
 "tidal": "403316910"
 },
+"deezer:3123565081": {
+"spotify": "5WLHQrWFVM4frAFfwUuWbs",
+"tidal": "403236378",
+"youtube": "xobO0BkN5-k",
+"ytmusic": "xobO0BkN5-k"
+},
+"deezer:3123565091": {
+"spotify": "6ygEi4ZCZ48aFI5VdG3Btl",
+"tidal": "403236379"
+},
+"deezer:3123565101": {
+"spotify": "7pZgfUx64YqqZaxbOvprmq",
+"tidal": "403236380"
+},
+"deezer:3123565111": {
+"spotify": "3UjeZMUvR2dP5jSzFCbCYR",
+"tidal": "403236381"
+},
+"deezer:3123565121": {
+"spotify": "7yvUDptrxxEh9JwbOBA89S",
+"tidal": "403236382"
+},
+"deezer:3123565131": {
+"spotify": "5G5HhjcTnD9OD5pG2WbvNk",
+"tidal": "403236383"
+},
+"deezer:3123565141": {
+"spotify": "0nG3Gcw4pyVzKd1KXLSMOC",
+"tidal": "403236384"
+},
+"deezer:3123565151": {
+"spotify": "1IECJpWbsTGG5o7TpTr7uD",
+"tidal": "403236385"
+},
+"deezer:3123565161": {
+"spotify": "22wJpTJvNqdQ2cY5Kb6uKB",
+"tidal": "403236386"
+},
+"deezer:3123565171": null,
 "deezer:3123841081": {
 "amazon": "B0DPHT4PPR",
 "spotify": "2MHum1vygj7RfGXau2znLC",
@@ -159972,10 +162580,54 @@
 "spotify": "0aBjctqRVVDaErbmP2Ia5M",
 "tidal": "404154157"
 },
+"deezer:3130334961": {
+"amazon": "B0DPR7YSC4",
+"tidal": "404213565"
+},
+"deezer:3130334971": {
+"amazon": "B0DPRBRL6T",
+"spotify": "4xZdbse4dPXNqIPz6fRyH9",
+"tidal": "404213566"
+},
+"deezer:3130334991": {
+"amazon": "B0DPRBKCFD",
+"spotify": "2buSaB9wb3eOx4s03n7QiC",
+"tidal": "404213567"
+},
+"deezer:3130335001": {
+"amazon": "B0DPR92NJ4",
+"spotify": "6yMo6PfLYTZsL3hGEkChq3",
+"tidal": "404213568"
+},
 "deezer:3130335011": {
 "amazon": "B0DPR97BRD",
 "spotify": "2YfQFfy4kqtX6RLuqtmC54",
 "tidal": "404213569"
+},
+"deezer:3130335021": {
+"amazon": "B0DPR9C2NL",
+"spotify": "0iWy9yByK6iLNB7mLikYn6",
+"tidal": "404213570"
+},
+"deezer:3130335031": {
+"amazon": "B0DPR8ZDFD",
+"spotify": "6mPS4RHt0RrzZQSG1b5chl",
+"tidal": "404213571"
+},
+"deezer:3130335041": {
+"amazon": "B0DPR9S1TD",
+"spotify": "29BYWMApMn0YGVnHttjhds",
+"tidal": "404213572"
+},
+"deezer:3130335051": {
+"amazon": "B0DPR8Z5SP",
+"spotify": "1lxhbSRZWXWCCSjoNOna7B",
+"tidal": "404213573"
+},
+"deezer:3130335061": {
+"amazon": "B0DPR8QHDT",
+"spotify": "45AhBLBaqkF2CZYgBzA2Ez",
+"tidal": "404213574"
 },
 "deezer:3130671581": {
 "amazon": "B0DPNWGZ3T",
@@ -160185,6 +162837,11 @@
 "spotify": "2svJzDYHY46M0Y1OW9EgMz",
 "tidal": "283052199"
 },
+"deezer:3132787151": {
+"amazon": "B0DPV966ZN",
+"spotify": "6xgenFAjkdeE4DBhlFpLbr",
+"tidal": "404470965"
+},
 "deezer:3133090321": {
 "amazon": "B0DV3JKWY1",
 "spotify": "0ikmSAUIembaZSv7b8jxlK",
@@ -160363,6 +163020,16 @@
 "tidal": "404763420",
 "youtube": "Pd-2k3UM-Q8",
 "ytmusic": "Pd-2k3UM-Q8"
+},
+"deezer:3134877391": {
+"amazon": "B0DPY1LT3F",
+"spotify": "3IjIgykkV8aYQBz7PXMUpY",
+"tidal": "404737347"
+},
+"deezer:3134877431": {
+"amazon": "B0DPY19ZGD",
+"spotify": "2HNvdh3sjz0JCIzFGAT7p8",
+"tidal": "404735090"
 },
 "deezer:3135822531": {
 "amazon": "B0DPT4QHWV",
@@ -161200,10 +163867,149 @@
 "spotify": "1IDqN2vD8vEgKIRacxykyF",
 "tidal": "407398318"
 },
+"deezer:3153885321": {
+"amazon": "B0DQWSHH5Z",
+"spotify": "4gZBZvr1jXQyEAOq0ueeUk",
+"tidal": "406900463"
+},
+"deezer:3154018921": {
+"spotify": "5qXuwPFQPAinxesQU9T4LI",
+"tidal": "406872267"
+},
+"deezer:3154018931": {
+"spotify": "6sdmpyVZGH8EGOFlfT16bi",
+"tidal": "406872268"
+},
+"deezer:3154018941": {
+"spotify": "06z9A659SqkzqBBqgLUgsj",
+"tidal": "406872269"
+},
+"deezer:3154018951": {
+"amazon": "B0DQYSQD4C",
+"spotify": "6xPTvWMmZxd1PWoMGW15i2",
+"tidal": "406872270"
+},
+"deezer:3154018961": {
+"amazon": "B0DQYRXCDB",
+"spotify": "4e0gQALP50nrBGd13mKkHj",
+"tidal": "406872271"
+},
+"deezer:3154018971": {
+"spotify": "2iaDvRoOJyeKvO1SVDlVuN",
+"tidal": "406872272"
+},
+"deezer:3154018981": {
+"spotify": "7uVFABSbx11qNeRrxnoTBH",
+"tidal": "406872273"
+},
+"deezer:3154018991": {
+"amazon": "B09X4MTLH7",
+"spotify": "1QOJC77RbHsuq7AqiZ08Z6",
+"tidal": "406872274"
+},
 "deezer:3154726301": {
 "amazon": "B0DR32WQ21",
 "spotify": "56vxJ2QzXFTpTXxWxLlQpp",
 "tidal": "407051737"
+},
+"deezer:3154975051": {
+"amazon": "B0DRWBC2BF",
+"spotify": "7BRvVid68t4OeKVjNNzRA5",
+"tidal": "407399635"
+},
+"deezer:3154975061": {
+"spotify": "5TtUtd1AZ2viZfYj00gCgs",
+"tidal": "407399636"
+},
+"deezer:3154975071": {
+"amazon": "B0DRWCRB9B",
+"spotify": "0rQFyK4BGB5bnvOz1zJuUH",
+"tidal": "407399637"
+},
+"deezer:3154975081": {
+"amazon": "B0DRWBFGDC",
+"spotify": "4Tl7OXw5eAsQVBRor7xVmC",
+"tidal": "407399638"
+},
+"deezer:3154975091": {
+"amazon": "B0DRW8MG5C",
+"spotify": "5i7T7Td3wyCE8x4i2OE3mS",
+"tidal": "407399639"
+},
+"deezer:3154975101": {
+"amazon": "B0DRW9MFXS",
+"spotify": "3P17Pr7n49GN4hmPs5nnAZ",
+"tidal": "407399640"
+},
+"deezer:3154975111": {
+"spotify": "6Ppw76oQwxhTOkJFElPtrY",
+"tidal": "407399641"
+},
+"deezer:3154975121": {
+"spotify": "6nLdgoVfIJuNO1ciOLnryG",
+"tidal": "407399642"
+},
+"deezer:3154975131": {
+"amazon": "B0DRWBRCQ2",
+"spotify": "2NPIltxT7kKUEN0VRpEWvh",
+"tidal": "407399643"
+},
+"deezer:3154975151": {
+"amazon": "B0DRWDHXR7",
+"spotify": "0gFIpMKoFk0pY0mDfv9MQh",
+"tidal": "407399645"
+},
+"deezer:3154975161": {
+"amazon": "B0DRWB8T4C",
+"spotify": "5R0WpNjg0ynpl9Eu21aLi5",
+"tidal": "407399646"
+},
+"deezer:3154975171": {
+"amazon": "B0DRWCXLPR",
+"spotify": "01wGixp0UvnyaoYioINpGW",
+"tidal": "407399647"
+},
+"deezer:3154975181": {
+"amazon": "B0DRW9V6SM",
+"spotify": "4JCzKhrWAA73WUdGDnzrb2",
+"tidal": "407399648"
+},
+"deezer:3154975191": {
+"amazon": "B0DRWB947Z",
+"spotify": "2bNXOw0ZKqhaAPxQu5QQzT",
+"tidal": "407399649"
+},
+"deezer:3154975211": {
+"amazon": "B0DRW8LF25",
+"spotify": "3BiTBX7LHveoD7dvOxE5xx",
+"tidal": "407399651"
+},
+"deezer:3154975221": {
+"amazon": "B0DRWBHS1C",
+"spotify": "4H1Wodb1edmtMAUuGU3VP5",
+"tidal": "407399652",
+"youtube": "pmKBd1ZbWwI",
+"ytmusic": "pmKBd1ZbWwI"
+},
+"deezer:3154975231": {
+"amazon": "B0DRWB539V",
+"spotify": "5t17AWbNXvA57kstVV5jbI",
+"tidal": "407399653"
+},
+"deezer:3154975241": {
+"amazon": "B0DRWCHGRV",
+"spotify": "0YbQMSEFyJISLZc8cAxzgX",
+"tidal": "407399654"
+},
+"deezer:3154975251": {
+"amazon": "B0DRWBY3DQ",
+"spotify": "2tuLdzwAgnWoZp1JUzVSxu",
+"tidal": "407399655"
+},
+"deezer:3154975261": {
+"amazon": "B0DRWBXM8N",
+"spotify": "7w7oJTbbVVVMX6VvNArj3j",
+"tidal": "407399656"
 },
 "deezer:3155497261": {
 "amazon": "B0DR4BMW2B",
@@ -161330,6 +164136,11 @@
 "amazon": "B0DRJL4MR4",
 "spotify": "3fiLfPLq3GWdPEGsBEiLeM",
 "tidal": "408050024"
+},
+"deezer:3159798151": {
+"amazon": "B0DRGPY2L3",
+"spotify": "5LZkWqO6BL7p1YmQC3qFU0",
+"tidal": "407946262"
 },
 "deezer:3160401171": {},
 "deezer:3160401181": {
@@ -161671,6 +164482,11 @@
 "tidal": "409392138",
 "youtube": "Zx3xz-C66Eo",
 "ytmusic": "Zx3xz-C66Eo"
+},
+"deezer:3171470741": {
+"amazon": "B0DS9G81SY",
+"spotify": "4zqOQtJi2hzdEYIGAvsZiz",
+"tidal": "409357741"
 },
 "deezer:3171778091": {
 "amazon": "B0DSBZDMQV",
@@ -162194,6 +165010,11 @@
 "amazon": "B0DTPFR614",
 "spotify": "1b11XTxXg3cZwCB4Oj1dSg",
 "tidal": "413090451"
+},
+"deezer:3197660561": {
+"amazon": "B0DTQ12MK5",
+"spotify": "7vTamefREhovLUFD5LOerS",
+"tidal": "413117978"
 },
 "deezer:3197670181": {
 "amazon": "B0DTPTBQDL",
@@ -162882,6 +165703,10 @@
 "youtube": "cikWzSyF49c",
 "ytmusic": "cikWzSyF49c"
 },
+"deezer:3209166651": {
+"spotify": "2FiwYOFVyDxIE1tkgvOBgz",
+"tidal": "414682122"
+},
 "deezer:3209235381": {
 "amazon": "B0DVGXTTCN",
 "spotify": "2yKtFF0zr4H9d8G8VzNLF1",
@@ -163070,6 +165895,10 @@
 "youtube": "1qhbc994inE",
 "ytmusic": "1qhbc994inE"
 },
+"deezer:3210805901": {
+"spotify": "4c6gOUJkpEK9at0Bf2npFZ",
+"tidal": "414874100"
+},
 "deezer:3210996961": {
 "amazon": "B0DVLV6R8C",
 "spotify": "1gRXMdTnI69WZ3tkfi4Xjd",
@@ -163143,6 +165972,15 @@
 "spotify": "1UcACTIXYR7eQBD6ZOoF9w",
 "tidal": "415144973"
 },
+"deezer:3213139901": {
+"spotify": "2Sh7vvS6zbD6M9q0JS1Hym",
+"tidal": "415145058"
+},
+"deezer:3213253681": {
+"amazon": "B0DVW24D99",
+"spotify": "4iQ3WCuL4tKVOb4PBZtHgi",
+"tidal": "415164539"
+},
 "deezer:3213276511": {
 "amazon": "B0DVQ1W5QJ",
 "spotify": "6sAUVCNn7IrO5Gp3ZgpDWY",
@@ -163198,6 +166036,16 @@
 "tidal": "415173370",
 "youtube": "vhGZJdnN4UU",
 "ytmusic": "vhGZJdnN4UU"
+},
+"deezer:3213304191": {
+"amazon": "B0DVWS7LKH",
+"spotify": "3vZlANIQhhah6H8cZEuCAK",
+"tidal": "415174284"
+},
+"deezer:3213304221": {
+"amazon": "B0DVWF8HQJ",
+"spotify": "2qQm5LPvuclV83wr9VEwod",
+"tidal": "415174272"
 },
 "deezer:3213949261": {
 "amazon": "B0DVRB7SCL",
@@ -163684,6 +166532,10 @@
 "youtube": "jC_saa6i4RQ",
 "ytmusic": "jC_saa6i4RQ"
 },
+"deezer:3224404151": {
+"spotify": "6SuPUiQiq6vzsnZ0riDagR",
+"tidal": "416782733"
+},
 "deezer:3224415821": {
 "amazon": "B0DWH62GND",
 "spotify": "23hIJvubxX0WUmrq7EHUeb",
@@ -163722,6 +166574,10 @@
 "amazon": "B0DWT1W9C1",
 "spotify": "3zLQe8ftiwIAJrEVBF8ASE",
 "tidal": "417302270"
+},
+"deezer:3228512681": {
+"spotify": "37BE4RFpJqb9GkFXO7Pp2F",
+"tidal": "417300128"
 },
 "deezer:3230315251": {
 "amazon": "B0DWXSD1G9",
@@ -163813,6 +166669,21 @@
 "amazon": "B0DWYMQZ2G",
 "spotify": "79nN5w3VTwPp1Qu0H9oIk3",
 "tidal": "417715544"
+},
+"deezer:3231651061": {
+"amazon": "B0DX145W2G",
+"spotify": "2Uh5CHi95TBVJPc0mCgEaM",
+"tidal": "417662247"
+},
+"deezer:3231651071": {
+"amazon": "B0DWZTHPRP",
+"spotify": "2B4Q15e0phMUHeXgkVOSAN",
+"tidal": "417662248"
+},
+"deezer:3231651081": {
+"amazon": "B0DWZTZVZC",
+"spotify": "0xQpnkfffDY4hCFZYPRkzB",
+"tidal": "417660834"
 },
 "deezer:3231671831": {
 "amazon": "B0DWV2W9X2",
@@ -164014,6 +166885,11 @@
 "tidal": "418012825",
 "youtube": "WZBJgXUs3ig",
 "ytmusic": "WZBJgXUs3ig"
+},
+"deezer:3237479431": {
+"amazon": "B0DXFSZMG1",
+"spotify": "4QWC47PkiHFuV1s41TtqXw",
+"tidal": "418432459"
 },
 "deezer:3237582621": {
 "amazon": "B0DXFQXNTZ",
@@ -165618,6 +168494,10 @@
 "spotify": "3lpcpoUjzjnWjbjUvtSmzL",
 "tidal": "419193647"
 },
+"deezer:3242663321": {
+"amazon": "B0DXVLX9GH",
+"spotify": "6gmyZmcxiLJjWJTAbmtU0Z"
+},
 "deezer:3242681351": {
 "amazon": "B0DXVGY4TR",
 "spotify": "3OVPWQbm8WycNCHX4NshGD",
@@ -165629,6 +168509,11 @@
 "tidal": "419188673",
 "youtube": "cxWEHb5IQxg",
 "ytmusic": "cxWEHb5IQxg"
+},
+"deezer:3244038871": {
+"amazon": "B0DXZT5TSL",
+"spotify": "0p4cTIhCGhIJXgCze9Aui7",
+"tidal": "419364437"
 },
 "deezer:3244332591": {
 "amazon": "B0DY1BHQ8K",
@@ -167067,6 +169952,16 @@
 "spotify": "7CrFDCPM7ZxNmlwmgxzukE",
 "tidal": "423374733"
 },
+"deezer:3274509921": {
+"amazon": "B0F12BV4W3",
+"spotify": "0efg1lQz4GBnPeBPabr9DG",
+"tidal": "423177033"
+},
+"deezer:3274544341": {
+"amazon": "B0F12C7WWH",
+"spotify": "1ytUAmyzMvyON6JFvstjtL",
+"tidal": "423181449"
+},
 "deezer:3275274431": {
 "amazon": "B0F1996WBP",
 "spotify": "6kwOeRSPZnIsiP9lvnD0mu",
@@ -167457,6 +170352,11 @@
 "youtube": "1ZnayWdnwV0",
 "ytmusic": "1ZnayWdnwV0"
 },
+"deezer:3282718721": {
+"amazon": "B0F1TC7VXH",
+"spotify": "4K6UVK5Szxh0wx41tITppj",
+"tidal": "424887130"
+},
 "deezer:3283860871": {
 "amazon": "B0F1TSVFX2",
 "spotify": "1PIFPtvZEOSXivIyTNzMGr",
@@ -167709,6 +170609,11 @@
 "tidal": "425589379",
 "youtube": "T69xlmQgc4E",
 "ytmusic": "T69xlmQgc4E"
+},
+"deezer:3289953611": {
+"amazon": "B0F25VTF1Y",
+"spotify": "0tMbOEpoJRPopkaDubIlsb",
+"tidal": "425589047"
 },
 "deezer:3290753491": {
 "amazon": "B0F278VFFB",
@@ -168514,6 +171419,13 @@
 "tidal": "555014191",
 "youtube": "EWz37kN9jJ0",
 "ytmusic": "EWz37kN9jJ0"
+},
+"deezer:3314285311": {
+"amazon": "B0F3ZPMM1Q",
+"spotify": "011q4BWUlBRzNBlWGTFa5Q",
+"tidal": "428689937",
+"youtube": "tb44DHVPyFk",
+"ytmusic": "tb44DHVPyFk"
 },
 "deezer:3314733021": {
 "amazon": "B0F42RZLTC",
@@ -169615,6 +172527,12 @@
 "youtube": "iYVtLTLfpno",
 "ytmusic": "iYVtLTLfpno"
 },
+"deezer:3331741411": {
+"spotify": "7E9qNW3L5Psuj99TEPkUjJ",
+"tidal": "431049966",
+"youtube": "3GycEd69ne8",
+"ytmusic": "3GycEd69ne8"
+},
 "deezer:3331794421": {
 "amazon": "B0F5N6CJ57",
 "spotify": "5rhJGs0ghFApt4nDVMH6x1",
@@ -170431,6 +173349,10 @@
 "youtube": "SVy7Ub5iNlo",
 "ytmusic": "SVy7Ub5iNlo"
 },
+"deezer:3361422051": {
+"spotify": "0kp4S3msYUxrgN6K2QRBhC",
+"tidal": "435187463"
+},
 "deezer:3362078991": {
 "amazon": "B0F89D44YN",
 "spotify": "63vJqzT9seCg68jZvglzAJ",
@@ -170791,6 +173713,10 @@
 "spotify": "2MdVZNrW0ij4mf7ouK4t67",
 "tidal": "436919901"
 },
+"deezer:3375750461": {
+"spotify": "7gB5x3pRJIItVqgHhPAIlW",
+"tidal": "437014016"
+},
 "deezer:3375777831": {
 "amazon": "B0F99NPM2L",
 "spotify": "35kDFuuISOVTcgZn71Zaqp",
@@ -170920,6 +173846,11 @@
 "tidal": "437217780",
 "youtube": "Ih0g_o7jXf8",
 "ytmusic": "Ih0g_o7jXf8"
+},
+"deezer:3377897391": {
+"amazon": "B0F9FXLMV7",
+"spotify": "1C0iOHgmq4SaTHFZ4AUHF5",
+"tidal": "437292831"
 },
 "deezer:3377980681": {
 "amazon": "B0F9FVM1N4",
@@ -171304,6 +174235,10 @@
 "amazon": "B0F9Z4VT3X",
 "spotify": "4jH4nLvpDEFAv9XFwPoJzx",
 "tidal": "439073979"
+},
+"deezer:3387536891": {
+"spotify": "3Xrr3mkmON6lWfk6XhI5Fw",
+"tidal": "438558972"
 },
 "deezer:3388090371": {
 "amazon": "B0F88N623H",
@@ -172995,6 +175930,10 @@
 "youtube": "By2tKoApFMI",
 "ytmusic": "By2tKoApFMI"
 },
+"deezer:3412791741": {
+"spotify": "4gH2hqNqY8MBF8jS8KLA25",
+"tidal": "441859034"
+},
 "deezer:3412942791": {
 "amazon": "B0FD3V2HKQ",
 "spotify": "3TGi3BKFRY6pOkqpPGLpma",
@@ -173066,6 +176005,7 @@
 "spotify": "5kSdBHqMgmWZJ5cJRSUlh9",
 "tidal": "442202340"
 },
+"deezer:3415409901": null,
 "deezer:3415920871": {
 "amazon": "B0F9B1FMVF",
 "spotify": "6I8ZWJfYaraKxKn8DjUQtX",
@@ -173721,6 +176661,11 @@
 "youtube": "kXFUdZIHAzY",
 "ytmusic": "kXFUdZIHAzY"
 },
+"deezer:3426094071": {
+"amazon": "B0FF3QMHTZ",
+"spotify": "0vjMY0TETw4X4EbASnxJPu",
+"tidal": "443682661"
+},
 "deezer:3426553391": {
 "spotify": "0fyj5zpinc8kTGZdht2v39",
 "tidal": "443771814",
@@ -173841,6 +176786,13 @@
 "amazon": "B0FF6LXKZN",
 "spotify": "19enqGT60oGcRxn0CmWe0C",
 "tidal": "445884850"
+},
+"deezer:3427449331": {
+"amazon": "B0FF3HW1YZ",
+"spotify": "1lyW1Iad5SE0xW3zDPfbQ6",
+"tidal": "443664297",
+"youtube": "dMtZCigIMJc",
+"ytmusic": "dMtZCigIMJc"
 },
 "deezer:3427490981": {
 "spotify": "2sPiEEoZ585BHVIGWbZWSO",
@@ -174487,6 +177439,22 @@
 "amazon": "B0FGZM2L6M",
 "spotify": "4G69jc8XPIBfOaeamhGH4t",
 "tidal": "446668915"
+},
+"deezer:3448939181": {
+"spotify": "6ZDlDATziYsgwqeU8REra8",
+"tidal": "446608383"
+},
+"deezer:3448939191": {
+"spotify": "5wvWsRyLMdDzaMc2bwMuZO",
+"tidal": "446608385"
+},
+"deezer:3448939201": {
+"spotify": "2Uy0HspNkk5WF2smcIJ54a",
+"tidal": "446608386"
+},
+"deezer:3448939211": {
+"spotify": "6SrXktIZN7cEUgZIjdnqbC",
+"tidal": "446608388"
 },
 "deezer:3449539671": {
 "spotify": "2ys5yRlvy6xAnovZuJWwrw",
@@ -175149,12 +178117,75 @@
 "youtube": "NG-4Lx8f68E",
 "ytmusic": "NG-4Lx8f68E"
 },
+"deezer:3472678371": {
+"spotify": "3WecrjVc51uasNIB91x5ka",
+"tidal": "449646287"
+},
+"deezer:3473240571": {
+"amazon": "B0FJJ48ZX4",
+"spotify": "1vm6718y19hS6iaSwoSEFI",
+"tidal": "449695800"
+},
+"deezer:3473240581": {
+"amazon": "B0FJJ5K1Z8",
+"spotify": "37kW0CaKzNLjbX3BRD1ert",
+"tidal": "449695801"
+},
+"deezer:3473240591": {
+"amazon": "B0FJJM36RB",
+"spotify": "0Ww9M8W9CJau1ryUphkj87",
+"tidal": "449695802"
+},
+"deezer:3473240601": {
+"amazon": "B0FJJ5W8X7",
+"spotify": "7DzT4uC7ctzIkf2aaRFCv3",
+"tidal": "449695803"
+},
+"deezer:3473240611": {
+"amazon": "B0FJJ2V32S",
+"spotify": "1lgMfBBhUKuPC0qlRk3Trd",
+"tidal": "449695804"
+},
+"deezer:3473240621": {
+"amazon": "B0FJJLJ747",
+"spotify": "0DIPeLu56qYIVVpqKdqFDV",
+"tidal": "449695805"
+},
+"deezer:3473240631": {
+"amazon": "B0FJJ5W8X9",
+"spotify": "4r4W8j5499T6gbYWmx3JlZ",
+"tidal": "449695806"
+},
+"deezer:3473240641": {
+"amazon": "B0FJJ82VDZ",
+"spotify": "39JeWHMh5P7bG6CDIgmvcN",
+"tidal": "449695807"
+},
+"deezer:3473240651": {
+"amazon": "B0FJJ3C1PH",
+"tidal": "449695808"
+},
 "deezer:3473240661": {
 "amazon": "B0FJJKX467",
 "spotify": "0skk3pNjnfF7KdfBRtQpFd",
 "tidal": "449695809",
 "youtube": "Vxsy4IJvi0c",
 "ytmusic": "Vxsy4IJvi0c"
+},
+"deezer:3473240671": {
+"amazon": "B0FJJDGYXV",
+"spotify": "008t7iKUHl2HikVzXBPrK8",
+"tidal": "449695810"
+},
+"deezer:3473240681": {
+"amazon": "B0FJJ3C1PD",
+"spotify": "6DiHSSiICAAFrGzmn4h8WK",
+"tidal": "449695811"
+},
+"deezer:3473240701": {
+"amazon": "B0FJJ9G8M4",
+"spotify": "4hNUWMInYVU2HQunYQyncW",
+"tidal": "449695813"
 },
 "deezer:3473359141": {
 "amazon": "B0FJJHZXYL",
@@ -175326,10 +178357,39 @@
 "youtube": "AnSYlafQ2Zo",
 "ytmusic": "AnSYlafQ2Zo"
 },
+"deezer:3479195641": {
+"amazon": "B0FK1F8NN8",
+"spotify": "0lE4LcrgxNRp6QuOuCNTTA",
+"tidal": "450355383"
+},
 "deezer:3479195651": {
 "amazon": "B0FK1SM9LZ",
 "spotify": "5qmu1D3XcxoiytLf1SsjZg",
 "tidal": "450355384"
+},
+"deezer:3479195661": {
+"amazon": "B0FJZZ5D34",
+"tidal": "450355385"
+},
+"deezer:3479195671": {
+"amazon": "B0FK1SM228",
+"spotify": "4XWp2Nj2C2NJ5mnelZg9NQ",
+"tidal": "450355386"
+},
+"deezer:3479195681": {
+"amazon": "B0FJZVBZ9Z",
+"spotify": "784allH6ZOo0vCj76CBCp5",
+"tidal": "450355387"
+},
+"deezer:3479195691": {
+"amazon": "B0FK1HKL9N",
+"spotify": "3uFJTKHbfrGCme48rXDQvq",
+"tidal": "450355388"
+},
+"deezer:3479195701": {
+"amazon": "B0FK1BK9T9",
+"spotify": "5Ob1eTKGtif24tJC8ovpdO",
+"tidal": "450355389"
 },
 "deezer:347945401": {},
 "deezer:3479627121": {
@@ -177616,6 +180676,45 @@
 "youtube": "77MitVP8O8c",
 "ytmusic": "77MitVP8O8c"
 },
+"deezer:3538111201": {
+"amazon": "B0FPLXW24W",
+"spotify": "08zf3U4AgfuAccZynhrhto",
+"tidal": "458088169"
+},
+"deezer:3538111211": {
+"amazon": "B0FPLBN4PG",
+"spotify": "6lKW9C8W6ObnYaCnrXzZhq",
+"tidal": "458088170"
+},
+"deezer:3538111221": {
+"amazon": "B0FPLRGP74",
+"spotify": "4P4kp927a0I4HrqFYYcNOw",
+"tidal": "458088171"
+},
+"deezer:3538111231": {
+"amazon": "B0FPLQ3Q7T",
+"spotify": "1RlYg5ZGsSLRSNMdX3kwXw",
+"tidal": "458088172"
+},
+"deezer:3538111241": {
+"amazon": "B0FPLFB4YX",
+"spotify": "13WpThhqiyJjkc4SmzHj5T",
+"tidal": "462003230"
+},
+"deezer:3538111251": {
+"amazon": "B0FT6Z8HQL",
+"spotify": "5cK9ynlAkt4WJvzKbX4Zws",
+"tidal": "463762665",
+"youtube": "DUQ2IqUdfKs",
+"ytmusic": "DUQ2IqUdfKs"
+},
+"deezer:3538111261": {
+"amazon": "B0FPLH2ZZQ",
+"spotify": "5HNKWdl7cIz8SWF3fauHL1",
+"tidal": "458088176",
+"youtube": "khkVVzSZB9E",
+"ytmusic": "khkVVzSZB9E"
+},
 "deezer:3538321541": {
 "amazon": "B0FPLQZBB9",
 "spotify": "4V0ic0F3COJCB9czeadAre",
@@ -177940,6 +181039,16 @@
 "spotify": "2jlaLE7gWZQsNpF0FR1Cik",
 "tidal": "460221919"
 },
+"deezer:3542238731": {
+"amazon": "B0FPXG3C5X",
+"spotify": "1zkF6SofdwinNO6C10UHS0",
+"tidal": "458647781"
+},
+"deezer:3542241851": {
+"amazon": "B0FPXJXNVF",
+"spotify": "389X6hbaf9XsxA7iSw0iID",
+"tidal": "458647646"
+},
 "deezer:3542345911": {
 "amazon": "B0FQWJ2WL1",
 "spotify": "0XAI62bSm5RAvaBhBlVGhy",
@@ -177993,10 +181102,44 @@
 "spotify": "0IgLP4gibMSTcedcAP2NjO",
 "tidal": "460253902"
 },
+"deezer:3542581331": {
+"amazon": "B0FPXP6K61",
+"spotify": "7Mgg8eFzThC0GykHLhPuy7",
+"tidal": "458690396"
+},
+"deezer:3542581691": {
+"amazon": "B0FPXMTVJS",
+"spotify": "1wGIJXXYux6d3J8167TCci",
+"tidal": "458690414"
+},
+"deezer:3542581811": {
+"amazon": "B0FPXP3G3P",
+"spotify": "0CAZ7C8Sa8QIQ84BgtvhyB",
+"tidal": "458690424"
+},
+"deezer:3542615771": {
+"amazon": "B0FPXS9GF3",
+"tidal": "458693300"
+},
+"deezer:3542616161": {
+"amazon": "B0FPXR2C4J",
+"spotify": "2YzpqBP1cp7q45NCRucYTJ",
+"tidal": "458696380"
+},
+"deezer:3542645971": {
+"amazon": "B0FPXPZLYD",
+"spotify": "3cZmdIuAa8GOzTAXmpTwGv",
+"tidal": "458696293"
+},
 "deezer:3542747181": {
 "amazon": "B0FPXV2Q7C",
 "spotify": "1l7g6eSvPHWn9zSyGNwMpx",
 "tidal": "458707375"
+},
+"deezer:3542814891": {
+"amazon": "B0FPXV7W1L",
+"spotify": "0fDZAvMbnC4N21PhGKUhJ3",
+"tidal": "458712409"
 },
 "deezer:3542842601": {
 "amazon": "B0FPRMP6R5",
@@ -178078,9 +181221,34 @@
 "spotify": "7t1kAdjxKJMdx33ayw0vYQ",
 "tidal": "459068695"
 },
+"deezer:3545257931": {
+"amazon": "B0FQ4DFJM9",
+"spotify": "2v4UazHAg6CKa5OiPipiAZ",
+"tidal": "459120774"
+},
 "deezer:3545683971": {
 "amazon": "B0FQ5BSLWM",
 "tidal": "459184215"
+},
+"deezer:3545767221": {
+"amazon": "B0FQ5D2NXX",
+"spotify": "5eUux3hdOx7QNjdOJQlpEi",
+"tidal": "459192328"
+},
+"deezer:3545768351": {
+"amazon": "B0FQ5FVDMM",
+"spotify": "5TTpxxLKESgSUdQOALK0gR",
+"tidal": "459192403"
+},
+"deezer:3545800391": {
+"amazon": "B0FQ5JKX2P",
+"spotify": "2CQAE3kj4ugYxMLIPJp9J3",
+"tidal": "459195263"
+},
+"deezer:3545820651": {
+"amazon": "B0FQ5LZXPV",
+"spotify": "4YPXpkMeyv5Q9loAYnYyt2",
+"tidal": "459197415"
 },
 "deezer:3545840801": {
 "amazon": "B0FQ5LPBBV",
@@ -178163,6 +181331,11 @@
 "tidal": "459263469",
 "youtube": "jAdO1WycWk4",
 "ytmusic": "jAdO1WycWk4"
+},
+"deezer:3546187041": {
+"amazon": "B0FQ62X337",
+"spotify": "6153aWx6ohMC2XviTuKuSO",
+"tidal": "459248912"
 },
 "deezer:3546196421": {
 "spotify": "5cJlewk0xx0fhWiOTboNJ1",
@@ -178539,6 +181712,13 @@
 "tidal": "455208010",
 "youtube": "AggrPTxCrLo",
 "ytmusic": "AggrPTxCrLo"
+},
+"deezer:3551290741": {
+"amazon": "B0FQNGJ4CJ",
+"spotify": "3s84hlRne97MLNtw9rZjz9",
+"tidal": "459902260",
+"youtube": "koYmsEhu2hQ",
+"ytmusic": "koYmsEhu2hQ"
 },
 "deezer:3551634211": {
 "amazon": "B0FQWJX95H",
@@ -181610,6 +184790,23 @@
 "youtube": "Sdd6Kp-X6pQ",
 "ytmusic": "Sdd6Kp-X6pQ"
 },
+"deezer:359404531": {
+"amazon": "B071HNLLW5",
+"spotify": "5cxJiTmCQUzyRMQO4FSykM",
+"tidal": "73832086",
+"youtube": "wVD7Q22cHuQ",
+"ytmusic": "wVD7Q22cHuQ"
+},
+"deezer:359404541": {
+"amazon": "B072BNXPPX",
+"spotify": "7i2U8bfmyv730twhbzP0so",
+"tidal": "73832087"
+},
+"deezer:359404561": {
+"amazon": "B071VLT47P",
+"spotify": "0ImOot6UXEwEWNrnjrC858",
+"tidal": "73832089"
+},
 "deezer:3594225642": {
 "amazon": "B0FVFZLZ1L",
 "spotify": "2iF4t2cyBuXXZ0ioebRCNu",
@@ -181923,6 +185120,15 @@
 "tidal": "466826600",
 "youtube": "FrQR-0H7iEo",
 "ytmusic": "FrQR-0H7iEo"
+},
+"deezer:3601569852": {
+"spotify": "1GliqekVnuigFceU8eCG0v",
+"tidal": "466847480"
+},
+"deezer:3602263692": {
+"amazon": "B0FW6XSY65",
+"spotify": "6kU2txuvMS5pw5fA6t8e9h",
+"tidal": "466927135"
 },
 "deezer:3602776682": {
 "spotify": "7zlYUq1HRMAJq9LMBJWfVj",
@@ -182389,6 +185595,13 @@
 "tidal": "467884869",
 "youtube": "DmOxgW3t8ds",
 "ytmusic": "DmOxgW3t8ds"
+},
+"deezer:3609700422": {
+"amazon": "B0FWZQ3DPJ",
+"spotify": "3PR6kgJ7crPfU2U2DfQkGE",
+"tidal": "467886046",
+"youtube": "rsJofOkDbR0",
+"ytmusic": "rsJofOkDbR0"
 },
 "deezer:3609788212": {
 "amazon": "B0FX12BV8Y",
@@ -183835,6 +187048,11 @@
 "youtube": "Eu7xP45eW6U",
 "ytmusic": "Eu7xP45eW6U"
 },
+"deezer:3640169932": {
+"amazon": "B0FZWVJVQS",
+"spotify": "2nuJ1HKmfCayJCCENR2EJ0",
+"tidal": "471910629"
+},
 "deezer:3640257662": {
 "amazon": "B0FZWXPBCN",
 "spotify": "4c3EfVyai3bSaG4ItKMuOl",
@@ -183925,6 +187143,86 @@
 "amazon": "B0G11KWP3Y",
 "spotify": "32TPrjWCxIG3xTNHo7hlCi",
 "tidal": "471989935"
+},
+"deezer:3640904002": {
+"amazon": "B0FZPMFYJK",
+"spotify": "6hx7HH8VHIJDrl2CgwFOUv",
+"tidal": "471743113"
+},
+"deezer:3640904012": {
+"amazon": "B0FZPGY9GX",
+"spotify": "6loLKZqPh4d8Y9af9opPA6",
+"tidal": "471743114",
+"youtube": "FyHJsz6iTXw",
+"ytmusic": "FyHJsz6iTXw"
+},
+"deezer:3640904022": {
+"amazon": "B0FZPT7PK5",
+"spotify": "67v3WpDqO4DzSIIR9pVl6g",
+"tidal": "471743115"
+},
+"deezer:3640904032": {
+"amazon": "B0FZPXT333",
+"spotify": "2SA28omV7lXddpNYoZzt85",
+"tidal": "471743116",
+"youtube": "zGF_fn5q6pE",
+"ytmusic": "zGF_fn5q6pE"
+},
+"deezer:3640904052": {
+"amazon": "B0FZPPYBNC",
+"spotify": "4ZknxMsRvAho420U5Wt0xI",
+"tidal": "471743117"
+},
+"deezer:3640904072": {
+"amazon": "B0FZPGWP9F",
+"spotify": "1rcYDXRopn7jm3TvN9tI8c",
+"tidal": "471743118"
+},
+"deezer:3640904092": {
+"amazon": "B0FZPTL8GL",
+"spotify": "7my6tXnzAJGHEUTKsHBlFW",
+"tidal": "471743119",
+"youtube": "VSzVk3zFbiI",
+"ytmusic": "VSzVk3zFbiI"
+},
+"deezer:3640904112": {
+"amazon": "B0FZPB34C8",
+"spotify": "716p8xuuTwSav1e5GBSiRd",
+"tidal": "471743120",
+"youtube": "TiOvrSFGw-w",
+"ytmusic": "TiOvrSFGw-w"
+},
+"deezer:3640904132": {
+"amazon": "B0FZPRDMFT",
+"spotify": "2cZFAHfMhXplRUYBQXh3MO",
+"tidal": "471743121"
+},
+"deezer:3640904152": {
+"amazon": "B0FZPGMQK7",
+"spotify": "7D2jv6qpAhcVgIJIp3xqGN",
+"tidal": "471743122"
+},
+"deezer:3640904172": {
+"amazon": "B0FX5NQRGG",
+"spotify": "1kExTqRnAmmhzYjMWWBWuR",
+"tidal": "468414941"
+},
+"deezer:3640904192": {
+"amazon": "B0FZPMT63W",
+"spotify": "0C2teTpGcD1xtcl2cZU9Q4",
+"tidal": "471743124"
+},
+"deezer:3640904212": {
+"amazon": "B0FZPS85M5",
+"spotify": "6DXX9mxyXqIqVgyGSXfj7n",
+"tidal": "471743125"
+},
+"deezer:3640904232": {
+"amazon": "B0FZPT7BJQ",
+"spotify": "6Qd7D5FhejubBwKe7nbow0",
+"tidal": "471743126",
+"youtube": "Q4Vx56zXoyU",
+"ytmusic": "Q4Vx56zXoyU"
 },
 "deezer:3640953732": {
 "amazon": "B0G11S9P55",
@@ -184133,6 +187431,7 @@
 "spotify": "5vo7AN1oS9MV3O7rr4rcFM",
 "tidal": "472563452"
 },
+"deezer:3645386912": null,
 "deezer:3645399242": {
 "amazon": "B0G1HQFRGN",
 "spotify": "2Ltb5JBqGV3wKBLYKGaNxi",
@@ -184699,6 +187998,11 @@
 "tidal": "473974766",
 "youtube": "piv5UelN8oY",
 "ytmusic": "piv5UelN8oY"
+},
+"deezer:3656912212": {
+"amazon": "B0G2CX31PL",
+"spotify": "0WTllhsj4XoI2vU4E715iC",
+"tidal": "474007817"
 },
 "deezer:3657080962": {
 "youtube": "3lSM2_wrs4k",
@@ -185913,6 +189217,11 @@
 "youtube": "4_fnLMaVmFs",
 "ytmusic": "4_fnLMaVmFs"
 },
+"deezer:3694244042": {
+"amazon": "B0G4X9WQWV",
+"spotify": "5KxwxI9iyZf1jYteYYuYo7",
+"tidal": "478654957"
+},
 "deezer:3694398022": {
 "amazon": "B0DZV2Y1YQ",
 "spotify": "7zq3QXDW0Mo4SpTl21zdOe",
@@ -186837,6 +190146,11 @@
 "youtube": "FaFbcE44FFE",
 "ytmusic": "FaFbcE44FFE"
 },
+"deezer:3705812462": {
+"amazon": "B0G631QQBV",
+"spotify": "47kUj4bzx8sdRDPDlTvLZZ",
+"tidal": "480470743"
+},
 "deezer:3706112542": {
 "amazon": "B0G62MQQ4F",
 "spotify": "5okxue6wrKGGNLx46d1JHH",
@@ -187061,6 +190375,53 @@
 "youtube": "57JTaYhmimM",
 "ytmusic": "57JTaYhmimM"
 },
+"deezer:3710687682": {
+"amazon": "B0G65F8VV9",
+"spotify": "3WgClo0ofv6rEzFuPovWPb",
+"tidal": "480697517"
+},
+"deezer:3710687692": {
+"amazon": "B0G65X2DKR",
+"spotify": "24X9wtJHOQttI1LSkQRnWk",
+"tidal": "480697518"
+},
+"deezer:3710687702": {
+"amazon": "B0G65J2MLW",
+"spotify": "5CmF1A3L9rduSW1hjAVSVi",
+"tidal": "480697520"
+},
+"deezer:3710687712": {
+"amazon": "B0G65LFBN4",
+"spotify": "4BCJeTBU2StvhRiueXt2Xl",
+"tidal": "480697521"
+},
+"deezer:3710687722": {
+"spotify": "0AZYO0wHu3QYXgeMfgE9HZ",
+"tidal": "480697523"
+},
+"deezer:3710687732": {
+"spotify": "1sShI1wHNMmA7DDzpV2OU8",
+"tidal": "480697524"
+},
+"deezer:3710687742": {
+"spotify": "7JoAYsd7lHqyFUPsbJvC9A",
+"tidal": "480697525"
+},
+"deezer:3710687752": {
+"amazon": "B0G65LYKK7",
+"spotify": "5rIA2yvgpwbgfjHGG48wWW",
+"tidal": "480697526"
+},
+"deezer:3710687762": {
+"amazon": "B0G65JQ3PF",
+"spotify": "7ILXXZwJepSGIyXb5nEGMq",
+"tidal": "480697528"
+},
+"deezer:3710687772": {
+"amazon": "B0G65WHT9Q",
+"spotify": "1eDCLOYRRxm8k1BoosST2F",
+"tidal": "480697529"
+},
 "deezer:3712774972": {
 "amazon": "B0G6LR3HRP",
 "spotify": "18OBnP7uAIc5gfjbNBIOeq",
@@ -187155,6 +190516,11 @@
 "tidal": "481552512",
 "youtube": "BKal_8owMFk",
 "ytmusic": "BKal_8owMFk"
+},
+"deezer:3715634112": {
+"amazon": "B0G6XNTYCG",
+"spotify": "05qhxmHj1Qj3DpBwQ9BqX6",
+"tidal": "481585543"
 },
 "deezer:3716284782": {
 "amazon": "B0G6Y63YQ4",
@@ -187588,6 +190954,11 @@
 "tidal": "482812757",
 "youtube": "xe0kcEydQlU",
 "ytmusic": "xe0kcEydQlU"
+},
+"deezer:3723375122": {
+"amazon": "B0G7PVXHYR",
+"spotify": "1q9BLnMBfQiZQ1YrG7RyqK",
+"tidal": "482471056"
 },
 "deezer:3723699372": {
 "amazon": "B0G8DYP4DZ",
@@ -188062,6 +191433,10 @@
 "spotify": "5fnZ23pk7nxPaR7Z00jmI6",
 "tidal": "483590881"
 },
+"deezer:3730122412": {
+"spotify": "0vavOoI0bJ91w8BIjhIdLy",
+"tidal": "483692057"
+},
 "deezer:3730345312": {
 "spotify": "6HRGsznRU0GohJLXdJvQqE",
 "tidal": "483763934"
@@ -188312,6 +191687,11 @@
 "amazon": "B0GC7XHCSH",
 "spotify": "311sDDLcW9l9NXlCSL5RZh",
 "tidal": "484386838"
+},
+"deezer:3736031952": {
+"amazon": "B0GC88DDK4",
+"spotify": "0nmvsx7FYpRqiOlupeNcLX",
+"tidal": "484407306"
 },
 "deezer:3736772772": {
 "amazon": "B0GC2GLBDT",
@@ -188568,6 +191948,11 @@
 "spotify": "5nt1e4EHraElNWAWAaXmlH",
 "tidal": "484635513"
 },
+"deezer:3737754042": {
+"amazon": "B0GCFDZ1WY",
+"spotify": "2bkmkbsaMcMzfU645fubK3",
+"tidal": "484626650"
+},
 "deezer:3738680242": {
 "amazon": "B0GCFW5HCF",
 "spotify": "3HfodrHN2A0oigeExkxJBr",
@@ -188780,6 +192165,11 @@
 "amazon": "B0GCXCKG5W",
 "spotify": "5IGU52YJqRviueV1AIu493",
 "tidal": "485423322"
+},
+"deezer:3743952462": {
+"amazon": "B0GCXRFF5C",
+"spotify": "65oBKAaW1w6UNwYajYn9YC",
+"tidal": "485434989"
 },
 "deezer:3744169502": {
 "amazon": "B0GCVXNC18",
@@ -189059,6 +192449,23 @@
 "youtube": "ga-rMUEp4A0",
 "ytmusic": "ga-rMUEp4A0"
 },
+"deezer:3754594752": {
+"amazon": "B0GDX7PLNV",
+"spotify": "3j2YsO4m1xWiYAYNC8ycf1",
+"tidal": "486840560"
+},
+"deezer:3754594762": {
+"amazon": "B0GDX43PMD",
+"spotify": "5WkQytWrGmos2NCqDnP4Cm",
+"tidal": "486840562"
+},
+"deezer:3754594772": {
+"amazon": "B0GDWT8354",
+"spotify": "7vq7AGT8Nhu1hf7qZODvlS",
+"tidal": "486840563",
+"youtube": "xpcAc5K4Ix0",
+"ytmusic": "xpcAc5K4Ix0"
+},
 "deezer:3754594782": {
 "amazon": "B0GDWWRTSJ",
 "spotify": "0CwUoPyBCwJozYomy43hAF",
@@ -189066,11 +192473,54 @@
 "youtube": "1ki73SgPb9U",
 "ytmusic": "1ki73SgPb9U"
 },
+"deezer:3754594792": {
+"amazon": "B0GDX7GDM2",
+"spotify": "2Sir5Q9fExXcz0hkkfPvWn",
+"tidal": "486840566"
+},
+"deezer:3754594802": {
+"amazon": "B0GDXR13PD",
+"spotify": "00hkL6qFxA6ma3MyqnjzLA",
+"tidal": "486840567"
+},
+"deezer:3754594812": {
+"spotify": "1QqU7YsAyEugvXiNJ9mQLA",
+"tidal": "486840568",
+"youtube": "ZoOS00ALeVA",
+"ytmusic": "ZoOS00ALeVA"
+},
+"deezer:3754594822": {
+"amazon": "B0GDWZDMXV",
+"spotify": "0SwXoFPHIQpxTQUA5BXCRR",
+"tidal": "486840570",
+"youtube": "CgxmsbsqLX8",
+"ytmusic": "CgxmsbsqLX8"
+},
+"deezer:3754594832": {
+"amazon": "B0GDX98Y21",
+"spotify": "74qgus31MUFXk6fb5AWzyl",
+"tidal": "486840573"
+},
 "deezer:3754594852": {
 "spotify": "0x4r8o5cvJWmbOsJWQW4MV",
 "tidal": "486840575",
 "youtube": "sHpJjEpywuc",
 "ytmusic": "sHpJjEpywuc"
+},
+"deezer:3754594862": {
+"amazon": "B0GDX4FCYV",
+"spotify": "40dBJP1PUBtKqfZPWSAXjK",
+"tidal": "486840577"
+},
+"deezer:3754594872": {
+"amazon": "B0GDWT5V78",
+"spotify": "4nvxPA160II6cngy1hPzWD",
+"tidal": "486840579"
+},
+"deezer:3754594882": {
+"amazon": "B0GDXFCW7J",
+"spotify": "5q4HWLxTuDwgwMeOVMM9iR",
+"tidal": "486840582"
 },
 "deezer:3754839972": {
 "amazon": "B0GDY8FNR9",
@@ -190602,6 +194052,11 @@
 "spotify": "71tGXQ7vQzMMBvlGrVxzTM",
 "tidal": "490770089"
 },
+"deezer:3783061132": {
+"amazon": "B0GHPTB557",
+"spotify": "0xj8AiI6hLTdyiaiJRvWRb",
+"tidal": "490808738"
+},
 "deezer:3785645682": {
 "amazon": "B0GHSL96B3",
 "spotify": "4vhytC4z4hpYYuaNLVdHld",
@@ -191796,6 +195251,11 @@
 "spotify": "46l1likNfZFGVXYzBuw87k",
 "tidal": "493882940"
 },
+"deezer:3808985722": {
+"amazon": "B0GK9Y1VN4",
+"spotify": "3kOp6pXpzet4l0vnXyVl49",
+"tidal": "493923344"
+},
 "deezer:3809039602": {
 "amazon": "B0GKB34JC7",
 "spotify": "0Wj2GRR9c16AwZaoED0iWc",
@@ -192982,12 +196442,77 @@
 "youtube": "EwDzI7RAYqo",
 "ytmusic": "EwDzI7RAYqo"
 },
+"deezer:3818994911": {
+"amazon": "B0HGP8RQDD",
+"spotify": "4NkcsbrzRlG8sg1dIuqGsA",
+"tidal": "495409151"
+},
+"deezer:3818994921": {
+"amazon": "B0GR928B91",
+"spotify": "19PHUkYGBB8jFihShkE9U5",
+"tidal": "495409153"
+},
+"deezer:3818994931": {
+"amazon": "B0HGPBNG7X",
+"spotify": "1xDEEiEfYq28SV0AD5XWNE",
+"tidal": "495409154"
+},
+"deezer:3818994941": {
+"amazon": "B0GL51Z61V",
+"spotify": "524YVtFAXwLtHyaUaM62zA",
+"tidal": "495409155"
+},
+"deezer:3818994951": {
+"amazon": "B076K2QSZG",
+"spotify": "58h2Inf3FsIcDFg6Hj8RXk",
+"tidal": "495409156"
+},
+"deezer:3818994961": {
+"amazon": "B0GL51RBHR",
+"spotify": "22uxZlB88vRvqxWess8vcp",
+"tidal": "495409157"
+},
+"deezer:3818994971": {
+"amazon": "B0GR9BGMYY",
+"spotify": "6gdDFYLtY2sOEARNq1dYZw",
+"tidal": "495409158"
+},
 "deezer:3818994981": {
 "amazon": "B0HJWY9B9V",
 "spotify": "2GTU6461FmzJNlokJeG3ar",
 "tidal": "495409159",
 "youtube": "6MnaXDIou-4",
 "ytmusic": "6MnaXDIou-4"
+},
+"deezer:3818994991": {
+"amazon": "B0GR9J7KRF",
+"spotify": "5YkKSXGATwwzy54FKneQ0m",
+"tidal": "495409160"
+},
+"deezer:3818995001": {
+"amazon": "B0GL4KXCJ2",
+"spotify": "1pMLuetpIH8GbHu8XtT88Z",
+"tidal": "495409162"
+},
+"deezer:3818995011": {
+"amazon": "B0GR97CF7P",
+"spotify": "4AWVoaKezZ1j1h4bzkLkOr",
+"tidal": "495409163"
+},
+"deezer:3818995021": {
+"amazon": "B0GR94TN46",
+"spotify": "4woQJpoGD3EqoyHKJRFutr",
+"tidal": "495409164"
+},
+"deezer:3818995031": {
+"amazon": "B0GR9BCVCT",
+"spotify": "2aS6yDRs2eaM9IyKsUBiRB",
+"tidal": "495409165"
+},
+"deezer:3818995041": {
+"amazon": "B0HGP6GP2L",
+"spotify": "6cKYDjBUyxLmKlmVdj1CDA",
+"tidal": "495409166"
 },
 "deezer:3819212971": {
 "amazon": "B0GL6PL6K9",
@@ -193107,6 +196632,11 @@
 "tidal": "495594688",
 "youtube": "gXDX9hXTADg",
 "ytmusic": "gXDX9hXTADg"
+},
+"deezer:3822130331": {
+"amazon": "B0GN89ZY9W",
+"spotify": "76ZiUkHQQUTSbGvnpAfiw7",
+"tidal": "495419256"
 },
 "deezer:3822455701": {
 "amazon": "B0GLF2S573",
@@ -193307,6 +196837,79 @@
 "tidal": "496030892",
 "youtube": "5yN5FT1i5L0",
 "ytmusic": "5yN5FT1i5L0"
+},
+"deezer:3826979211": {
+"amazon": "B0GLPG5RV3",
+"spotify": "47SULYdqVVUtktLmcMVbbZ",
+"tidal": "496030893"
+},
+"deezer:3826979221": {
+"amazon": "B0GLP18Z7W",
+"spotify": "7jZRwQSI5lvs8t9apoZXEX",
+"tidal": "496030894"
+},
+"deezer:3826979231": {
+"amazon": "B0GLPP7579",
+"spotify": "2ESWfCviDxekV4S5iHfnw0",
+"tidal": "496030895"
+},
+"deezer:3826979241": {
+"amazon": "B0GLP5C9ZM",
+"tidal": "496030896"
+},
+"deezer:3826979251": {
+"amazon": "B0GLPB6TCK",
+"spotify": "7j9yzPHTFQle6iXTgTeo8X",
+"tidal": "496030897"
+},
+"deezer:3826979261": {
+"amazon": "B0GLNWSRHF",
+"spotify": "0WhRJkYH5h2ivvLTgUwGGO",
+"tidal": "496030898"
+},
+"deezer:3826979271": {
+"amazon": "B0GLP9247R",
+"spotify": "2vLJdrF5ikJxH2mlNbwNcn",
+"tidal": "496030899"
+},
+"deezer:3826979281": {
+"amazon": "B0GLP3HTZW",
+"spotify": "5L93EM4HSyWhT3dprlpgUa",
+"tidal": "496030900"
+},
+"deezer:3826979291": {
+"amazon": "B0GLPFBMM1",
+"spotify": "2SMAy8gaesRHy46MdmrdM8",
+"tidal": "496030901"
+},
+"deezer:3826979301": {
+"amazon": "B0GLP3QK14",
+"spotify": "6VgoiyXMh0XfmYW48k9eXE",
+"tidal": "496030902"
+},
+"deezer:3826979311": {
+"amazon": "B0GLP73RF7",
+"spotify": "5TF7spLqoEEWxh6BXeyNQI",
+"tidal": "496030903"
+},
+"deezer:3826979321": {
+"amazon": "B0GLP6Y56X",
+"spotify": "3GGn1dKdtGZi1KhgY2GUl1",
+"tidal": "496030904"
+},
+"deezer:3826979331": {
+"amazon": "B0GLP6G511",
+"spotify": "2s7kMh2O9UeYBjDlEbglKG",
+"tidal": "496030905",
+"youtube": "e0J4hl4NR1s",
+"ytmusic": "e0J4hl4NR1s"
+},
+"deezer:3826979341": {
+"amazon": "B0GLPDJXDL",
+"spotify": "77d0LiqHZlYxecdkT83iNx",
+"tidal": "496030906",
+"youtube": "n34X0cKQfiA",
+"ytmusic": "n34X0cKQfiA"
 },
 "deezer:3827661411": {
 "amazon": "B0GLYKF52L",
@@ -193641,6 +197244,11 @@
 "spotify": "2NmNZalYI0orSlWoKXm2Ht",
 "tidal": "498572840"
 },
+"deezer:3842907781": {
+"amazon": "B0GN9JW52W",
+"spotify": "5kqOEFuCKi6JdpuJjkLATw",
+"tidal": "498771656"
+},
 "deezer:3843152681": {
 "amazon": "B0GNB6661P",
 "spotify": "1zgdk9cBkmkrbKwOW7TlC4",
@@ -193655,6 +197263,22 @@
 "amazon": "B0GNBYRQ39",
 "spotify": "6fkvfwdqoj3qSHgW6YLImr",
 "tidal": "498868011"
+},
+"deezer:3844148781": {
+"amazon": "B0GN57Z7YM",
+"spotify": "2SvJACFWk5jVUIG2Cjyj3r",
+"tidal": "498641084",
+"youtube": "uOOCDja7d3U",
+"ytmusic": "uOOCDja7d3U"
+},
+"deezer:3844198961": {
+"amazon": "B0GN8CVZQL",
+"tidal": "498622175"
+},
+"deezer:3844217761": {
+"amazon": "B0GN853DM1",
+"spotify": "1CskMtsN4jf7EK9iHcjPU2",
+"tidal": "498633583"
 },
 "deezer:3844410881": {
 "amazon": "B0GNFXH4NZ",
@@ -193695,6 +197319,13 @@
 "tidal": "499220952",
 "youtube": "XM9AeUUV7fg",
 "ytmusic": "XM9AeUUV7fg"
+},
+"deezer:3846115271": {
+"amazon": "B0GNH1FDW8",
+"spotify": "06g9kzktzNroAZpletW3ll",
+"tidal": "499185877",
+"youtube": "8K9n-2k3rnE",
+"ytmusic": "8K9n-2k3rnE"
 },
 "deezer:3847088901": {
 "amazon": "B0GNMCJK8N",
@@ -193809,6 +197440,11 @@
 "youtube": "RkEvtsVZvdk",
 "ytmusic": "RkEvtsVZvdk"
 },
+"deezer:3849111631": {
+"amazon": "B0GNSLNZVV",
+"spotify": "3FJDr8DxyaRJ7oeLsYPaez",
+"tidal": "499736574"
+},
 "deezer:3849687061": {
 "amazon": "B0GNTBTM8L",
 "spotify": "2J6LSs0V0lpsixMIIE24U9",
@@ -193821,6 +197457,11 @@
 "spotify": "5bMyLavTPQeNgIJqcRoHfz",
 "tidal": "499882935"
 },
+"deezer:3851327991": {
+"amazon": "B0GP18GZ8P",
+"spotify": "3q8LSx9ShS5jnhbrgEPuMi",
+"tidal": "500047238"
+},
 "deezer:3851531401": {
 "amazon": "B0GP16VGWX",
 "spotify": "2WmV01GPyF0bvAvogUfSx5",
@@ -193830,6 +197471,11 @@
 "amazon": "B0GP19RDXW",
 "spotify": "3CD8iHqf4kGedA5shYMOM0",
 "tidal": "500068750"
+},
+"deezer:3851642611": {
+"amazon": "B0GP1XKN4B",
+"spotify": "6EHt93eNVKXOGmZnUB8cI3",
+"tidal": "500076219"
 },
 "deezer:3852419051": {
 "amazon": "B0GP35B9NQ",
@@ -194252,6 +197898,11 @@
 "youtube": "uOtK_EbYsBY",
 "ytmusic": "uOtK_EbYsBY"
 },
+"deezer:3858973991": {
+"amazon": "B0GPL19R6G",
+"spotify": "2uXC2IR7OGTq28PxTbrkmJ",
+"tidal": "500983429"
+},
 "deezer:385897411": {
 "amazon": "B0743JF9F2",
 "spotify": "31xKBt5qSrvH9fLGUJ8Ar9",
@@ -194546,6 +198197,77 @@
 "deezer:3865167561": {
 "spotify": "3q3Ek7V03iC6YQ7jqGbj9t",
 "tidal": "501995573"
+},
+"deezer:3866184241": {
+"amazon": "B0GPST4D63",
+"spotify": "56cjkhfGu4XrvZq7oO7ms5",
+"tidal": "501435817"
+},
+"deezer:3866184251": null,
+"deezer:3866184261": {
+"amazon": "B0GPRZ1FQS",
+"spotify": "35LyEh3mGyzek7XoPe1Cwg",
+"tidal": "501435821"
+},
+"deezer:3866184271": {
+"amazon": "B0GPRPBQKL",
+"spotify": "6BWimakVUQQtd1qkkgHmIX",
+"tidal": "501435824"
+},
+"deezer:3866184281": {
+"amazon": "B0GPS7CG4Z",
+"spotify": "3YcVLBNcjDQwBbYEYUnXXp",
+"tidal": "501435826"
+},
+"deezer:3866184291": {
+"amazon": "B0GPRMNZST",
+"spotify": "6BkWjQS4oOq2pBnz8twHLo",
+"tidal": "501435828"
+},
+"deezer:3866184301": {
+"amazon": "B0GPS6X763",
+"spotify": "5XjNQb5ovd1bgsYSCryK6W",
+"tidal": "501435830"
+},
+"deezer:3866184311": {
+"amazon": "B0GPSBS7V8",
+"spotify": "5cWz8zIc1CrtswhJSidnTv",
+"tidal": "501435831"
+},
+"deezer:3866184321": {
+"amazon": "B0GPRN96HV",
+"spotify": "28CIhgcn4fjTcBKlS1oCjq",
+"tidal": "501435833"
+},
+"deezer:3866184331": {
+"amazon": "B0GPS6S97T",
+"spotify": "6hGRZw6jUQAC3kfjElabwz",
+"tidal": "501435834"
+},
+"deezer:3866184341": {
+"amazon": "B0GPSHTGGZ",
+"spotify": "3qU90PFYDjh1X0QYPcVw9M",
+"tidal": "501435835"
+},
+"deezer:3866184351": {
+"amazon": "B0GPRFW1T3",
+"spotify": "0K82IplgXdrFxEHuNkaYxA",
+"tidal": "501435836"
+},
+"deezer:3866184361": {
+"amazon": "B0GPRVY5X4",
+"spotify": "3ICeJinpBOUxI4qeXDfRCw",
+"tidal": "501435838"
+},
+"deezer:3866184371": {
+"amazon": "B0GPRP63RK",
+"spotify": "0zCFTrlY5JoP8bD7D5MCpr",
+"tidal": "501435839"
+},
+"deezer:3866184381": {
+"amazon": "B0GPRSSNTQ",
+"spotify": "2EAA0Et8z6oKmTzBCHuA4r",
+"tidal": "501435841"
 },
 "deezer:3866319161": {
 "amazon": "B0GQ3W6GJH",
@@ -195536,6 +199258,41 @@
 "youtube": "pIkYky1jzRE",
 "ytmusic": "pIkYky1jzRE"
 },
+"deezer:3882798001": {
+"amazon": "B0GR9DQZ4C",
+"spotify": "0p8dCxpHLSpHvz58ZHHhCd",
+"tidal": "504465442"
+},
+"deezer:3882798011": {
+"amazon": "B0GR97L6DQ",
+"spotify": "0exVGd3T9YB8rhRIq9y7Sq",
+"tidal": "504465444"
+},
+"deezer:3882798021": {
+"amazon": "B0GR9H7FZ2",
+"spotify": "5H4ByUaOGWqBZIj68P5fbm",
+"tidal": "504465447"
+},
+"deezer:3882798031": {
+"amazon": "B0GR9J7KRF",
+"spotify": "6A9LyGRdphGfLagQjntokV",
+"tidal": "504465449"
+},
+"deezer:3882798041": {
+"amazon": "B0GR9D3TBS",
+"spotify": "3aqoSYjM14jTkiKqp15gcf",
+"tidal": "504465451"
+},
+"deezer:3882798071": {
+"amazon": "B0GR9BCVCT",
+"spotify": "5wATckkZpoBslLFZmcuBUG",
+"tidal": "504465458"
+},
+"deezer:3882798101": {
+"amazon": "B0GR9BYRW1",
+"spotify": "7rknwKGt2KGOASw3bDR7pR",
+"tidal": "504465464"
+},
 "deezer:3883110591": {
 "amazon": "B0GRB3HFRN",
 "spotify": "4RegohAOmVEZR0yZgBZGTT",
@@ -195828,6 +199585,11 @@
 "youtube": "ZiSGp_J2O1U",
 "ytmusic": "ZiSGp_J2O1U"
 },
+"deezer:3896870401": {
+"amazon": "B0GSBDBX6X",
+"spotify": "2VdvviUFLxkIFdPbcdvjCe",
+"tidal": "506498344"
+},
 "deezer:389799771": {
 "amazon": "B074F37ZTY",
 "spotify": "0Vld3Bu3eYTOVQRNCbfSqy",
@@ -195958,6 +199720,12 @@
 "tidal": "507619878",
 "youtube": "co3GaD5_-T4",
 "ytmusic": "co3GaD5_-T4"
+},
+"deezer:3904711501": {
+"spotify": "4tvWlwRDvRUILVuaZe1bHW",
+"tidal": "507680114",
+"youtube": "SgCfe1i3cZU",
+"ytmusic": "SgCfe1i3cZU"
 },
 "deezer:3904998171": {
 "amazon": "B0GSVC6YYP",
@@ -196618,6 +200386,10 @@
 "amazon": "B0GTR5DHR9",
 "spotify": "3kxIYqtN1Zv9zebzAK5NlG",
 "tidal": "509681204"
+},
+"deezer:3919101441": {
+"amazon": "B0GTRTQNNT",
+"tidal": "509761045"
 },
 "deezer:3919566561": {
 "amazon": "B0GTS419LN",
@@ -197567,6 +201339,11 @@
 "youtube": "Ze5PJWox0Lg",
 "ytmusic": "Ze5PJWox0Lg"
 },
+"deezer:3937065331": {
+"amazon": "B0GVPWF8M3",
+"spotify": "2sdsuGD4qRUcoWMRMoR1Wl",
+"tidal": "512399655"
+},
 "deezer:3937531461": {
 "amazon": "B0GVQD34FZ",
 "spotify": "5ntNWBkD29ddNC9n8qy92f",
@@ -197673,12 +201450,83 @@
 "youtube": "79SlxQHP2mc",
 "ytmusic": "79SlxQHP2mc"
 },
+"deezer:3941301281": {
+"amazon": "B0GW17NHLN",
+"spotify": "40ZbuvuNAlK3txxS1kvvD1",
+"tidal": "512982484"
+},
+"deezer:3941301291": {
+"amazon": "B0GW1HHZHZ",
+"spotify": "3ZVEuu8bkVivAFswub2Pa0",
+"tidal": "512982485"
+},
+"deezer:3941301301": {
+"amazon": "B0GW1HX6M1",
+"spotify": "6kE19HKFRLKbfCfDUgRKgA",
+"tidal": "512982487"
+},
+"deezer:3941301311": {
+"amazon": "B0GW1B3D3D",
+"spotify": "0DBVIjt78P9RjkUSoS957Y",
+"tidal": "512982488"
+},
+"deezer:3941301321": {
+"amazon": "B0GW198K6Y",
+"tidal": "512982489"
+},
+"deezer:3941301331": {
+"amazon": "B0GW1MX5KV",
+"spotify": "7mYd6jFIxOtZPbAXgI6Ta9",
+"tidal": "512982490"
+},
+"deezer:3941301341": {
+"amazon": "B0GW15XC5Z",
+"spotify": "7oA82ER8764yxbppiiIj9e",
+"tidal": "512982492"
+},
+"deezer:3941301351": {
+"amazon": "B0GW1FXRV8",
+"spotify": "5h2CwAKCHvFnHdVaN6UcNE",
+"tidal": "512982493"
+},
+"deezer:3941301361": {
+"amazon": "B0GW1J5JK5",
+"spotify": "6E8U7Iy4ozDB8JSLdwLume",
+"tidal": "512982494"
+},
+"deezer:3941301371": {
+"amazon": "B0GW124N64",
+"spotify": "5gEe9mIVvJ5K6SEnZSOgbK",
+"tidal": "512982495"
+},
+"deezer:3941301381": {
+"amazon": "B0GW16K8X7",
+"spotify": "6hPP57rQGuqr7c9ZpyrL6G",
+"tidal": "512982496"
+},
 "deezer:3941301391": {
 "amazon": "B0GW1HT9J9",
 "spotify": "1mPNjUlgB5U6UN9pPezhGn",
 "tidal": "512982497",
 "youtube": "IoVJkIQ-9KE",
 "ytmusic": "IoVJkIQ-9KE"
+},
+"deezer:3941301401": {
+"amazon": "B0GW1GSPQF",
+"spotify": "6k2vlgA4g081wtDOd1uPvs",
+"tidal": "512982498",
+"youtube": "wgzVd8Jhwxo",
+"ytmusic": "wgzVd8Jhwxo"
+},
+"deezer:3941301411": {
+"amazon": "B0GW1H1V3G",
+"spotify": "4jeVhWv5P5eIwrwWrta6eH",
+"tidal": "512982499"
+},
+"deezer:3941301421": {
+"amazon": "B0GW1CBJ91",
+"spotify": "50M4ZsaoHUvUyicNziF5Sj",
+"tidal": "512982500"
 },
 "deezer:3941322811": {
 "amazon": "B0GW16D3X4",
@@ -198189,6 +202037,11 @@
 "youtube": "cIXF9A3Re_M",
 "ytmusic": "cIXF9A3Re_M"
 },
+"deezer:3960340661": {
+"amazon": "B0GX75VMZB",
+"spotify": "39KjZdlNrWawVoUy9zaMKW",
+"tidal": "516133705"
+},
 "deezer:3960644951": {
 "amazon": "B0GX7JMJM6",
 "spotify": "6WewrcQhdTXQg6kBXOiBdG",
@@ -198688,6 +202541,13 @@
 "spotify": "0vE6CdaHCwh5eTTxaASZgj",
 "tidal": "516626849"
 },
+"deezer:3967427821": {
+"amazon": "B0GXJZ82ZX",
+"spotify": "7HSzhMTKy6FntYx2D0IXvp",
+"tidal": "516701598",
+"youtube": "8_nsRlu8OuU",
+"ytmusic": "8_nsRlu8OuU"
+},
 "deezer:3967776561": {
 "amazon": "B0GXKT89F1",
 "spotify": "2Pf2MnjFEykfXFggerhaCR",
@@ -198874,6 +202734,13 @@
 "spotify": "3tJtW3jKbhFRGzb3GXHVcN",
 "youtube": "B2mqoPneh8o",
 "ytmusic": "B2mqoPneh8o"
+},
+"deezer:3976091721": {
+"amazon": "B0GY3PNLVC",
+"spotify": "2EQamDMoRv4KzNVnsKtnIN",
+"tidal": "518125109",
+"youtube": "arRLz2F--zU",
+"ytmusic": "arRLz2F--zU"
 },
 "deezer:3976868391": {
 "amazon": "B0GY4Q7CP4",
@@ -201110,6 +204977,11 @@
 "youtube": "EBfuIo5z2c4",
 "ytmusic": "EBfuIo5z2c4"
 },
+"deezer:4036900191": {
+"amazon": "B0H2KBGZ87",
+"spotify": "4709GbV2xI3U36iP6ZY9dx",
+"tidal": "526898403"
+},
 "deezer:4036966331": {
 "amazon": "B0H2K9N5LC",
 "spotify": "791EncaExohEIuOeANARJe",
@@ -202116,6 +205988,10 @@
 "spotify": "2UAYvePVPVeHhPWBrVLR6A",
 "tidal": "529316526"
 },
+"deezer:4055176371": {
+"spotify": "44Fsg9vgrY9nMJvB7EeM6h",
+"tidal": "529392692"
+},
 "deezer:4055460371": {
 "amazon": "B0H3H2DYPX",
 "spotify": "1rwPWvhf9O7CNEVnQUAMD0",
@@ -202622,6 +206498,23 @@
 "youtube": "yEb1EObnhIw",
 "ytmusic": "yEb1EObnhIw"
 },
+"deezer:4059586201": {
+"amazon": "B0H3RCSBBD",
+"spotify": "3qKouhqUULQZvPGBFAXcQH",
+"tidal": "530204897"
+},
+"deezer:4059598251": {
+"amazon": "B0H3RGWVDR",
+"spotify": "7FF0DUX0P6OaA1kWsa46ya",
+"tidal": "530206107"
+},
+"deezer:4059614131": {
+"amazon": "B0H3RHLDYW",
+"spotify": "5zf1PnGY9TJWMjiUNF4Wfc",
+"tidal": "530209323",
+"youtube": "DdcwyksXUhA",
+"ytmusic": "DdcwyksXUhA"
+},
 "deezer:4059792641": {
 "amazon": "B0H3TH6K7N",
 "spotify": "2PP36B7sihqF3Ht0x1jhuB",
@@ -202697,6 +206590,11 @@
 "amazon": "B0H37H743H",
 "spotify": "6301hTQ5Nfhslz9nuwTY44",
 "tidal": "530732595"
+},
+"deezer:4062770141": {
+"amazon": "B0H3X89HYT",
+"spotify": "6iRMW6FHA969qsBn7tIid4",
+"tidal": "530480784"
 },
 "deezer:4063023521": {
 "amazon": "B0H5D7MN53",
@@ -203975,6 +207873,11 @@
 "spotify": "5ous9vPbGsx92Me325jNSD",
 "tidal": "533382299"
 },
+"deezer:4086860671": {
+"amazon": "B0H59GY3WL",
+"spotify": "3MChTjk5PrEdUeeWbDUxWW",
+"tidal": "533446256"
+},
 "deezer:408695482": {
 "amazon": "B075QQ67QD",
 "spotify": "060sNxLkBudzpxkU1zKuc0",
@@ -204403,6 +208306,11 @@
 "tidal": "534165956",
 "youtube": "Vcxdwyzthqk",
 "ytmusic": "Vcxdwyzthqk"
+},
+"deezer:4091961531": {
+"amazon": "B0H5M55891",
+"spotify": "5AsHeg0uGgsobfDU3FK9iU",
+"tidal": "534056419"
 },
 "deezer:4093261641": {
 "amazon": "B0HRFRR3KJ",
@@ -207463,6 +211371,11 @@
 "youtube": "GlXdtPl_Ehw",
 "ytmusic": "GlXdtPl_Ehw"
 },
+"deezer:4143657192": {
+"amazon": "B0H899SHS4",
+"spotify": "190X301me1SK6wocw3J0rQ",
+"tidal": "541618326"
+},
 "deezer:4144306122": {
 "spotify": "5NWZod6yROHlgjyW35xeJ8",
 "tidal": "541694096"
@@ -208169,6 +212082,11 @@
 "tidal": "79812194",
 "youtube": "LyY2JEnVJY4",
 "ytmusic": "LyY2JEnVJY4"
+},
+"deezer:4162807242": {
+"amazon": "B0H9G6LDYX",
+"spotify": "6sOeob4x5owjDGcsZgOlw6",
+"tidal": "544356337"
 },
 "deezer:416293922": {
 "amazon": "B076BZZFMB",
@@ -208990,6 +212908,10 @@
 "youtube": "a1pcsQJPYu0",
 "ytmusic": "a1pcsQJPYu0"
 },
+"deezer:4177806912": {
+"amazon": "B0HBN3J4LV",
+"spotify": "5C4x3GFFWu8wW9MtwxupG1"
+},
 "deezer:4178771262": {
 "amazon": "B0HBPHKPWV",
 "spotify": "6Zqvn9s9jis5Rz6lf8sTyC",
@@ -209398,6 +213320,41 @@
 "amazon": "B0HC35HYMG",
 "spotify": "52cDEWURV7WS2rC1aaYUEo",
 "tidal": "547398197"
+},
+"deezer:4184253262": {
+"amazon": "B0HC389XC1",
+"spotify": "3Sy1cSlgEG2OU0SS4MBMxm",
+"tidal": "547647482"
+},
+"deezer:4184253272": {
+"amazon": "B0HC36K5YL",
+"spotify": "2UCXdz4ENsN3ag2ZqhwT6S",
+"tidal": "547405950"
+},
+"deezer:4184253282": {
+"amazon": "B0HC38NMVR",
+"spotify": "31EU7hQmZBNCe56QrAuS9n",
+"tidal": "547405951"
+},
+"deezer:4184253292": {
+"amazon": "B0HC2Z73Y4",
+"spotify": "1oi1TLynM5nVZIlrq1zy6g",
+"tidal": "547405952"
+},
+"deezer:4184253302": {
+"amazon": "B0HC35YW4B",
+"spotify": "6wcP6F38IL97vNzfZ6NhcC",
+"tidal": "547405953"
+},
+"deezer:4184253312": {
+"amazon": "B0HC38Q9DH",
+"spotify": "5pS2bduz2ufgYYg8InOMam",
+"tidal": "547405954"
+},
+"deezer:4184253322": {
+"amazon": "B0HC38KH4H",
+"spotify": "6FlCALglskf1tvyTePqlR4",
+"tidal": "547405955"
 },
 "deezer:4184458452": {
 "amazon": "B0HC3BC2C8",
@@ -212488,6 +216445,35 @@
 "youtube": "wGXIfGdpG44",
 "ytmusic": "wGXIfGdpG44"
 },
+"deezer:4248269321": {
+"amazon": "B076K1FWGD",
+"spotify": "10dvuWrrzfO0vyWWnIJexU",
+"tidal": "555922367"
+},
+"deezer:4248269341": {
+"spotify": "1nQ1wrnvwE0ojvBaK1WAON",
+"tidal": "555922369"
+},
+"deezer:4248269361": {
+"amazon": "B0HGNTPW7S",
+"spotify": "22uxZlB88vRvqxWess8vcp",
+"tidal": "555922371"
+},
+"deezer:4248269371": {
+"amazon": "B0HGPBHVFJ",
+"spotify": "2HACixqByBi1q36G4j9Gzb",
+"tidal": "555922372"
+},
+"deezer:4248269391": {
+"amazon": "B0HGNTGPM5",
+"spotify": "3FoIIEczb8Fbp8LZX3u7cU",
+"tidal": "555922374"
+},
+"deezer:4248269401": {
+"amazon": "B0HGNYG917",
+"spotify": "72T5zHHIzVBKrqezn7vOj6",
+"tidal": "555922375"
+},
 "deezer:4248269431": {
 "amazon": "B0HGNV35PZ",
 "spotify": "2OGkv1xQz5L0NJHuzHymAz",
@@ -212602,6 +216588,11 @@
 "youtube": "fvnwloKbbPs",
 "ytmusic": "fvnwloKbbPs"
 },
+"deezer:4251893181": {
+"amazon": "B0HGYHWY25",
+"spotify": "3SqfKmdyezAEFeMZMsJwr5",
+"tidal": "556419040"
+},
 "deezer:4252214551": {
 "amazon": "B0HGZ6QM8S",
 "spotify": "72OB8fqjurOW615rOmylGG",
@@ -212638,6 +216629,11 @@
 "amazon": "B0HH94JVH2",
 "spotify": "2reVVjeaPbXaydSnlCZInp",
 "tidal": "557042897"
+},
+"deezer:4256040341": {
+"amazon": "B0HH97SXVH",
+"spotify": "4cRA9EFxt9mrlipl9EczTX",
+"tidal": "557054495"
 },
 "deezer:4256161461": {
 "amazon": "B0HH9R8SBN",
@@ -213953,12 +217949,47 @@
 "spotify": "7qdvtQ11Tip8aiXVOzgipB",
 "tidal": "558150425"
 },
+"deezer:4264882672": {
+"amazon": "B0HHQQH22C",
+"spotify": "74aegUpkqrhFu1lL3TafRF",
+"tidal": "558256782"
+},
+"deezer:4264882692": {
+"amazon": "B0HHQFW4JD",
+"spotify": "5jeUNq4gmhd2XoPgheLo44",
+"tidal": "558256783"
+},
+"deezer:4264882702": {
+"amazon": "B0HHQCMK6Z",
+"spotify": "6vi3TT0iVU9NVRYtasMiYO",
+"tidal": "558256784"
+},
+"deezer:4264882712": {
+"amazon": "B0HHQHYNGM",
+"spotify": "5dPPDtZPIw1tYN8C9ePl7z",
+"tidal": "558256785"
+},
+"deezer:4264882722": {
+"amazon": "B0HHQFVYJS",
+"spotify": "1KXj0VCv4rPpDbJgnECWev",
+"tidal": "558256786"
+},
 "deezer:4264882732": {
 "amazon": "B0HHQQGBZ4",
 "spotify": "5RDRxbHTZT2Swz5tFfCPis",
 "tidal": "558256788",
 "youtube": "q5LvF6A-s4Q",
 "ytmusic": "q5LvF6A-s4Q"
+},
+"deezer:4264882742": {
+"amazon": "B0HHQM377X",
+"spotify": "51FrF467UHyw3TjlNsu85X",
+"tidal": "558256789"
+},
+"deezer:4264882752": {
+"amazon": "B0HHQCQR7S",
+"spotify": "2KZX50FfOuERJi9q6ufoRh",
+"tidal": "558256790"
 },
 "deezer:4264961732": {
 "amazon": "B0HHQNFZK2",
@@ -215847,6 +219878,11 @@
 "youtube": "HTS_bUKrFac",
 "ytmusic": "HTS_bUKrFac"
 },
+"deezer:4289547712": {
+"amazon": "B0HJZFSWLG",
+"spotify": "3OHh2ybog9vKZgmbLatMzu",
+"tidal": "561633591"
+},
 "deezer:4290308522": {
 "amazon": "B0HK1C3PZ5",
 "spotify": "0S5YjUg8lXmaWquPlyisYC",
@@ -216410,6 +220446,11 @@
 "tidal": "562533919",
 "youtube": "dmZHRCjndso",
 "ytmusic": "dmZHRCjndso"
+},
+"deezer:4308563872": {
+"amazon": "B0HKDJDG8V",
+"spotify": "7lDSaUtBT41KCghBxTX8SL",
+"tidal": "562548334"
 },
 "deezer:4309551612": {
 "spotify": "11JOLguzJq4GV0c2lbvMfH",
@@ -217992,6 +222033,11 @@
 "youtube": "_qDwkjx2d1A",
 "ytmusic": "_qDwkjx2d1A"
 },
+"deezer:4340067042": {
+"amazon": "B0HMLCVG7Q",
+"spotify": "3oUoobDo4IY5rysCZ39yQM",
+"tidal": "568814778"
+},
 "deezer:4340280622": {
 "amazon": "B0HMLVF84Q",
 "spotify": "4bmIKCkzG7bCcbNB5XrgXz",
@@ -218401,6 +222447,11 @@
 "tidal": "81721203",
 "youtube": "bgXKdIzLoeo",
 "ytmusic": "bgXKdIzLoeo"
+},
+"deezer:4348495282": {
+"amazon": "B0HN3645ZB",
+"spotify": "3qLqDiyD7AQTQM7FqeeT9w",
+"tidal": "569933413"
 },
 "deezer:4349347672": {
 "amazon": "B0HN46PY41",
@@ -219284,6 +223335,45 @@
 "youtube": "V9Txgwup8_g",
 "ytmusic": "V9Txgwup8_g"
 },
+"deezer:4371919361": {
+"amazon": "B0HPBL3HD5",
+"tidal": "573193166"
+},
+"deezer:4371920021": {
+"amazon": "B0HPBKG3HG",
+"spotify": "57iy3bZfaRuTkQ2U18xUAv",
+"tidal": "573192953"
+},
+"deezer:4371920031": {
+"amazon": "B0HPBWSWZL",
+"spotify": "2pUQPhu7kLIdNBjcuh9WW3",
+"tidal": "573192954"
+},
+"deezer:4371920041": {
+"amazon": "B0HPBJVYLT",
+"spotify": "3FGEUthT5tYjrvzzSL7t8I",
+"tidal": "573192955"
+},
+"deezer:4371920051": {
+"amazon": "B0HPBQBM8Z",
+"spotify": "1oFYf9w3N1hyteKPUbJy8R",
+"tidal": "573192956"
+},
+"deezer:4371920061": {
+"amazon": "B0HPBKDZZF",
+"spotify": "1F8CgmX2zACrsecJ77G0t5",
+"tidal": "573192957"
+},
+"deezer:4371931511": {
+"amazon": "B0HPBR24N4",
+"spotify": "4E4oBltFsJxfl5yse5bI7U",
+"tidal": "573194470"
+},
+"deezer:4371945531": {
+"amazon": "B0HPBWGBQG",
+"spotify": "0FbDJI1VLZgxV6ysnrRTug",
+"tidal": "573196167"
+},
 "deezer:4372544421": {
 "amazon": "B0HPCYQZ3S",
 "spotify": "4TOjxHDid1J8kHt9qJHAPd",
@@ -219302,6 +223392,16 @@
 "tidal": "573408745",
 "youtube": "CEcBlIzz22I",
 "ytmusic": "CEcBlIzz22I"
+},
+"deezer:4373611821": {
+"amazon": "B0HPFMV7HV",
+"spotify": "5TFHC3Fe4zSJQNNKGoapl8",
+"tidal": "573494126"
+},
+"deezer:4373612131": {
+"amazon": "B0HPFGKT62",
+"spotify": "0VOXDaOjdISno6fHpRsnMv",
+"tidal": "573494186"
 },
 "deezer:4373696711": {
 "amazon": "B0HPFPK5F9",
@@ -219656,6 +223756,11 @@
 "spotify": "3W23OQ3VBUnjdlem6WoK1W",
 "tidal": "575390111"
 },
+"deezer:4387481631": {
+"amazon": "B0HQ5VP68V",
+"spotify": "234ttaFB2VxCEe0704vJn5",
+"tidal": "575469674"
+},
 "deezer:4387599121": {
 "amazon": "B0HQ68NTVQ",
 "spotify": "4UbXWc4MZYm9tX7rKkuwky",
@@ -219763,6 +223868,10 @@
 "youtube": "beWa_U4lu30",
 "ytmusic": "beWa_U4lu30"
 },
+"deezer:4401606361": {
+"amazon": "B0HR17FM9Y",
+"spotify": "0ZjF51oCx4GhLdh3KtmqZr"
+},
 "deezer:4401822711": {
 "amazon": "B0HQZL946G",
 "spotify": "18mHX6fpUiQHDS9eLVaGSD",
@@ -219794,6 +223903,11 @@
 "tidal": "577354232",
 "youtube": "4mWjBnUgv3w",
 "ytmusic": "4mWjBnUgv3w"
+},
+"deezer:4403700571": {
+"amazon": "B0HR3DTNXX",
+"spotify": "4DlcCI1Ktz3zKJnAHfSCAT",
+"tidal": "577475447"
 },
 "deezer:4403700661": {
 "amazon": "B0HR35VG1P",
@@ -221480,6 +225594,10 @@
 "youtube": "g07yWNZff34",
 "ytmusic": "g07yWNZff34"
 },
+"deezer:4439460351": {
+"amazon": "B0HSWHG62J",
+"spotify": "7Mqhn8kaRxwcxqAQlrqIJY"
+},
 "deezer:4439914011": {
 "amazon": "B0HSWBQHNX",
 "spotify": "6TiXiybgthWsiB2pZ6ETY4",
@@ -221950,6 +226068,11 @@
 "spotify": "2EMQB1h7DaNymHbKZgY0YL",
 "tidal": "582022564"
 },
+"deezer:4461407372": {
+"amazon": "B0HV48QZLP",
+"spotify": "4wHvfgREUj96V4kiDQrmXR",
+"tidal": "585685624"
+},
 "deezer:4462033442": {
 "amazon": "B0HV4HM6ZB",
 "spotify": "1WyHPJ74wZfaI9BOeSzYGm",
@@ -221971,6 +226094,10 @@
 "amazon": "B0HV4TM95J",
 "spotify": "6gKGWWDsegS62I7mC9Xxmt",
 "tidal": "585734265"
+},
+"deezer:4462833012": {
+"amazon": "B0HV55KVXY",
+"spotify": "6M2eS8CM2lRpmVDcnfqz9F"
 },
 "deezer:4463412052": {
 "amazon": "B0HV5RT3GP",
@@ -222062,6 +226189,94 @@
 "amazon": "B0HVDRK1GH",
 "spotify": "6eWnRUs3MRMZJuxgHCxHgc",
 "tidal": "586502128"
+},
+"deezer:4467450952": {
+"amazon": "B0HVDVY4CB",
+"spotify": "2Sy4KUGjObCoivhAudLUKt",
+"tidal": "586485099"
+},
+"deezer:4467450972": {
+"amazon": "B0HVDYQ7MR",
+"spotify": "0n6oqUF1CFQzqWVzbFHozO",
+"tidal": "586485100"
+},
+"deezer:4467450982": {
+"spotify": "5H3XiCNTnRJ0NZdqLNg8PW",
+"tidal": "586485101"
+},
+"deezer:4467450992": {
+"amazon": "B0HVDNSBXH",
+"spotify": "6y2bXlOLGxkxePlcxoo79b",
+"tidal": "586485102"
+},
+"deezer:4467451002": {
+"amazon": "B0HVDZHBPS",
+"spotify": "0SmEvVasuTmqS4bO1qZD9G",
+"tidal": "586485103"
+},
+"deezer:4467451012": {
+"amazon": "B0HVDSZ297",
+"spotify": "6xDPiDIYCTrHpSwfgswgAe",
+"tidal": "586485104"
+},
+"deezer:4467451022": {
+"amazon": "B0HVF3NHJ1",
+"spotify": "0rde2nOhgE30T11YN2X4mZ",
+"tidal": "586485105"
+},
+"deezer:4467451032": {
+"amazon": "B0HVF2SSZF",
+"spotify": "3lbfWHL1P7bAEZbHnXzRu8",
+"tidal": "586485106"
+},
+"deezer:4467451042": {
+"amazon": "B0HVDZFV9N",
+"spotify": "48rAF5D8vSwY2OavvdufzY",
+"tidal": "586485107"
+},
+"deezer:4467451052": {
+"amazon": "B0HVDSW5V6",
+"spotify": "1IZ6kccqqs1USxzudazd9O",
+"tidal": "586485108"
+},
+"deezer:4467451062": {
+"amazon": "B0HVDVM3F4",
+"spotify": "1BkH0O2GZEfce08R3r2rot",
+"tidal": "586485109"
+},
+"deezer:4467451072": {
+"amazon": "B0HVDWBKZL",
+"spotify": "75it5V5pMEgjJKSXxzGd3i",
+"tidal": "586485110",
+"youtube": "HOiD0JTluA4",
+"ytmusic": "HOiD0JTluA4"
+},
+"deezer:4467451082": {
+"amazon": "B0HVDWJMB8",
+"spotify": "0TyUqAvPBd1IJPHvXnY6F9",
+"tidal": "586485111",
+"youtube": "fn9nH8_8PW8",
+"ytmusic": "fn9nH8_8PW8"
+},
+"deezer:4467451092": {
+"amazon": "B0HVDVN9GS",
+"spotify": "4Dn7PUSoPTsCDSBFgvBaFZ",
+"tidal": "586485113"
+},
+"deezer:4467451102": {
+"amazon": "B0HVDR1LMS",
+"spotify": "4jtdzqe1FQyqrJQjaJ2R6R",
+"tidal": "586485114"
+},
+"deezer:4467451112": {
+"amazon": "B0HVDT7H9X",
+"spotify": "44ziuLIdDrihS64fAgVugt",
+"tidal": "586485115"
+},
+"deezer:4467451122": {
+"amazon": "B0HVDVTCPM",
+"spotify": "7chN1FcQstqg7WjymkTXCX",
+"tidal": "586485116"
 },
 "deezer:4467974092": {
 "amazon": "B0HVFZ2KGL",
@@ -224419,12 +228634,80 @@
 "youtube": "8rh3Va7tCEE",
 "ytmusic": "8rh3Va7tCEE"
 },
+"deezer:479921352": {
+"amazon": "B07BS4TW69",
+"spotify": "0uR4Fykrv3iEMYcRJLFUO9",
+"tidal": "86586082"
+},
+"deezer:479921362": {
+"amazon": "B07BSDLNQN",
+"spotify": "3eFhgYoMtS0MwTFKH4jHq1",
+"tidal": "86586083"
+},
+"deezer:479921372": {
+"amazon": "B07BS6XMH9",
+"spotify": "0OppY3VWCpbJpCYDWXytKU",
+"tidal": "86586084"
+},
+"deezer:479921382": {
+"amazon": "B07BS8CWZJ",
+"spotify": "5rrlA22gCSqHM87TY9grGK",
+"tidal": "86586085"
+},
+"deezer:479921392": {
+"amazon": "B07C9MZZFV",
+"spotify": "4o348DgVQGNueSEPpBmfXK",
+"tidal": "86586086",
+"youtube": "B-dl-TxhdwQ",
+"ytmusic": "B-dl-TxhdwQ"
+},
+"deezer:479921402": {
+"amazon": "B07BSBYVXW",
+"spotify": "6ozJmDxRkHYzt1IlgZ7HjB",
+"tidal": "86586087"
+},
+"deezer:479921412": {
+"amazon": "B07BS666MH",
+"spotify": "40KeuBGLPkD5UtOTBiUPBD",
+"tidal": "86586088"
+},
+"deezer:479921422": null,
+"deezer:479921432": {
+"amazon": "B07BS9BTFV",
+"spotify": "2L4WiTwV1hMqsseTeTxRDk",
+"tidal": "86586090"
+},
+"deezer:479921442": {
+"amazon": "B07BSB3NBF",
+"spotify": "7ub4klDVxEBeJXOM2jRz2C",
+"tidal": "86586091"
+},
 "deezer:479921452": {
 "amazon": "B07BSDPVJK",
 "spotify": "76z9r7NEZV8FTBohbopeIW",
 "tidal": "86586092",
 "youtube": "X5uuNGDNDsM",
 "ytmusic": "X5uuNGDNDsM"
+},
+"deezer:479921462": {
+"amazon": "B07BSFV2D6",
+"spotify": "6K4vcAgzfLz6k3USVUkBtm",
+"tidal": "86586093"
+},
+"deezer:479921472": {
+"amazon": "B07BS9NP6J",
+"spotify": "5gHIL79BKX2uWPr7wz6Tmw",
+"tidal": "86586094"
+},
+"deezer:479921482": {
+"spotify": "6gNgkE8tGjcLn8entKpqym",
+"tidal": "86586095"
+},
+"deezer:479921492": null,
+"deezer:479921502": {
+"amazon": "B07BS94HJ5",
+"spotify": "4nLXyQPcRaIDlcNb1uCez5",
+"tidal": "86586097"
 },
 "deezer:480033042": {
 "amazon": "B07BRSVCP4",
@@ -227188,6 +231471,40 @@
 "youtube": "-95ZNtgD0yM",
 "ytmusic": "-95ZNtgD0yM"
 },
+"deezer:505744042": {
+"amazon": "B07DC4KZJR",
+"spotify": "3JYjMIaN9aVdQoqhdfSuqt",
+"tidal": "89470928"
+},
+"deezer:505744052": {
+"spotify": "5T3VHWT7nn9E0afPgUmqYI",
+"tidal": "89470929"
+},
+"deezer:505744062": {
+"amazon": "B07DC4KNPS",
+"spotify": "5xBQUDLX9nXMwVDvK3H5Mo",
+"tidal": "89470930"
+},
+"deezer:505744072": {
+"amazon": "B07DC3RBYP",
+"spotify": "56ZNG6Y7xt91oLXpTNJ04j",
+"tidal": "89470931"
+},
+"deezer:505744082": {
+"amazon": "B07DC527XM",
+"spotify": "6xf1I02l2qBIOYZd57qKbs",
+"tidal": "89470932"
+},
+"deezer:505744102": {
+"amazon": "B07DC4FHCX",
+"spotify": "1s5CPzD2CgkFsTft5qP76k",
+"tidal": "89470934"
+},
+"deezer:505744122": {
+"amazon": "B07DC4HX6J",
+"spotify": "0XDcm1Zrm90IhRkzxBnXPK",
+"tidal": "89470936"
+},
 "deezer:505744362": {
 "amazon": "B07DC4FL9F",
 "spotify": "3Fd5oVtFvgvKgqlEPNFPEu",
@@ -227833,6 +232150,71 @@
 "tidal": "90552472",
 "youtube": "j4u21fQ0sZg",
 "ytmusic": "j4u21fQ0sZg"
+},
+"deezer:512851752": {
+"amazon": "B07DQL5JP2",
+"spotify": "1hFQBuMtITRq7yFMoIQIvM",
+"tidal": "90552501"
+},
+"deezer:512851762": {
+"amazon": "B0848W2ZB6",
+"spotify": "2AqqkbGNrOJiryl7f9i4eu",
+"tidal": "90552502"
+},
+"deezer:512851772": {
+"amazon": "B0848VXK2C",
+"spotify": "6C1OdeuVzFFxDmctE8aP5m",
+"tidal": "90552503"
+},
+"deezer:512851792": {
+"amazon": "B07DQHGBRV",
+"spotify": "5MhD3Ew28Bvzy4qSfCK4JY",
+"tidal": "90552505"
+},
+"deezer:512851802": {
+"amazon": "B0848CQFDN",
+"spotify": "0s6hoKbV7GRGOx2dh5Qr14",
+"tidal": "90552506"
+},
+"deezer:512851812": {
+"amazon": "B0848CXYNT",
+"spotify": "47XO0r6IYV8lifHeeGcvZ6",
+"tidal": "90552507"
+},
+"deezer:512851822": {
+"amazon": "B07DQLMSQ1",
+"spotify": "1nVHHHnpkaWPKFzCKwpLTL",
+"tidal": "90552508"
+},
+"deezer:512851832": {
+"amazon": "B07DQLSKJ1",
+"spotify": "6Mf57xKzRtm6tgj8UWWO1E",
+"tidal": "90552509"
+},
+"deezer:512851842": {
+"amazon": "B0848RQGCM",
+"spotify": "1G8b2xGemy7jGFkWdxuDJd",
+"tidal": "90552510"
+},
+"deezer:512851852": {
+"amazon": "B07DQKCFNS",
+"spotify": "74yp7AxbzLY8VZSAgCcaBr",
+"tidal": "90552511"
+},
+"deezer:512851872": {
+"amazon": "B07DQQ3HJB",
+"spotify": "3LihoT0JKAvSd2YQPlbjWp",
+"tidal": "90552513"
+},
+"deezer:512851882": {
+"amazon": "B0848WQP96",
+"spotify": "5Q1rnvWWyu7ONmdYPLTiWe",
+"tidal": "90552514"
+},
+"deezer:512851892": {
+"amazon": "B0848N4WNT",
+"spotify": "1GFMXq4xZiZZ23ZgT7Zn2A",
+"tidal": "90552515"
 },
 "deezer:513083702": {
 "amazon": "B07DQRK784",
@@ -229220,6 +233602,26 @@
 "tidal": "92273870",
 "youtube": "tnU2mnzSHZc",
 "ytmusic": "tnU2mnzSHZc"
+},
+"deezer:531877941": {
+"amazon": "B07FSJ387Z",
+"spotify": "6grfNZ7WgR3Rp5lF0kdUpl",
+"tidal": "92449007"
+},
+"deezer:531877951": {
+"amazon": "B07FSFTYSL",
+"spotify": "2mq5U5kdeHjCzysmpwoEAj",
+"tidal": "92449008"
+},
+"deezer:531877961": {
+"amazon": "B07FSM4P17",
+"spotify": "44P8G6Vc6gqdV4NErEJgda",
+"tidal": "92449009"
+},
+"deezer:531877971": {
+"amazon": "B07FSHX7S7",
+"spotify": "6mtbo9nWkwHzGRo5pffkZF",
+"tidal": "92449010"
 },
 "deezer:532267982": {
 "amazon": "B07FVF5KSG",
@@ -233374,12 +237776,21 @@
 "youtube": "8cYtmyr3mHw",
 "ytmusic": "8cYtmyr3mHw"
 },
+"deezer:61326222": {
+"amazon": "B009RRTU1M",
+"tidal": "17642954"
+},
 "deezer:61326223": {
 "amazon": "B009RRTUKI",
 "spotify": "0b6AUKvCzp5GfiTvomaiw5",
 "tidal": "17642955",
 "youtube": "BgqCAyy-GHg",
 "ytmusic": "BgqCAyy-GHg"
+},
+"deezer:61326224": {
+"amazon": "B009RRTV02",
+"spotify": "6fRbk0qf50HLP2qHndHuOi",
+"tidal": "17642956"
 },
 "deezer:61326225": {
 "amazon": "B009RRTVGQ",
@@ -233388,12 +237799,27 @@
 "youtube": "pFWepMLN3iY",
 "ytmusic": "pFWepMLN3iY"
 },
+"deezer:61326226": {
+"amazon": "B009RRTW0Q",
+"spotify": "3QYoqtawCGHUmSgHdF9Ff6",
+"tidal": "17642958"
+},
 "deezer:61326227": {
 "amazon": "B009RRTWF6",
 "spotify": "2d5NrEwSSATmiHhhrr8Ctb",
 "tidal": "17642959",
 "youtube": "9R0U491jsuc",
 "ytmusic": "9R0U491jsuc"
+},
+"deezer:61326228": {
+"amazon": "B009RRTWZG",
+"spotify": "3xKDpAZeLTZNrQczNUxHPs",
+"tidal": "17642960"
+},
+"deezer:61326229": {
+"amazon": "B009RRTXGY",
+"spotify": "4o8154PA4GJOI1zOw61yRk",
+"tidal": "17642961"
 },
 "deezer:61326230": {
 "amazon": "B009RRND9M",
@@ -233402,12 +237828,22 @@
 "youtube": "neZKFxhuVhk",
 "ytmusic": "neZKFxhuVhk"
 },
+"deezer:61326231": {
+"amazon": "B009RRNDK6",
+"spotify": "0skuVoynsgbwNLziftsi0a",
+"tidal": "17642963"
+},
 "deezer:61326232": {
 "amazon": "B009RRNDVK",
 "spotify": "0Hm4S2cxAY2YrYBLTA1dor",
 "tidal": "17642964",
 "youtube": "agUya6TMaes",
 "ytmusic": "agUya6TMaes"
+},
+"deezer:61326233": {
+"amazon": "B009RRNFT0",
+"spotify": "6r1HaVxVTFTsJvzWvywO0K",
+"tidal": "17642965"
 },
 "deezer:61326234": {
 "amazon": "B009RRNG94",
@@ -233430,12 +237866,22 @@
 "youtube": "T1Sn1UdK-5U",
 "ytmusic": "T1Sn1UdK-5U"
 },
+"deezer:61326237": {
+"amazon": "B009RRNHXE",
+"spotify": "3Aq8FF5JUR7YXKlyxSUwfg",
+"tidal": "17642969"
+},
 "deezer:61326238": {
 "amazon": "B009RRNICO",
 "spotify": "3dKzeFRYj1egq7wr8kURcN",
 "tidal": "17642970",
 "youtube": "IdHQ6TlRVfA",
 "ytmusic": "IdHQ6TlRVfA"
+},
+"deezer:61326239": {
+"amazon": "B009RRNIW4",
+"spotify": "63ieSX9Il2b2XBv0QLIwZI",
+"tidal": "17642971"
 },
 "deezer:614705092": {
 "amazon": "B07MFS79HS",
@@ -237229,10 +241675,100 @@
 "youtube": "C3c5kcPzKcQ",
 "ytmusic": "C3c5kcPzKcQ"
 },
+"deezer:64025531": {
+"amazon": "B002CCHSEK",
+"spotify": "6qctbcRx6k1NTOLMjkuPDz",
+"tidal": "8983120"
+},
+"deezer:64025532": {
+"amazon": "B002CCHSG8",
+"spotify": "4ugs2VrM5Da489xkhw08xq",
+"tidal": "8983121"
+},
+"deezer:64025533": {
+"tidal": "8983122"
+},
+"deezer:64025534": {
+"amazon": "B002CCFQEO",
+"tidal": "8983123"
+},
+"deezer:64025535": {
+"amazon": "B002CCJTRO",
+"spotify": "0hQewyYmC9Z07dmH08oAHe",
+"tidal": "8983124"
+},
+"deezer:64025536": {
+"amazon": "B002CCDW7C",
+"spotify": "0lnXbBoIT5qlSRR8VTsCF2",
+"tidal": "8983125"
+},
+"deezer:64025537": {
+"amazon": "B002CCHSOK",
+"spotify": "08SiqbA3yQt7B37OXRX88T",
+"tidal": "8983126"
+},
 "deezer:64025538": {
 "amazon": "B002CCBSZ0",
 "spotify": "0Td43r6qfAqguAkQrnMoBr",
 "tidal": "8983127"
+},
+"deezer:64025539": {
+"spotify": "0PhtujaHWMEkno2Noct5gr",
+"tidal": "8983128"
+},
+"deezer:64025540": {
+"amazon": "B002CCHST0",
+"spotify": "5HZ4ObUJ9MIWNLMdkEkDuT",
+"tidal": "8983129"
+},
+"deezer:64025541": {
+"amazon": "B002CCFQSK",
+"spotify": "5x9krxmDEq6ItKsHAwhy3I",
+"tidal": "8983130"
+},
+"deezer:64025542": {
+"amazon": "B002CCHSWM",
+"spotify": "7I8IK9ztcxXnBYmHbTat2T",
+"tidal": "8983131"
+},
+"deezer:64025543": {
+"amazon": "B002CCDWJK",
+"spotify": "7DB0cDEI9ZhGsLeKcFSGoF",
+"tidal": "8983132"
+},
+"deezer:64025544": {
+"amazon": "B002CCBT72",
+"spotify": "0Ue8QkaMP58HlZtM1jJcQS",
+"tidal": "8983133"
+},
+"deezer:64025545": {
+"spotify": "0fQvsC6dSFKWY5CLeTL58U",
+"tidal": "8983134"
+},
+"deezer:64025546": {
+"amazon": "B002CCDWPE",
+"spotify": "3JSltdPr0og5ZxRShd6K9P",
+"tidal": "8983135"
+},
+"deezer:64025547": {
+"amazon": "B002CCFQZI",
+"spotify": "18aMgCzNc5AIiO7GO6RPT8",
+"tidal": "8983136"
+},
+"deezer:64025548": {
+"amazon": "B002CCJUDC",
+"spotify": "4BSGcarmhd8UGqDsICW6g3",
+"tidal": "8983137"
+},
+"deezer:64025549": {
+"amazon": "B002CCDWTU",
+"spotify": "08Vz2od0B1RQjWRlWJbg3g",
+"tidal": "8983138"
+},
+"deezer:64025550": {
+"amazon": "B002CCDWVS",
+"spotify": "2X9vE67g31i7KYz3Cf5qOY",
+"tidal": "8983139"
 },
 "deezer:64035392": {
 "amazon": "B000SCWN8C",
@@ -246738,6 +251274,26 @@
 "youtube": "Rz22AeZYJtM",
 "ytmusic": "Rz22AeZYJtM"
 },
+"deezer:73112227": {
+"amazon": "B008B3IHLC",
+"spotify": "1odFetsvQujYgKSLShBN0I",
+"tidal": "42690442"
+},
+"deezer:73112228": {
+"amazon": "B008B3II7A",
+"spotify": "5jwjTMf74y39AeV5493c7u",
+"tidal": "42690443"
+},
+"deezer:73112229": null,
+"deezer:73112230": {
+"spotify": "4jzDW1XX8WpDL59EZJ9zvj",
+"tidal": "42690445"
+},
+"deezer:73112231": {
+"amazon": "B008B3IJOM",
+"spotify": "4h9gO5INmqrzsnGhUmZqcc",
+"tidal": "42690446"
+},
 "deezer:731470162": {
 "amazon": "B07WDM3BWQ",
 "spotify": "5jcTCJbpkPtcSAbzAdY6ao",
@@ -246984,12 +251540,65 @@
 "amazon": "B00H9855OM",
 "tidal": "63503300"
 },
+"deezer:73580393": {
+"spotify": "2MP4XfkL99frwoqc4DkUxl",
+"tidal": "27320690"
+},
+"deezer:73580394": {
+"amazon": "B009L300NE",
+"spotify": "4UYUf7qprYWsza6a2LPLtT",
+"tidal": "27320691"
+},
+"deezer:73580395": {
+"amazon": "B009L300ZC",
+"tidal": "27320692"
+},
+"deezer:73580396": {
+"spotify": "0myVoQjDYWB4yTDsoMko07",
+"tidal": "27320693"
+},
+"deezer:73580397": {
+"amazon": "B009L3020A",
+"tidal": "27320694"
+},
+"deezer:73580398": {
+"spotify": "6CLxVWumoTJ2Egyd3ImjOp"
+},
+"deezer:73580399": {
+"amazon": "B009L302X2",
+"spotify": "5M5AahH0qPrhBFZJ8nsFaU",
+"tidal": "27320696"
+},
+"deezer:73580400": {
+"amazon": "B009L303AE",
+"spotify": "47T6HFjy1uwE4Rr4AMk1wf",
+"tidal": "27320697"
+},
+"deezer:73580401": {
+"amazon": "B009L303PO",
+"spotify": "0tV3BRNRZOfs6ABv602jyj",
+"tidal": "27320698"
+},
 "deezer:73580402": {
 "amazon": "B009L303ZY",
 "spotify": "7zUzS6WBLDHFdiEjOSuYoX",
 "tidal": "27320699",
 "youtube": "H48vmP04AbA",
 "ytmusic": "H48vmP04AbA"
+},
+"deezer:73580403": {
+"amazon": "B009L304IK",
+"spotify": "7yAjLR9cXYXm0lBBlIcv6g",
+"tidal": "27320700",
+"youtube": "IrcYNBJyssA",
+"ytmusic": "IrcYNBJyssA"
+},
+"deezer:73580405": {
+"amazon": "B009L30552",
+"spotify": "1rbLssOguFuptF0UB0T7CF",
+"tidal": "27320701",
+"youtube": "x_E4i3oQeac",
+"ytmusic": "x_E4i3oQeac"
 },
 "deezer:7364781": {
 "amazon": "B004557GF8",
@@ -249320,12 +253929,37 @@
 "youtube": "qTZfCHdXX4I",
 "ytmusic": "qTZfCHdXX4I"
 },
+"deezer:766995302": {
+"amazon": "B0HGMJ27GD",
+"spotify": "3nPOr5d4mYlT1mX9Pkyn7J",
+"tidal": "555761377"
+},
+"deezer:766995312": {
+"amazon": "B0HGMMFMQ1",
+"spotify": "6YW4prMBbda3opp47ZwO7y",
+"tidal": "555761378"
+},
 "deezer:766995322": {
 "amazon": "B0HGMJCZQM",
 "spotify": "3wNRC9Dw8fi3cudorzALix",
 "tidal": "555761379",
 "youtube": "5BrKTfeQbL8",
 "ytmusic": "5BrKTfeQbL8"
+},
+"deezer:766995332": {
+"amazon": "B0HGMJ9JC7",
+"spotify": "3oIqIQH0ccyOKZ2ZF3qkG2",
+"tidal": "555761380"
+},
+"deezer:766995342": {
+"amazon": "B0HGMR7SNP",
+"spotify": "7sEAqRczFgoo2LAEyOhWxn",
+"tidal": "555761381"
+},
+"deezer:766995352": {
+"amazon": "B0HGMK7JVZ",
+"spotify": "5UYepaTYc6DqYhEcdJo4uA",
+"tidal": "555761382"
 },
 "deezer:766995362": {
 "amazon": "B0HGMHYXFD",
@@ -249334,12 +253968,22 @@
 "youtube": "eEAoB7N5OW0",
 "ytmusic": "eEAoB7N5OW0"
 },
+"deezer:766995372": {
+"amazon": "B0HGMRQLB4",
+"spotify": "0sWIiVxQlPUR07DL8x0IEj",
+"tidal": "555761384"
+},
 "deezer:766995382": {
 "amazon": "B0HGMN7P9M",
 "spotify": "2M5igVJnCDT1uoyt7OGmTo",
 "tidal": "555761385",
 "youtube": "fAOJJW1VxGs",
 "ytmusic": "fAOJJW1VxGs"
+},
+"deezer:766995392": {
+"amazon": "B0HGM914T3",
+"spotify": "0by5naOuVFVadc1TJyyVFY",
+"tidal": "555761386"
 },
 "deezer:767499692": {
 "amazon": "B07YMPBPY9",
@@ -254507,6 +259151,61 @@
 "amazon": "B082PYMC1T",
 "spotify": "5kpp3MdQcIFRl0A96PsK7w",
 "tidal": "126678580"
+},
+"deezer:835466282": {
+"amazon": "B06XYQCBPT",
+"spotify": "1Yf4SUumdYrClulWsrdYRM",
+"tidal": "127471506"
+},
+"deezer:835466292": {
+"amazon": "B0859JJTMF",
+"spotify": "0NJlZKfrdeY5hFz5GgPi36",
+"tidal": "127471507"
+},
+"deezer:835466302": {
+"amazon": "B0859KM4BL",
+"spotify": "1onvnjrfjGXhTSfdbRyUpp",
+"tidal": "127471508"
+},
+"deezer:835466312": {
+"amazon": "B0859JLVVK",
+"spotify": "6vjr00tm1Is53I0YZ9wDlU",
+"tidal": "127471509"
+},
+"deezer:835466322": {
+"amazon": "B0B7TZWD3K",
+"spotify": "5A4xBG06p543QcsKQsdkCK",
+"tidal": "127471510"
+},
+"deezer:835466332": {
+"amazon": "B0859JPLKT",
+"spotify": "5pMSI5wEvCT3MiDggoR3jw",
+"tidal": "127471511"
+},
+"deezer:835466342": {
+"amazon": "B06XYM3LBR",
+"spotify": "0fvH6OFz0y96YDFoaKYw2o",
+"tidal": "127471512"
+},
+"deezer:835466352": {
+"amazon": "B0859KM4BK",
+"spotify": "6Ly6UzNWf0JBYy0A0ULMSy",
+"tidal": "127471513"
+},
+"deezer:835466362": {
+"amazon": "B06XYLNTFB",
+"spotify": "48mr3xViEtPsuXT8jke51A",
+"tidal": "127471514"
+},
+"deezer:835466372": {
+"amazon": "B0859K98JF",
+"spotify": "1FgYGeeLjuvLJXRAl6Od1F",
+"tidal": "127471515"
+},
+"deezer:835466382": {
+"amazon": "B0859JM3B6",
+"spotify": "2bYZivuIFpGgWNOXKlasOv",
+"tidal": "127471516"
 },
 "deezer:835470562": {
 "amazon": "B07CG8PY4X",
@@ -267123,11 +271822,51 @@
 "youtube": "BCptQHyJNXY",
 "ytmusic": "BCptQHyJNXY"
 },
+"deezer:9443264": {
+"amazon": "B0014CYONC",
+"spotify": "7h5Up1b2wdS8KSoSTpyuRX"
+},
+"deezer:9443265": {
+"amazon": "B0014CWQ82",
+"spotify": "62y7REScbiCn6vfOsYFf6K"
+},
+"deezer:9443266": {
+"amazon": "B0014D0FL6",
+"spotify": "5lAX2tLOpUNCSxdr3on8wk"
+},
+"deezer:9443267": {
+"amazon": "B0014CWQAK",
+"spotify": "7rUg7UnRU2QqmjMIUjk3ST"
+},
+"deezer:9443268": {
+"amazon": "B0014CUQNE",
+"spotify": "0aNagwCDMkgH543F7FO9jB"
+},
+"deezer:9443269": {
+"amazon": "B0014CUQO8",
+"spotify": "1FBabbDoyTft63MfiaOiPe"
+},
 "deezer:9443270": {
 "amazon": "B0014CUQPC",
 "spotify": "03Wn80VEHd669vMZjujYDe",
 "youtube": "-S0usITcfnc",
 "ytmusic": "-S0usITcfnc"
+},
+"deezer:9443271": {
+"amazon": "B0014CUQQQ",
+"spotify": "6uLibximZlRJIhxogoQLtW"
+},
+"deezer:9443272": {
+"amazon": "B0014D0FSY",
+"spotify": "1NbWMrQIRILbUhGZxUhJ1N"
+},
+"deezer:9443273": {
+"amazon": "B0014D0FTS",
+"spotify": "3gRi3uigCnM0kx1EqLUTB5"
+},
+"deezer:9443274": {
+"amazon": "B0014D1Z3S",
+"spotify": "7ITCAinISs2dVbBlHqitZY"
 },
 "deezer:945892842": {
 "spotify": "1qEBxJrQacbFE8wREKOYGb",
@@ -267587,11 +272326,41 @@
 "youtube": "gRaijiUqqf4",
 "ytmusic": "gRaijiUqqf4"
 },
+"deezer:95245894": {
+"amazon": "B00TK8VOG2"
+},
+"deezer:95245896": {
+"amazon": "B00TK8VRB4",
+"spotify": "1UI3ZlriAovsCwWgIb2keS"
+},
+"deezer:95245898": {
+"amazon": "B00TK8VU9S",
+"spotify": "0QhUS8NH1V7gh7cvjYSvOy"
+},
+"deezer:95245900": {
+"spotify": "6T4nAwsvHq2FR7Ny1VPr8H"
+},
+"deezer:95245902": null,
+"deezer:95245904": {
+"amazon": "B00TK8W2AO",
+"spotify": "4XDjdepQmurtb3MAQMdrRT"
+},
+"deezer:95245906": {
+"amazon": "B00TK8W4AW",
+"spotify": "6zJQ1Q5exj5DXejjwTMyyC"
+},
+"deezer:95245908": {
+"spotify": "0VAJDsDfImkvGQRHqXAg99"
+},
 "deezer:95245910": {
 "amazon": "B00TK8W9U2",
 "spotify": "1XFgTKulc3C8Bybi3SEJ8o",
 "youtube": "qimQl1cK4-8",
 "ytmusic": "qimQl1cK4-8"
+},
+"deezer:95245912": {
+"amazon": "B00TK8WC7C",
+"spotify": "2mxEqGDBAA1rl07krWZ4M3"
 },
 "deezer:954067872": {
 "amazon": "B088BBGWCB",
@@ -280052,6 +284821,45 @@
 "youtube": "pJf4QjoBiO8",
 "ytmusic": "pJf4QjoBiO8"
 },
+"soundcloud:darkeyes-music/antarum-grag-varel": {
+"amazon": "B0HGNTGPM5",
+"spotify": "3FoIIEczb8Fbp8LZX3u7cU",
+"tidal": "555922374"
+},
+"soundcloud:darkeyes-music/grag": {
+"amazon": "B076JZF3J2",
+"spotify": "1kqBSeNli3aAdJJx7pspSQ",
+"tidal": "80231952"
+},
+"soundcloud:darkeyes-music/la-paloma": {
+"amazon": "B0HGNYG917",
+"spotify": "72T5zHHIzVBKrqezn7vOj6",
+"tidal": "555922375"
+},
+"soundcloud:darkeyes-music/nassam": {
+"amazon": "B076K5M68J",
+"spotify": "6pQxSNpJW7WPYDKJb8xAzj",
+"tidal": "80231947"
+},
+"soundcloud:darkeyes-music/nassam-alayna-el-hawa": {
+"spotify": "1nQ1wrnvwE0ojvBaK1WAON",
+"tidal": "555922369"
+},
+"soundcloud:darkeyes-music/only-you-english": {
+"amazon": "B0GR97CF7P",
+"spotify": "4AWVoaKezZ1j1h4bzkLkOr",
+"tidal": "495409163"
+},
+"soundcloud:darkeyes-music/paloma": {
+"amazon": "B076K6FJ46",
+"spotify": "3ZF3tP3e9rFxeWKtoZf5D0",
+"tidal": "80231953"
+},
+"soundcloud:darkeyes-music/ya-moustafa-ya-mustapha-arabic": {
+"amazon": "B0GL4KXCJ2",
+"spotify": "1pMLuetpIH8GbHu8XtT88Z",
+"tidal": "495409162"
+},
 "soundcloud:dianagabrielyan/piano-sonata-no-1-op-12-vi": {
 "tidal": "101413213"
 },
@@ -282680,6 +287488,50 @@
 "spotify": "2neKoHGCR0prlcbp29dLWv",
 "tidal": "495343840"
 },
+"soundcloud:juletahovhannisyan/amen-or": {
+"amazon": "B082TWXPD7",
+"spotify": "3bcn1MsQcFK0M3OjVnyVjM",
+"tidal": "127310907"
+},
+"soundcloud:juletahovhannisyan/ari-ari": {
+"amazon": "B082TRGJST",
+"spotify": "0Uo4zTDeehuE7XAXcXRkox",
+"tidal": "127310908"
+},
+"soundcloud:juletahovhannisyan/el-jahel-chenk-linelu": {
+"amazon": "B082TPWW7F",
+"spotify": "5noYZzyVPxmxbsI6lpAYnu",
+"tidal": "127310909"
+},
+"soundcloud:juletahovhannisyan/hishir-du-inz": {
+"amazon": "B082TWVQXR",
+"spotify": "4MAFg3msDXg2rZDartwKSC",
+"tidal": "127310910"
+},
+"soundcloud:juletahovhannisyan/khelkes-tarar": {
+"amazon": "B082TM8L1X",
+"spotify": "2JZ2NMgqAzzKEp9qxWGsPB",
+"tidal": "127310906"
+},
+"soundcloud:juletahovhannisyan/nerir-hogyaks": {
+"amazon": "B082TWLW92",
+"spotify": "7oPHA1UZNqFiwHQF0XSx1F",
+"tidal": "127310911"
+},
+"soundcloud:juletahovhannisyan/qaghcr-yeraz": {
+"amazon": "B082TRPQYR",
+"spotify": "3ZxENiXC8CZlxPKQSWFjmr",
+"tidal": "127310912"
+},
+"soundcloud:juletahovhannisyan/qez-em-sirel": {
+"amazon": "B082TPC12Y",
+"spotify": "5zpzQB8536Se97LnnBKMwj",
+"tidal": "127310913"
+},
+"soundcloud:juletahovhannisyan/ur-es-gnum": {
+"amazon": "B082TZ4JWM",
+"tidal": "127310915"
+},
 "soundcloud:kamoseyranyan/akhalkalaki-par": {
 "amazon": "B0DCZ3RM2N",
 "spotify": "39XhqnPTObI6wq36jaIl75",
@@ -283386,6 +288238,80 @@
 "tidal": "126739659",
 "youtube": "7JigB8NCoqM",
 "ytmusic": "7JigB8NCoqM"
+},
+"soundcloud:levonshmavonyan/alagyaz": {
+"amazon": "B09MK73PZ8",
+"spotify": "202g4sgVpzkloRbpbVy8DC",
+"tidal": "206595715"
+},
+"soundcloud:levonshmavonyan/aranc-yari": {
+"spotify": "1yweW4TAzjfh4FGMMCw4Gc",
+"tidal": "206595717"
+},
+"soundcloud:levonshmavonyan/araz": {
+"amazon": "B09MK7M4BV",
+"spotify": "32SQE02s06nej9kgB78ksv",
+"tidal": "206595718"
+},
+"soundcloud:levonshmavonyan/artashat-dvin": {
+"amazon": "B09MK6YBRJ",
+"spotify": "5BArpBSKUOvJvIj6zfb2NC",
+"tidal": "206595719"
+},
+"soundcloud:levonshmavonyan/du-nman-es-mi-aghjka": {
+"amazon": "B06XTTFJ1G",
+"spotify": "1pOWqm8w4xi9YLz249Tv8X",
+"tidal": "206595730"
+},
+"soundcloud:levonshmavonyan/gaghtni-elan": {
+"amazon": "B09MK8VB48",
+"spotify": "2acHVOpRwxkMq7Ysz1E4c8",
+"tidal": "206595721"
+},
+"soundcloud:levonshmavonyan/ghalam-unqerd": {
+"amazon": "B09MK6Q61Z",
+"spotify": "0BQS7FDGQ9t4ywuIPWWr79",
+"tidal": "206595722"
+},
+"soundcloud:levonshmavonyan/hov-sarer": {
+"amazon": "B09MK6DJ68",
+"spotify": "08syNzZMcC1Havk8R3Q9nb",
+"tidal": "206595723"
+},
+"soundcloud:levonshmavonyan/inchpes-mi-tsaghik": {
+"amazon": "B09MK6MNFQ",
+"spotify": "5advnD2dgWFynkQNxxRZmi",
+"tidal": "206595724"
+},
+"soundcloud:levonshmavonyan/karot-em-teskid": {
+"amazon": "B09MK7BYH3",
+"spotify": "7AsvoNqcHS7B38cGtGCngT",
+"tidal": "206595725"
+},
+"soundcloud:levonshmavonyan/masis-jan": {
+"amazon": "B09MK7BGV3",
+"spotify": "3q52BtDDwmSgd6AQ6pGcXt",
+"tidal": "206595726"
+},
+"soundcloud:levonshmavonyan/matun-em-merel": {
+"amazon": "B09MK6TB6M",
+"spotify": "2OQz9wAURMSOMkAwmJqU8k",
+"tidal": "206595727"
+},
+"soundcloud:levonshmavonyan/mayrik": {
+"amazon": "B0CZRV5WBZ",
+"spotify": "3Fg7kaaCFfTRFSCxrNyUOZ",
+"tidal": "206595728"
+},
+"soundcloud:levonshmavonyan/megri-getapin": {
+"amazon": "B09MK6P68L",
+"spotify": "33sRM8oaRAbbeceatSTY8Z",
+"tidal": "206595729"
+},
+"soundcloud:levonshmavonyan/taparakan-aghjik": {
+"amazon": "B06XTTH555",
+"spotify": "7oY8OyHsFtc6P71FU9GkIF",
+"tidal": "128645609"
 },
 "soundcloud:levonvardanyan/54am7nksqvok": {
 "amazon": "B00K6AZW8O",
@@ -284145,6 +289071,458 @@
 "tidal": "206645108",
 "youtube": "aWiLbjwfKBs",
 "ytmusic": "aWiLbjwfKBs"
+},
+"soundcloud:montserrat-caballe/act-i-e-strano-e-strano-ah": {
+"amazon": "B078BXTVQK",
+"spotify": "1seuqJMTAeinShVfWQd2Gs",
+"tidal": "37001746"
+},
+"soundcloud:montserrat-caballe/adriana-lecouvreur-act-i-io": {
+"amazon": "B07VMF6S5J",
+"spotify": "16OahC6iKkLG83Gzw2OW1B",
+"tidal": "114722843"
+},
+"soundcloud:montserrat-caballe/ah-per-lultima-volta": {
+"amazon": "B0CX34258G",
+"spotify": "1M9EzDqeiSvaB1IvsmY67J",
+"tidal": "4535367"
+},
+"soundcloud:montserrat-caballe/air": {
+"amazon": "B073PCNXHC",
+"spotify": "7jn2JTa60SJV68vW6zINJx",
+"tidal": "19357428"
+},
+"soundcloud:montserrat-caballe/alle-jahre-wieder": {
+"amazon": "B073LW4LDY",
+"spotify": "6vNCRkbJyvVRdJr0ECYHAC",
+"tidal": "13094881"
+},
+"soundcloud:montserrat-caballe/anna-bolena-piangete-voi-al": {
+"amazon": "B07VPHYCHK",
+"spotify": "02cRIH8PlWNWFy4M8lV69a",
+"tidal": "114722847"
+},
+"soundcloud:montserrat-caballe/ave-maria-of-f-schubert": {
+"amazon": "B08R691ST1",
+"spotify": "4Ew8f4LOOWBXJA2igAmbel",
+"tidal": "167184979"
+},
+"soundcloud:montserrat-caballe/ave-maria-of-g-caccini": {
+"amazon": "B08R693P5B",
+"spotify": "2SlOPDKBqzKOQaeB79C8LT",
+"tidal": "167184980"
+},
+"soundcloud:montserrat-caballe/cancion-de-paloma-de-el": {
+"spotify": "70nTx9Tsdq8FJfTweGl72s",
+"tidal": "19728751"
+},
+"soundcloud:montserrat-caballe/canco-damor-i-de-guerra-i": {
+"amazon": "B0162ZPWWC",
+"spotify": "5x2CTwMaxS8G8A9AxJDesr",
+"youtube": "sK_1Znn8_tQ",
+"ytmusic": "sK_1Znn8_tQ"
+},
+"soundcloud:montserrat-caballe/canco-damor-i-de-guerra-i-aria": {
+"amazon": "B0162ZPV0K",
+"spotify": "3NNbf4tFlvidPwjTPj3IBL"
+},
+"soundcloud:montserrat-caballe/canco-damor-i-de-guerra-ii": {
+"amazon": "B0162ZPG3W",
+"spotify": "3lxhVumAo7gymAIe87yktO"
+},
+"soundcloud:montserrat-caballe/canco-damor-i-de-guerra-ii-1": {
+"amazon": "B0162ZPI4E",
+"spotify": "3h7gugz80CZq9TcQgJIECi",
+"youtube": "dXFqX2OFz5s",
+"ytmusic": "dXFqX2OFz5s"
+},
+"soundcloud:montserrat-caballe/carmen-lamour-est-un-oiseau": {
+"amazon": "B07VPGH4JB",
+"spotify": "6f51kN9dx3LrCjLtXmj2Nc",
+"tidal": "114722840"
+},
+"soundcloud:montserrat-caballe/chateau-margaux-romanza-de": {
+"amazon": "B003UY6WVY",
+"spotify": "3OtX25h4W0G5g8pLz6xsIp",
+"tidal": "3863226"
+},
+"soundcloud:montserrat-caballe/christmas-greetings": {
+"amazon": "B073M9WXJ4",
+"spotify": "2GjeNKzv7cTMaDDLXxk4e7",
+"tidal": "13094895"
+},
+"soundcloud:montserrat-caballe/come-scoglio": {
+"amazon": "B06WV7MZDB",
+"spotify": "5sNCsuH22OwI4kVA4fPp38",
+"tidal": "70269836"
+},
+"soundcloud:montserrat-caballe/der-fliegende-hollaender-wwv": {
+"spotify": "4kfbEghht9m54sl7G6TZDi",
+"tidal": "119880790",
+"youtube": "zoA_XRKk9Ac",
+"ytmusic": "zoA_XRKk9Ac"
+},
+"soundcloud:montserrat-caballe/dignare": {
+"amazon": "B08Y97JDZQ",
+"spotify": "4ObnHdDIZnWz4RcugbfqIh",
+"tidal": "167184978"
+},
+"soundcloud:montserrat-caballe/duo-el-duo-de-la-africana": {
+"amazon": "B07KM2WWXV",
+"tidal": "97901609"
+},
+"soundcloud:montserrat-caballe/ecco-lorrido-campo": {
+"amazon": "B003Y3JAP6",
+"spotify": "0gL3R83zcA8TFWK2kHQGVP",
+"tidal": "36112027"
+},
+"soundcloud:montserrat-caballe/el-barbero-de-sevilla-polonesa": {
+"amazon": "B003UY5652",
+"spotify": "09LrqZTwoOoiY1yAk5ThFt",
+"tidal": "3863235"
+},
+"soundcloud:montserrat-caballe/el-cant-dels-aucells": {
+"amazon": "B073LCSZKP",
+"spotify": "2fV4ERmBTI3Gf6kCMFjtup",
+"tidal": "13094887"
+},
+"soundcloud:montserrat-caballe/el-dia-que-naci-yo": {
+"amazon": "B07VPHXNK7",
+"spotify": "40lOuZjmG4fAxgpgZTfgMC",
+"tidal": "669812"
+},
+"soundcloud:montserrat-caballe/el-nino-judio-cancion-espanola": {
+"amazon": "B003UY2Y34",
+"spotify": "6dR4LJMwStI3HluNvobeQm",
+"tidal": "3862864"
+},
+"soundcloud:montserrat-caballe/el-nino-judio-de-espana-vengo": {
+"amazon": "B07VNF4TGV",
+"spotify": "0fxWcyLPJa3aX5eS9lFGtV",
+"tidal": "114722855"
+},
+"soundcloud:montserrat-caballe/el-pajaro-azul-2-parte-al-fin": {},
+"soundcloud:montserrat-caballe/el-pajaro-azul-2-parte-la-1": {},
+"soundcloud:montserrat-caballe/el-pajaro-azul-2-parte-la-luz": {},
+"soundcloud:montserrat-caballe/el-pajaro-azul-2-parte-vencido": {},
+"soundcloud:montserrat-caballe/el-pajaro-azul-fado-nao-se": {},
+"soundcloud:montserrat-caballe/el-pajaro-azul-sabes-tu-que-es": {},
+"soundcloud:montserrat-caballe/el-pajaro-azul-yo-fui-el-que": {},
+"soundcloud:montserrat-caballe/el-vito": {},
+"soundcloud:montserrat-caballe/elegia-eternan": {},
+"soundcloud:montserrat-caballe/en-aranjuez-con-tu-amor": {
+"amazon": "B07VMF84V3",
+"spotify": "4k5pNGuVb5UD25bt3iYJv3",
+"tidal": "669811"
+},
+"soundcloud:montserrat-caballe/ensue-o-monsterrats-live-takes": {},
+"soundcloud:montserrat-caballe/es-ist-ein-ros-entsprungen": {
+"amazon": "B073M1F7KQ",
+"spotify": "4IF3SxsbG9LHzccwDj51cx",
+"tidal": "13094882"
+},
+"soundcloud:montserrat-caballe/exercises-in-free-love": {
+"amazon": "B0CHM2PBQM",
+"spotify": "5cdezGGxdCWHhPVjaIGivs",
+"tidal": "315173463"
+},
+"soundcloud:montserrat-caballe/g-sch-tzli": {
+"amazon": "B073HNWXC8",
+"spotify": "2SGYV7bMTwJncRvMI6Pg0a",
+"tidal": "2932974"
+},
+"soundcloud:montserrat-caballe/gianni-schicchi-aria-o-mio": {
+"amazon": "B07VMF4VJR",
+"spotify": "7tAAGHHw5zYxRiIUHlnyyH",
+"tidal": "114722842"
+},
+"soundcloud:montserrat-caballe/gloria": {
+"amazon": "B073LTC8X2",
+"spotify": "2661ZoWb1ZZWSsyGbBXRYS",
+"tidal": "13094897"
+},
+"soundcloud:montserrat-caballe/habanera": {
+"amazon": "B08Y98ZY9F",
+"spotify": "7EUhoEpwmIO5Bdgn7HR8cu",
+"tidal": "167184976"
+},
+"soundcloud:montserrat-caballe/had-to-be": {
+"amazon": "B073HNM5ZK",
+"tidal": "12856334"
+},
+"soundcloud:montserrat-caballe/hijo-de-la-luna": {
+"amazon": "B07VMF75CN",
+"spotify": "6qwMstX01uabRwjHLCxlSr",
+"tidal": "1873603"
+},
+"soundcloud:montserrat-caballe/i-vespri-siciliani-merce": {
+"amazon": "B07VL8VGFC",
+"spotify": "5j4NST9KjYI0itvdLZR3Cq",
+"tidal": "114722845"
+},
+"soundcloud:montserrat-caballe/il-trovatore-damor-sullali": {
+"amazon": "B07VMF588K",
+"spotify": "0G75cCcf6vBSnMFFkVW9pq",
+"tidal": "114722852"
+},
+"soundcloud:montserrat-caballe/is-this-the-world-we-created": {},
+"soundcloud:montserrat-caballe/la-boh-me-act-i-si-mi-chiamano": {
+"amazon": "B001BG0PAC",
+"spotify": "5JYp9LthoAKN1S7KBMuv0O",
+"tidal": "1877471"
+},
+"soundcloud:montserrat-caballe/la-cancion-del-olvido-marinela": {
+"amazon": "B07VPHB47Z",
+"spotify": "22S47TiRgueFidPdf1dHb0",
+"tidal": "114722854"
+},
+"soundcloud:montserrat-caballe/la-le-lu": {
+"amazon": "B073HPLPD1",
+"spotify": "480vbZaoZA6ZEUKneEN10c",
+"tidal": "12856359"
+},
+"soundcloud:montserrat-caballe/la-mamma-morta": {
+"amazon": "B0018O74B0",
+"spotify": "5K8Clkci3QMY4zWDyNkmqF",
+"tidal": "4834673"
+},
+"soundcloud:montserrat-caballe/la-maya-y-el-ruisenor": {},
+"soundcloud:montserrat-caballe/la-ricordanza": {
+"amazon": "B08KTZ5X53",
+"spotify": "5yf6JdS55EGRFyBMBR87hx",
+"tidal": "157782334"
+},
+"soundcloud:montserrat-caballe/la-rosa-del-azafr-n-no-me": {
+"amazon": "B0013AL9UG",
+"spotify": "5rrDaQUwfo83Q308I0NqUZ",
+"tidal": "1805375"
+},
+"soundcloud:montserrat-caballe/la-rosa-del-azafran-las": {
+"amazon": "B00KFRMM3G",
+"spotify": "3XNLJzumJLbB6IrcF3MVE7",
+"tidal": "19728750"
+},
+"soundcloud:montserrat-caballe/la-rosa-del-azafran-las-1": {
+"amazon": "B00XUVT6VA",
+"spotify": "5enxBEM8hlmTTGJtaBa4H6",
+"tidal": "44708923"
+},
+"soundcloud:montserrat-caballe/la-traviata-e-strano-sempre": {
+"amazon": "B07VMF7J7R",
+"spotify": "4oJIVeLyEGOmnywzgHaqpp",
+"tidal": "114722851"
+},
+"soundcloud:montserrat-caballe/las-espigadoras-romanza-la": {
+"amazon": "B07KLTSW9R",
+"spotify": "4hY5n3DCRdsjSIXZOcTr3Y",
+"tidal": "97901638"
+},
+"soundcloud:montserrat-caballe/las-hijas-del-zebedeo": {
+"amazon": "B003UY9UUY",
+"spotify": "6VxVwtWQUoVfBh1ET1ezXa",
+"tidal": "3862858"
+},
+"soundcloud:montserrat-caballe/lascia-chio-panga": {
+"amazon": "B08Y972HQJ",
+"spotify": "6waZ8I2XfprFfMW8Tf0RSS",
+"tidal": "167184977"
+},
+"soundcloud:montserrat-caballe/lassedio-di-corinto-giusto-cie": {
+"amazon": "B07VNF4HW9",
+"spotify": "3fGlnxuO72IPIef7g1TqIK",
+"tidal": "114722850"
+},
+"soundcloud:montserrat-caballe/le-cid-de-cet-affreux-pleurez": {
+"amazon": "B07VPHXRNK",
+"spotify": "2QWH5PyfqxGveDkN6Xkv6I",
+"tidal": "114722839"
+},
+"soundcloud:montserrat-caballe/like-a-dream": {
+"amazon": "B08Y97NQ92",
+"spotify": "4snHocaYctRpLUmyYLcw4F",
+"tidal": "167184981"
+},
+"soundcloud:montserrat-caballe/louise-depuis-le-jour": {
+"amazon": "B073S7YGSY",
+"spotify": "1AgMY4kQ1A2uDp2Czs9KBZ",
+"tidal": "114722853"
+},
+"soundcloud:montserrat-caballe/love-is-the-key": {
+"amazon": "B073HNJYYX",
+"spotify": "6uSUOZjrJUBJ1HtvkxY2Xu",
+"tidal": "12856353"
+},
+"soundcloud:montserrat-caballe/lucrezia-borgia-tranquillo-ei": {
+"amazon": "B07VQJ8K2C",
+"spotify": "6HiegKbTukut2b1jOIKbCw",
+"tidal": "114722838"
+},
+"soundcloud:montserrat-caballe/luisa-fernanda-caballero-del": {
+"amazon": "B0013AHGGC",
+"spotify": "2DU5O7p0dvIInUE1KJVIA5",
+"tidal": "1805374"
+},
+"soundcloud:montserrat-caballe/ma-dallarido-stelo-divulsa": {
+"amazon": "B0094JY8RE",
+"spotify": "1KDQ55rdUmnWmNFKSc030j",
+"tidal": "36112028"
+},
+"soundcloud:montserrat-caballe/maria-stuarda-scene-finale": {
+"amazon": "B07VNF4PF9",
+"spotify": "2SLU7c8j5u3jP8cv8rt8vF",
+"tidal": "114722848"
+},
+"soundcloud:montserrat-caballe/marys-boy-child": {
+"amazon": "B073LVFG58",
+"spotify": "418pbjlx2eEPrwxm7noLrq",
+"tidal": "13094889"
+},
+"soundcloud:montserrat-caballe/mediterr-neo": {
+"amazon": "B073HQBZRS",
+"spotify": "6zvLFzv0PAv1KTifmy4B7F",
+"tidal": "12856335"
+},
+"soundcloud:montserrat-caballe/morro-ma-prima-in-grazia": {
+"amazon": "B0094JYBEO",
+"spotify": "0kQCLbAulflQHqaOWlMRvx",
+"tidal": "36112035"
+},
+"soundcloud:montserrat-caballe/norma-act-i-casta-diva": {
+"amazon": "B07VPG7WDH",
+"spotify": "6ChwDesKMkKje8Y6BJmWny",
+"tidal": "114722846"
+},
+"soundcloud:montserrat-caballe/o-patria-di-tanti-palpiti": {},
+"soundcloud:montserrat-caballe/ojos-verdes": {
+"amazon": "B07VPHP2TC",
+"spotify": "7zNDzCBvDsGEkGiXk2TzOn",
+"tidal": "669813"
+},
+"soundcloud:montserrat-caballe/ole-ole": {
+"amazon": "B073LW9TJQ",
+"spotify": "5daH5td7O94pe59nGhkYZe",
+"tidal": "13094896"
+},
+"soundcloud:montserrat-caballe/one-life-one-soul": {
+"amazon": "B00LHA8YAK",
+"spotify": "4kPlEDAMGldWhb9FjkFBdV",
+"tidal": "1863975"
+},
+"soundcloud:montserrat-caballe/pace-pace-mio-dio": {
+"amazon": "B0022WC84K",
+"spotify": "4vbzyjTKP3b8BeqQbhjMXp",
+"tidal": "2409435"
+},
+"soundcloud:montserrat-caballe/paraules-damor": {
+"amazon": "B073SGS6DD",
+"spotify": "3C0Z8osAT68Mw5a5ssyC6l",
+"tidal": "1887616"
+},
+"soundcloud:montserrat-caballe/polonesa-el-barbero-de-sevilla": {
+"amazon": "B07KLNWS55",
+"spotify": "09LrqZTwoOoiY1yAk5ThFt",
+"tidal": "97901637"
+},
+"soundcloud:montserrat-caballe/puccini-turandot-act-i-signore": {
+"amazon": "B0015ZLB4S",
+"spotify": "5qBIQMcjBaylm3UobFOyl0",
+"tidal": "7234149"
+},
+"soundcloud:montserrat-caballe/rigoletto-gualtier-malde-caro": {
+"amazon": "B07VPHWYPM",
+"spotify": "0lG0F1Sg0vVoKE9xQUIpha",
+"tidal": "114722844"
+},
+"soundcloud:montserrat-caballe/ritorna-vincitor": {
+"tidal": "2409408"
+},
+"soundcloud:montserrat-caballe/roberto-devereux-e-sara-in": {
+"amazon": "B07VPFTNWL",
+"spotify": "4RgsRiJCnrX2kRB6pyy9cN",
+"tidal": "114722849"
+},
+"soundcloud:montserrat-caballe/romanza-de-angelita-chateau": {
+"amazon": "B07KLZXK7B",
+"spotify": "3OtX25h4W0G5g8pLz6xsIp",
+"tidal": "97901640"
+},
+"soundcloud:montserrat-caballe/sailing": {
+"amazon": "B073HNQKBX",
+"spotify": "5ZLbAvllTRVZUWbAj0YAhU",
+"tidal": "12856355"
+},
+"soundcloud:montserrat-caballe/saludo-navideno": {
+"amazon": "B073LXH6S3",
+"spotify": "5ma3fd1aB4kZRReHqqcPMZ",
+"tidal": "13094893"
+},
+"soundcloud:montserrat-caballe/samson-et-dalila-op-47-act-ii": {
+"amazon": "B07VPGVX38",
+"spotify": "27O1X1N4TpzPWoB2vHlmXe",
+"tidal": "114722841"
+},
+"soundcloud:montserrat-caballe/sempre-libera": {
+"amazon": "B00EYRVS7O",
+"spotify": "5lDrs6cH5o8RFzzAnGjDRo",
+"tidal": "37001748"
+},
+"soundcloud:montserrat-caballe/signore-ascolta-remastered": {
+"amazon": "B00LPGC3GM",
+"spotify": "0MXFpRT1VwMPbgIpN53i4V",
+"tidal": "77552545"
+},
+"soundcloud:montserrat-caballe/sposa-son-disprezzata": {},
+"soundcloud:montserrat-caballe/stelle-che-ardir-come-scoglio": {
+"amazon": "B003Y3JALK",
+"spotify": "4Cqh7TmZvojZBw6jP1NIPN",
+"tidal": "16570866"
+},
+"soundcloud:montserrat-caballe/still-still-still": {
+"amazon": "B073LSZSF6",
+"tidal": "13094883"
+},
+"soundcloud:montserrat-caballe/stille-nacht-heilige-nacht": {
+"amazon": "B073M2KX4F",
+"spotify": "0BmyHGSHBgvevW6kEGM9P1",
+"tidal": "13094878"
+},
+"soundcloud:montserrat-caballe/tannhaeuser-wwv-70-elizabeths": {
+"spotify": "4ZTjathIO3rbm8ozieAbqj",
+"tidal": "119880791"
+},
+"soundcloud:montserrat-caballe/temerari-sortite-come-scoglio": {
+"amazon": "B075ZWC37B",
+"spotify": "3O9kHUBQQ3qgiQ4pDLklb0",
+"tidal": "4834657"
+},
+"soundcloud:montserrat-caballe/the-last-rose-of-summer": {
+"amazon": "B073PGB9G5",
+"spotify": "4W9jaVbTdDYbYzUcoDjmV2",
+"tidal": "12856352"
+},
+"soundcloud:montserrat-caballe/the-phantom-of-the-opera": {
+"amazon": "B07VPHTMSB",
+"spotify": "19KIQz73ND48IKyQ0LTUlR",
+"tidal": "114722856"
+},
+"soundcloud:montserrat-caballe/tristan-und-isolde-wwv-90": {
+"spotify": "2Xq5MdcJmbZRv64ktRDLBs",
+"tidal": "119880789"
+},
+"soundcloud:montserrat-caballe/vissi-darte-vissi-damore": {
+"amazon": "B003Y3JAQK",
+"spotify": "1FySCugnxwi8k64OcI2F30",
+"tidal": "16570860"
+},
+"soundcloud:montserrat-caballe/voeux-de-noel": {
+"amazon": "B073LXWKLW",
+"spotify": "5ct8zf4pCbiFr5nUGt50kq",
+"tidal": "13094894"
+},
+"soundcloud:montserrat-caballe/weihnachtsgr-sse": {
+"amazon": "B073M14HGX",
+"spotify": "7hqlCmtnNhitfPNVhphR3n",
+"tidal": "13094892"
 },
 "soundcloud:mosmovsisyan/kspasem": {
 "amazon": "B0C9TXB5W5",
@@ -285703,6 +291081,161 @@
 "youtube": "Xrg8F4EI-GA",
 "ytmusic": "Xrg8F4EI-GA"
 },
+"soundcloud:samveliskandaryan/50-tari": {
+"amazon": "B083P6Z71X",
+"spotify": "7yKCssdtJRPBoGhaO6zYlT",
+"tidal": "127998012"
+},
+"soundcloud:samveliskandaryan/aghbyur-aghbyur": {
+"amazon": "B09MB54KWC",
+"spotify": "622A5gUc2YbyoOtAEXxwLc",
+"tidal": "205990942"
+},
+"soundcloud:samveliskandaryan/akh-mi-eghnik": {
+"amazon": "B09MB5BY82",
+"spotify": "6MnqQTF417ZwCbLI0eSwlx",
+"tidal": "205990945"
+},
+"soundcloud:samveliskandaryan/ari-ari": {
+"amazon": "B083M4P1XL",
+"spotify": "2ewREYcfyXAr5dYdX6HQDg",
+"tidal": "127616718"
+},
+"soundcloud:samveliskandaryan/ays-gisher": {
+"amazon": "B09MB3TKZM",
+"spotify": "7sgjy9JBmgMYwu5uv9itnv",
+"tidal": "205990938"
+},
+"soundcloud:samveliskandaryan/bajanvel-em-im-yaric": {
+"amazon": "B083M57TQ3",
+"spotify": "0KPBBW0ixbn97BHusotfeA",
+"tidal": "127616719"
+},
+"soundcloud:samveliskandaryan/baxtavor-e-ayn-eake": {
+"amazon": "B083M4PG2G",
+"spotify": "4PQQsskfKvc8nFcpR2JkJX",
+"tidal": "127616715"
+},
+"soundcloud:samveliskandaryan/che-che": {
+"amazon": "B083P6CMJ3",
+"spotify": "6oZzFKEv20U6r7r2j0Ahze",
+"tidal": "127998013"
+},
+"soundcloud:samveliskandaryan/eghnik-sari": {
+"amazon": "B083M49F3W",
+"spotify": "5QV6xYArdoLdpHHsZ5kmUZ",
+"tidal": "127616720"
+},
+"soundcloud:samveliskandaryan/eskane-qez-hamar": {
+"amazon": "B083P6F1RS",
+"spotify": "5et8u1pXufzN56HeVMMUaT"
+},
+"soundcloud:samveliskandaryan/hazar-ernek": {
+"amazon": "B083M522ZH",
+"spotify": "2rWwgPMe36oWSXQdi6BwJI",
+"tidal": "127616721"
+},
+"soundcloud:samveliskandaryan/inchpes-mi-garun": {
+"amazon": "B083P6HTBQ",
+"spotify": "5XQIMXvnysmdClHugMsXNs",
+"tidal": "127998015"
+},
+"soundcloud:samveliskandaryan/jars-yars": {
+"amazon": "B09MB5GC9P",
+"spotify": "4OsHZODVUBDa1kvr4bx9HD",
+"tidal": "205990946"
+},
+"soundcloud:samveliskandaryan/kapuyt-acya-aghjik": {
+"amazon": "B083P6HRMP",
+"spotify": "42TFbEMrt9TsdwqEGmAbIy",
+"tidal": "127998016"
+},
+"soundcloud:samveliskandaryan/karap": {
+"amazon": "B083P6HNYN",
+"spotify": "1GSosyuj9z6A0g08SknNpo",
+"tidal": "127998017"
+},
+"soundcloud:samveliskandaryan/karkachun-axbyuri-mot": {
+"amazon": "B083M3DTBW",
+"spotify": "7bTmXkQyEQboPkquFi89cg",
+"tidal": "127616722"
+},
+"soundcloud:samveliskandaryan/kyank-tur": {
+"amazon": "B0DV1VKNH7",
+"spotify": "36BBPtf8flYE5NmXGxyEwy",
+"tidal": "127998018"
+},
+"soundcloud:samveliskandaryan/mankutyuns-ancav": {
+"amazon": "B09MB46S2K",
+"spotify": "1rU0log1E7hSrsNyHN8JaB",
+"tidal": "205990944"
+},
+"soundcloud:samveliskandaryan/mayrik": {
+"amazon": "B083M4CZGK",
+"spotify": "1It9zwcVKNSqxiQy6IW8zI",
+"tidal": "127616716"
+},
+"soundcloud:samveliskandaryan/mayrikis": {
+"amazon": "B09MB56NRV",
+"spotify": "2YeESyVhEuDt29CDrt9m7F",
+"tidal": "205990937"
+},
+"soundcloud:samveliskandaryan/mi-maral": {
+"amazon": "B083M53ZJQ",
+"spotify": "5LxLHd3lgOs1qtnkmNbW1X",
+"tidal": "127616723"
+},
+"soundcloud:samveliskandaryan/naze-naz": {
+"amazon": "B09MB4M8FN",
+"spotify": "4SyqFCBNKoNPDBsNLE9OJi",
+"tidal": "205990943"
+},
+"soundcloud:samveliskandaryan/qez-em-man-galis": {
+"amazon": "B083P6432G",
+"spotify": "3ZRWnUOHPqHVHlO2IszjBb",
+"tidal": "127998019"
+},
+"soundcloud:samveliskandaryan/sers-heracav": {
+"amazon": "B09MB3NBHF",
+"tidal": "205990939",
+"youtube": "5GYbug9f1Hc",
+"ytmusic": "5GYbug9f1Hc"
+},
+"soundcloud:samveliskandaryan/sev-sev-acher": {
+"amazon": "B09MB5B57W",
+"spotify": "3iETvc0fmLrlC7EkrWjpDY",
+"tidal": "205990940",
+"youtube": "gwrsMjvWiJw",
+"ytmusic": "gwrsMjvWiJw"
+},
+"soundcloud:samveliskandaryan/sirem-qez": {
+"amazon": "B083M4G325",
+"spotify": "6RJPt7B4iQeZbLyR2fKmy1",
+"tidal": "127616724",
+"youtube": "T24rPBCwwTw",
+"ytmusic": "T24rPBCwwTw"
+},
+"soundcloud:samveliskandaryan/sogh-u-sagherov-ar": {
+"amazon": "B083M4TF8R",
+"spotify": "3bLW7632llG3zOQdc3m5Xd",
+"tidal": "127616717",
+"youtube": "LFdvkj9BkIY",
+"ytmusic": "LFdvkj9BkIY"
+},
+"soundcloud:samveliskandaryan/tariner": {
+"amazon": "B09MB4VYBB",
+"spotify": "3SLKDcxyMGdyV7CIWDc3uK",
+"tidal": "205990936",
+"youtube": "tE3neO5wYpg",
+"ytmusic": "tE3neO5wYpg"
+},
+"soundcloud:samveliskandaryan/varder-varder": {
+"amazon": "B09MB5HZHM",
+"spotify": "5xsqqrHiVDLE1eA3P0KGzT",
+"tidal": "205990941",
+"youtube": "b8oO-SvOi8I",
+"ytmusic": "b8oO-SvOi8I"
+},
 "soundcloud:samvelyervinyan/concerto-in-f-minor": {
 "amazon": "B0FBWPPZTQ",
 "spotify": "37LBYWf7b72XUrccJaYllq",
@@ -286816,6 +292349,10 @@
 "spotify": "6mhgCFFZgcrA9w6ib5aU3I",
 "tidal": "460769959"
 },
+"soundcloud:tiezerk/up-app-live": {
+"spotify": "5gC68O2GEixkndKXREP9JE",
+"tidal": "324728905"
+},
 "soundcloud:tigran-hamasyan/angel-of-girona-qeler-tsoler": {
 "amazon": "B01JTWLO5Y",
 "spotify": "1tzyMoWauskbtAAUlSmN1U",
@@ -287013,6 +292550,11 @@
 "soundcloud:varduhivardanyan/yerevan": {
 "spotify": "49qo9KiVbrROIcUOI3YA0m",
 "tidal": "395561226"
+},
+"soundcloud:vatacheyeramian/oror-feat-ihsan-al-munzer": {
+"amazon": "B0HGMR7SNP",
+"spotify": "7sEAqRczFgoo2LAEyOhWxn",
+"tidal": "555761381"
 },
 "soundcloud:vatche-sc/el-bosta-arabic": {
 "spotify": "1oYFoJy0FbKoUozJKzB0Ds",
@@ -293029,6 +298571,11 @@
 "youtube": "bf7LbxjXY2U",
 "ytmusic": "bf7LbxjXY2U"
 },
+"spotify:5kREyTRpEXthNciHGLD6X5": {
+"amazon": "B07WN5YLXD",
+"spotify": "5kREyTRpEXthNciHGLD6X5",
+"tidal": "115681551"
+},
 "spotify:5khEFTSnRl4xxBzLxVFT41": {
 "spotify": "5khEFTSnRl4xxBzLxVFT41",
 "tidal": "481400283"
@@ -298713,6 +304260,10 @@
 "youtube": "OjTpMfEWBJY",
 "ytmusic": "OjTpMfEWBJY"
 },
+"youtube:OjUZj6wmdAE": {
+"youtube": "OjUZj6wmdAE",
+"ytmusic": "OjUZj6wmdAE"
+},
 "youtube:OnXwcRwxa9I": {
 "youtube": "OnXwcRwxa9I",
 "ytmusic": "OnXwcRwxa9I"
@@ -299156,6 +304707,10 @@
 "youtube:Rlu3FWQCMbU": {
 "youtube": "Rlu3FWQCMbU",
 "ytmusic": "Rlu3FWQCMbU"
+},
+"youtube:RmvudHOs_Xg": {
+"youtube": "RmvudHOs_Xg",
+"ytmusic": "RmvudHOs_Xg"
 },
 "youtube:RnbyMgcFuWs": {
 "youtube": "RnbyMgcFuWs",
